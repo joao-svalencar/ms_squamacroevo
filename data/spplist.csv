@@ -1,0 +1,130 @@
+﻿taxa,family,genus,species_author,species,author,range,year,latitude,longitude,obs/source,New,IUCN,Reference
+Lizards,Alopoglossidae,Alopoglossus,"Alopoglossus collii Ribeiro-Junior et al., 2020",Alopoglossus collii,"Ribeiro-Junior et al., 2020",Restricted,2020,-11.8626,-60.9383,precise,n,-,Ribeiro-Junior et al 2020
+Lizards,Teiidae,Ameiva,"Ameiva jacuba Giugliano et al., 2013",Ameiva jacuba,"Giugliano et al., 2013",Restricted,2013,-18.2189,-52.7714,precise,n,-,Azevedo et al 2016
+Lizards,Teiidae,Ameiva,"Ameiva parecis (Colli et al., 2003)",Ameiva parecis,"(Colli et al., 2003)",Restricted,2003,-12.5353,-60.4267,precise,n,VU,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Teiidae,Ameivula,"Ameivula cipoensis Arias et al., 2014a",Ameivula cipoensis,"Arias et al., 2014a",Restricted,2014,-19.2900,-43.5486,precise,s,-,Arias et al 2014a
+Lizards,Teiidae,Ameivula,"Ameivula jalapensis (Colli et al., 2009)",Ameivula jalapensis,"(Colli et al., 2009)",Restricted,2009,-10.3000,-46.9500,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Teiidae,Ameivula,"Ameivula mumbuca (Colli et al., 2003)",Ameivula mumbuca,"(Colli et al., 2003)",Restricted,2003,-10.2628,-46.5655,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Teiidae,Ameivula,"Ameivula xacriaba Arias et al., 2014b ",Ameivula xacriaba,"Arias et al., 2014b ",Restricted,2014,-15.1547,-44.3050,precise,s,-,Arias et al 2014b
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena absaberi (Strüssmann & Carvalho, 2001)",Amphisbaena absaberi,"(Strüssmann & Carvalho, 2001)",Restricted,2001,-16.1667,-57.2333,precise,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena acrobeles (Ribeiro et al., 2009)",Amphisbaena acrobeles,"(Ribeiro et al., 2009)",Restricted,2009,-10.5946,-46.7707,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena anaemariae Vanzolini, 1997",Amphisbaena anaemariae,"Vanzolini, 1997",Partial,1997,-11.0333,-48.2167,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena bedai (Vanzolini, 1991)",Amphisbaena bedai,"(Vanzolini, 1991)",Restricted,1991,-20.7677,-55.6076,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena brevis Strüssmann & Mott, 2009",Amphisbaena brevis,"Strüssmann & Mott, 2009",Restricted,2009,-14.9557,-55.8662,precise,n,DD,Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena carli Pinna et al., 2010",Amphisbaena carli,"Pinna et al., 2010",Restricted,2010,-14.0167,-45.9000,precise,n,LC,Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena crisae Vanzolini, 1997",Amphisbaena crisae,"Vanzolini, 1997",Partial,1997,-11.8333,-50.3333,precise,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena cuiabana (Strüssmann & Carvalho, 2001)",Amphisbaena cuiabana,"(Strüssmann & Carvalho, 2001)",Restricted,2001,-15.5961,-56.0967,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena filiformis Ribeiro et al., 2016",Amphisbaena filiformis," Ribeiro et al., 2016",Restricted,2016,-7.2458,-47.7675,precise,s,-,"Ribeiro et al., 2016"
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena kraoh (Vanzolini, 1971)",Amphisbaena kraoh,"(Vanzolini, 1971)",Restricted,1971,-8.9675,-48.1747,geoLoc,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena leeseri Gans, 1964",Amphisbaena leeseri,"Gans, 1964",Restricted,1964,-19.2167,-57.5500,geoLoc,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena maranhensis Gomes & Maciel, 2012",Amphisbaena maranhensis,"Gomes & Maciel, 2012",Restricted,2012,-7.1525,-45.3039,precise,n,DD,Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena mebengokre Ribeiro et al., 2019",Amphisbaena mebengokre,"Ribeiro et al., 2019",Restricted,2019,-16.4569,-51.3781,precise,s,-,"Ribeiro et al., 2019"
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena neglecta Dunn & Piatt, 1936",Amphisbaena neglecta,"Dunn & Piatt, 1936",Restricted,1936,-15.4529,-55.7392,precise,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena persephone Pinna et al., 2014",Amphisbaena persephone,"Pinna et al., 2014",Restricted,2014,-13.8833,-45.7000,precise,s,-,"Pinna et al., 2014"
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena sanctaeritae Vanzolini, 1994",Amphisbaena sanctaeritae,"Vanzolini, 1994",Restricted,1994,-21.7312,-47.4959,precise,n,CR,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena saxosa (Castro-Mello, 2003)",Amphisbaena saxosa,"(Castro-Mello, 2003)",Restricted,2003,-9.7500,-48.3500,precise,n,NT,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena silvestrii Boulenger, 1902",Amphisbaena silvestrii,"Boulenger, 1902",Partial,1902,-15.5989,-56.0949,geoLoc,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena steindachneri Strauch, 1881",Amphisbaena steindachneri,"Strauch, 1881",Restricted,1881,-16.0500,-57.3833,geoLoc,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Amphisbaena,"Amphisbaena talisiae Vanzolini, 1995",Amphisbaena talisiae,"Vanzolini, 1995",Partial,1995,-15.8167,-52.1667,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Dactyloidae,Anolis,"Anolis meridionalis Boettger, 1885",Anolis meridionalis,"Boettger, 1885",Wide,1885,-23.7167,-55.5000,neotype,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis adhara França et al., 2018",Apostolepis adhara,"França et al., 2018",Restricted,2018,-12.8053,-48.2199,Atlas,s,-,França et al 2018
+Snakes,Dipsadidae,Apostolepis,"Apostolepis albicollaris Lema, 2002",Apostolepis albicollaris,"Lema, 2002",Restricted,2002,-15.8475,-47.9364,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis assimilis (Reinhardt, 1861)",Apostolepis assimilis,"(Reinhardt, 1861)",Partial,1861,-19.9833,-43.4500,Atlas,s,LC,Nogueira et al 2019
+Snakes,Dipsadidae,Apostolepis,Apostolepis barrioi Lema 1978,Apostolepis barrioi,Lema 1978,Partial,1978,-23.4667,-56.5167,Atlas,s,-,Nogueira et al 2019
+Snakes,Dipsadidae,Apostolepis,"Apostolepis cerradoensis Lema, 2003",Apostolepis cerradoensis,"Lema, 2003",Restricted,2003,-13.8098,-48.3491,Atlas,n,DD,Nogueira et al 2010; Nogueira et al 2019
+Snakes,Dipsadidae,Apostolepis,"Apostolepis christineae Lema, 2002",Apostolepis christineae,"Lema, 2002",Restricted,2002,-15.6540,-57.2140,Atlas,n,DD,Nogueira et al 2010; Nogueira et al 2019
+Snakes,Dipsadidae,Apostolepis,"Apostolepis flavotorquata (Duméril et al., 1854)",Apostolepis flavotorquata,"(Duméril et al., 1854)",Partial,1854,NA,NA,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis goiasensis Prado, 1942",Apostolepis goiasensis,"Prado, 1942",Partial,1942,-17.7981,-50.9281,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis intermedia Koslowsky, 1898",Apostolepis intermedia,"Koslowsky, 1898",Partial,1898,NA,NA,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis kikoi Santos et al., 2018",Apostolepis kikoi,"Santos et al., 2018",Restricted,2018,-15.4608,-55.7500,Atlas,s,-,"Santos et al., 2018"
+Snakes,Dipsadidae,Apostolepis,"Apostolepis lineata Cope, 1887",Apostolepis lineata,"Cope, 1887",Restricted,1887,-15.3000,-55.8500,Atlas,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis longicaudata Amaral, 1921",Apostolepis longicaudata,"Amaral, 1921",Restricted,1921,-9.1122,-45.9222,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis nelsonjorgei Lema & Renner, 2004",Apostolepis nelsonjorgei,"Lema & Renner, 2004",Partial,2004,-13.8098,-48.3491,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis phillipsae Harvey, 1999",Apostolepis phillipsae,"Harvey, 1999",Restricted,1999,-14.7500,-61.0000,Atlas,s,VU,Nogueira et al 2019
+Snakes,Dipsadidae,Apostolepis,"Apostolepis polylepis Amaral, 1921",Apostolepis polylepis,"Amaral, 1921",Partial,1921,-9.1122,-45.9222,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis sanctaeritae Werner, 1924",Apostolepis sanctaeritae,"Werner, 1924",Partial,2005,-11.0087,-44.5582,Atlas,s,-,Nogueira et al 2010;  Eutiespe-Neto et al 2020
+Snakes,Dipsadidae,Apostolepis,"Apostolepis serrana Lema & Renner, 2006",Apostolepis serrana,"Lema & Renner, 2006",Restricted,2006,-12.8500,-51.7667,Atlas,n,EN,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis striata Lema, 2004",Apostolepis striata,"Lema, 2004",Restricted,2004,-12.6137,-60.0881,Atlas,n,CR,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Apostolepis,"Apostolepis tertulianobeui Lema, 2004",Apostolepis tertulianobeui,"Lema, 2004",Partial,2004,-18.9186,-48.2772,Atlas,s,LC,Nogueira et al 2010; Nogueira et al 2019
+Snakes,Dipsadidae,Apostolepis,"Apostolepis vittata (Cope, 1887)",Apostolepis vittata,"(Cope, 1887)",Restricted,1887,-15.4610,-55.7503,Atlas,n,VU,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Atractus,"Atractus albuquerquei Cunha & Nascimento, 1983",Atractus albuquerquei,"Cunha & Nascimento, 1983",Partial,1983,-2.4189,-48.1522,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Atractus,"Atractus edioi Silva Jr. et al., 2005",Atractus edioi,"Silva Jr. et al., 2005",Restricted,2005,-13.5333,-48.2417,Atlas,n,DD,Nogueira et al 2010
+Snakes,Dipsadidae,Atractus,"Atractus pantostictus Fernandes and Puorto, 1993",Atractus pantostictus,"Fernandes and Puorto, 1993",Partial,1993,-23.3217,-46.7269,Atlas,s,LC,Nogueira et al 2019
+Snakes,Dipsadidae,Atractus,"Atractus spinalis Passos et al., 2013",Atractus spinalis,"Passos et al., 2013",Restricted,2013,-19.2469,-43.5097,Atlas,n,DD,Azevedo et al 2016
+Snakes,Dipsadidae,Atractus,"Atractus stygius Passos et al., 2019",Atractus stygius,"Passos et al., 2019",Partial,2019,-12.4972,-57.8750,Atlas,s,-,Nogueira et al 2019
+Lizards,Gymnophthalmidae,Bachia,"Bachia bresslaui (Amaral, 1935)",Bachia bresslaui,"(Amaral, 1935)",Partial,1935,NA,NA,NA,n,VU,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Gymnophthalmidae,Bachia,"Bachia cacerensis Castrillon & Strüssmann, 1998",Bachia cacerensis,"Castrillon & Strüssmann, 1998",Restricted,1998,-16.3863,-57.9170,precise,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Gymnophthalmidae,Bachia,"Bachia didactyla Freitas et al., 2011",Bachia didactyla,"Freitas et al., 2011",Restricted,2011,-13.5329,-58.7996,precise,n,EN,Azevedo et al 2016
+Lizards,Gymnophthalmidae,Bachia,"Bachia geralista Teixeira et al., 2012",Bachia geralista,"Teixeira et al., 2012",Restricted,2012,-15.1500,-44.3000,precise,n,DD,Azevedo et al 2016
+Lizards,Gymnophthalmidae,Bachia,"Bachia micromela Rodrigues et al., 2007",Bachia micromela,"Rodrigues et al., 2007",Restricted,2007,-8.6333,-48.4167,precise,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Gymnophthalmidae,Bachia,"Bachia oxyrhina Rodrigues et al., 2008",Bachia oxyrhina,"Rodrigues et al., 2008",Restricted,2008,-10.8661,-46.8192,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Gymnophthalmidae,Bachia,"Bachia psamophila Rodrigues et al., 2007",Bachia psamophila,"Rodrigues et al., 2007",Restricted,2007,-10.0333,-48.3833,precise,n,CR,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Viperidae,Bothrops,"Bothrops itapetiningae (Boulenger, 1907)",Bothrops itapetiningae,"(Boulenger, 1907)",Partial,1907,-23.5917,-48.0531,Atlas,n,VU,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Viperidae,Bothrops,"Bothrops marmoratus Silva & Rodrigues, 2008",Bothrops marmoratus,"Silva & Rodrigues, 2008",Partial,2008,-17.7167,-48.1500,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Viperidae,Bothrops,"Bothrops moojeni Hoge, 1966",Bothrops moojeni,"Hoge, 1966",Wide,1866,-15.8858,-47.9983,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Viperidae,Bothrops,"Bothrops pauloensis Amaral, 1925",Bothrops pauloensis,"Amaral, 1925",Partial,1925,-22.1833,-47.3833,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Colubridae,Chironius,"Chironius brazili Hamdan & Fernandes, 2015",Chironius brazili,"Hamdan & Fernandes, 2015",Partial,2015,-20.0747,-43.4075,Atlas,s,-,"Hamdan & Fernandes, 2015"
+Lizards,Sphaerodactylidae,Coleodactylus,"Coleodactylus brachystoma (Amaral, 1935)",Coleodactylus brachystoma,"(Amaral, 1935)",Partial,1935,-13.5000,-48.3500,associated,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Gymnophthalmidae,Colobosaura,"﻿Colobosaura modesta (Reinhardt & Lütken, 1862)",Colobosaura modesta,"(Reinhardt & Lütken, 1862)",Wide,1862,-18.5333,-44.6000,geoLoc,n,LC,Nogueira et al 2010
+Snakes,Colubridae,Drymoluber,"Drymoluber brazili (Gomes, 1918)",Drymoluber brazili,"(Gomes, 1918)",Wide,1918,-19.7483,-47.9319,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Leiosauridae,Enyalius,"Enyalius capetinga Breitman et al., 2018",Enyalius capetinga,"Breitman et al., 2018",Restricted,2018,-15.9467,-47.8686,precise,s,-,"Breitman et al., 2018"
+Snakes,Boidae,Epicrates,"Epicrates crassus Cope, 1862",Epicrates crassus,"Cope, 1862",Wide,1862,NA,NA,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Leptotyphlopidae,Epictia,"Epictia clinorostris Arredondo & Zaher, 2010",Epictia clinorostris,"Arredondo & Zaher, 2010",Restricted,2010,-15.2389,-53.2431,Atlas,s,VU,Nogueira et al 2019
+Snakes,Dipsadidae,Erythrolamprus,"Erythrolamprus maryellenae (Dixon, 1985)",Erythrolamprus maryellenae,"(Dixon, 1985)",Partial,1985,-16.3267,-48.9528,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Tropiduridae,Eurolophosaurus,"Eurolophosaurus nanuzae (Rodrigues, 1981)",Eurolophosaurus nanuzae,"(Rodrigues, 1981)",Restricted,1981,-19.1888,-43.6450,associated,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Phyllodactylidae,Gymnodactylus,"Gymnodactylus amarali Barbour, 1925",Gymnodactylus amarali,"Barbour, 1925",Partial,1925,-9.1000,-45.9167,associated,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Phyllodactylidae,Gymnodactylus,"Gymnodactylus guttulatus Vanzolini, 1982",Gymnodactylus guttulatus,"Vanzolini, 1982",Restricted,1982,-18.2500,-43.6667,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Helicops,"Helicops boitata Moraes-da-Silva et al., 2019",Helicops boitata,"Moraes-da-Silva et al., 2019",Restricted,2019,-16.4226,-56.6702,Atlas,s,-,Nogueira et al 2019
+Snakes,Dipsadidae,Helicops,"Helicops gomesi Amaral, 1921",Helicops gomesi,"Amaral, 1921",Partial,1921,-22.7253,-47.6492,Atlas,s,LC,Nogueira et al 2019
+Snakes,Dipsadidae,Helicops,"Helicops phantasma Moraes-da-Silva et al., 2021 ",Helicops phantasma,"Moraes-da-Silva et al., 2021 ",Partial,2021,-15.3597,-52.4689,Atlas,s,-,Moraes-da-Silva et al 2021
+Lizards,Gymnophthalmidae,Heterodactylus,"Heterodactylus lundii Reinhardt & Luetken, 1862",Heterodactylus lundii,"Reinhardt & Luetken, 1862",Restricted,1862,-17.6667,-44.5833,associated,n,EN,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Hoplocercidae,Hoplocercus,"Hoplocercus spinosus Fitzinger, 1843",Hoplocercus spinosus,"Fitzinger, 1843",Partial,1843,NA,NA,NA,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Teiidae,Kentropyx,"Kentropyx paulensis Boettger, 1893",Kentropyx paulensis,"Boettger, 1893",Partial,1893,NA,NA,NA,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Teiidae,Kentropyx,"Kentropyx vanzoi Gallagher & Dixon, 1980",Kentropyx vanzoi,"Gallagher & Dixon, 1980",Partial,1980,-12.8167,-51.7667,precise,n,NT,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Leposternon,"Leposternon cerradensis Ribeiro et al., 2008",Leposternon cerradensis,"Ribeiro et al., 2008",Restricted,2008,-18.6634,-51.8716,precise,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Amphisbaenidae,Leposternon,"Leposternon maximus Ribeiro et al., 2011",Leposternon maximus,"Ribeiro et al., 2011",Restricted,2011,-14.3537,-46.1941,precise,n,LC,Azevedo et al 2016
+Lizards,Amphisbaenidae,Leposternon,"Leposternon mineiro Ribeiro et al., 2018",Leposternon mineiro,"Ribeiro et al., 2018",Restricted,2018,-17.7631,-46.1533,precise,s,-,"Ribeiro et al., 2018"
+Snakes,Anomalepididae,Liotyphlops,"Liotyphlops schubarti Vanzolini, 1948",Liotyphlops schubarti,"Vanzolini, 1948",Restricted,1948,-21.9961,-47.4258,Atlas,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Anomalepididae,Liotyphlops,"Liotyphlops taylori Marra-Santos & Reis, 2018",Liotyphlops taylori,"Marra-Santos & Reis, 2018",Restricted,2018,-15.6500,-57.2121,Atlas,s,-,"Marra-Santos & Reis, 2018"
+Snakes,Dipsadidae,Lygophis,"Lygophis paucidens (Hoge, 1953)",Lygophis paucidens,"(Hoge, 1953)",Partial,1953,-11.2167,-50.6667,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Scincidae,Maciola,"Manciola guaporicola (Dunn, 1935)",Manciola guaporicola,"(Dunn, 1935)",Partial,1935,-15.0000,-59.9500,geoLoc,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Gymnophthalmidae,Micrablepharus,"Micrablepharus atticolus Rodrigues, 1996",Micrablepharus atticolus,"Rodrigues, 1996",Partial,1996,-17.3000,-53.2000,geoLoc,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Elapidae,Micrurus,"Micrurus brasiliensis Roze, 1967",Micrurus brasiliensis,"Roze, 1967",Partial,1967,-12.1528,-44.9900,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Elapidae,Micrurus,"Micrurus tricolor Hoge, 1956",Micrurus tricolor,"Hoge, 1956",Partial,1956,-19.8000,-57.1667,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016; Nogueira et al 2019
+Snakes,Dipsadidae,Phalotris,"Phalotris cerradensis Silveira, 2020",Phalotris cerradensis,"Silveira, 2020",Restricted,2020,-14.8210,-45.9731,Atlas,s,-,Silveira 2020
+Snakes,Dipsadidae,Phalotris,"Phalotris concolor Ferrarezzi, 1994",Phalotris concolor,"Ferrarezzi, 1994",Restricted,1994,-16.8003,-42.8622,Atlas,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Phalotris,"Phalotris labiomaculatus Lema, 2002",Phalotris labiomaculatus,"Lema, 2002",Restricted,2002,-6.3383,-47.3992,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Phalotris,"Phalotris lativittatus Ferrarezzi, 1994",Phalotris lativittatus,"Ferrarezzi, 1994",Partial,1994,-21.6033,-48.3658,Atlas,n,NT,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Phalotris,"Phalotris matogrossensis Lema et al., 2005",Phalotris matogrossensis,"Lema et al., 2005",Partial,2005,-15.5961,-56.0967,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Phalotris,"Phalotris mertensi (Hoge, 1955)",Phalotris mertensi,"(Hoge, 1955)",Partial,1955,-21.3108,-47.5656,Atlas,n,LC,Nogueira et al 2019
+Snakes,Dipsadidae,Phalotris,"Phalotris multipunctatus Puorto & Ferrarezzi, 1994",Phalotris multipunctatus,"Puorto & Ferrarezzi, 1994",Partial,1994,-22.2451,-48.0635,Atlas,n,EN,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Phalotris,"Phalotris nasutus (Gomes, 1915)",Phalotris nasutus,"(Gomes, 1915)",Partial,1915,-19.7500,-47.9167,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Philodryas,"Philodryas livida (Amaral, 1923)",Philodryas livida,"(Amaral, 1923)",Partial,1923,-20.0833,-56.7500,Atlas,n,VU,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Philodryas,"Philodryas mattogrossensis Koslowsky, 1898",Philodryas mattogrossensis,"Koslowsky, 1898",Partial,1898,-20.2406,-56.3783,Atlas,n,LC,Nogueira et al 2010; Nogueira et al 2019
+Lizards,Gymnophthalmidae,Placosoma,"Placosoma cipoense Cunha, 1966",Placosoma cipoense,"Cunha, 1966",Restricted,1966,-19.3333,-43.5333,geoLoc,n,EN,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Gymnophthalmidae,Psilops,"Psilops seductus Rodrigues et al., 2017",Psilops seductus,"Rodrigues et al., 2017",Restricted,2017,-13.8833,-45.7000,precise,s,-,"Rodrigues et al., 2017"
+Snakes,Dipsadidae,Rhachidelus,"Rhachidelus brazili Boulenger, 1908",Rhachidelus brazili,"Boulenger, 1908",Partial,1908,NA,NA,Atlas,n,LC,Azevedo et al 2016;
+Lizards,Gymnophthalmidae,Rhachisaurus,"Rhachisaurus brachylepis (Dixon, 1974)",Rhachisaurus brachylepis,"(Dixon, 1974)",Restricted,1974,-19.2281,-43.5769,geoLoc,n,DD,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Teiidae,Salvator,"Salvator duseni (Lönnberg, 1910)",Salvator duseni,"(Lönnberg, 1910)",Partial,1910,NA,NA,NA,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Leptotyphlopidae,Siagonodon,"Siagonodon acutirostris Pinto & Curcio, 2011",Siagonodon acutirostris,"Pinto & Curcio, 2011",Restricted,2011,-11.5736,-47.1703,Atlas,n,LC,Azevedo et al 2016
+Snakes,Colubridae,Simophis,"Simophis rhinostoma (Schlegel, 1837)",Simophis rhinostoma,"(Schlegel, 1837)",Partial,1837,NA,NA,Atlas,n,LC,Azevedo et al 2016
+Lizards,Tropiduridae,Stenocercus,"Stenocercus albolineatus Teixeira et al., 2016",Stenocercus albolineatus,"Teixeira et al., 2016",Restricted,2015,-15.1167,-58.9500,precise,s,-,"Teixeira et al., 2015"
+Lizards,Tropiduridae,Stenocercus,"Stenocercus canastra Avila-Pires et al., 2019",Stenocercus canastra,"Avila-Pires et al., 2019",Restricted,2019,-20.2439,-46.5489,precise,s,-,Ávila-Pires et al 2019
+Lizards,Tropiduridae,Stenocercus,"Stenocercus quinarius Nogueira & Rodrigues, 2006",Stenocercus quinarius,"Nogueira & Rodrigues, 2006",Restricted,2006,-15.2536,-45.8889,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Tropiduridae,Stenocercus,"Stenocercus sinesaccus Torres-Carvajal, 2005",Stenocercus sinesaccus,"Torres-Carvajal, 2005",Partial,2005,-15.4333,-55.7500,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Thamnodynastes,"Thamnodynastes rutilus (Prado, 1942)",Thamnodynastes rutilus,"(Prado, 1942)",Partial,1942,-22.2914,-49.5528,Atlas,n,LC,Nogueira et al 2019
+Snakes,Leptotyphlopidae,Trilepida,"Trilepida brasiliensis (Laurent, 1949)",Trilepida brasiliensis,"(Laurent, 1949)",Wide,1949,-12.1528,-44.9900,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Leptotyphlopidae,Trilepida,"Trilepida fuliginosa (Passos et al., 2006)",Trilepida fuliginosa,"(Passos et al., 2006)",Partial,2006,-16.2013,-46.3211,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Leptotyphlopidae,Trilepida,"Trilepida jani (Pinto & Fernandes, 2012)",Trilepida jani,"(Pinto & Fernandes, 2012)",Restricted,2012,-19.9208,-43.9378,Atlas,n,LC,Azevedo et al 2016
+Snakes,Leptotyphlopidae,Trilepida,"Trilepida koppesi (Amaral, 1955)",Trilepida koppesi,"(Amaral, 1955)",Partial,1955,-20.4422,-54.8603,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Tropidophiidae,Tropidophis,"Tropidophis preciosus Curcio et al., 2012",Tropidophis preciosus,"Curcio et al., 2012",Restricted,2012,-18.2833,-43.9833,Atlas,n,DD,Azevedo et al 2016
+Lizards,Tropiduridae,Tropidurus,"Tropidurus callathelys Harvey & Gutberlet, 1998",Tropidurus callathelys,"Harvey & Gutberlet, 1998",Restricted,1998,-13.6000,-60.9000,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Tropiduridae,Tropidurus,"Tropidurus chromatops Harvey & Gutberlet, 1998",Tropidurus chromatops,"Harvey & Gutberlet, 1998",Restricted,1998,-13.6000,-60.9000,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Tropiduridae,Tropidurus,"Tropidurus itambere Rodrigues, 1987",Tropidurus itambere,"Rodrigues, 1987",Partial,1987,-23.5017,-47.4581,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Tropiduridae,Tropidurus,"Tropidurus montanus Rodrigues, 1987",Tropidurus montanus,"Rodrigues, 1987",Partial,1987,-19.2946,-43.5944,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Tropiduridae,Tropidurus,"﻿Tropidurus oreadicus Rodrigues, 1987",Tropidurus oreadicus,"Rodrigues, 1987",Partial,1987,-15.6178,-46.4233,precise,n,LC,Nogueira et al 2010
+Lizards,Teiidae,Tupinambis,"Tupinambis matipu Silva et al., 2018",Tupinambis matipu,"Silva et al., 2018",Partial,2018,-13.0596,-52.3813,precise,s,-,"Silva et al., 2018"
+Lizards,Teiidae,Tupinambis,"Tupinambis quadrilineatus Manzani & Abe, 1997",Tupinambis quadrilineatus,"Manzani & Abe, 1997",Partial,1997,-16.2167,-51.4167,precise,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Lizards,Gymnophthalmidae,Vanzosaura,"Vanzosaura savanicola Recoder et al., 2014",Vanzosaura savanicola,"Recoder et al., 2014",Partial,2014,-11.2333,-46.9167,precise,s,LC,Recoder et al 2014
+Snakes,Dipsadidae,Xenodon,"Xenodon matogrossensis (Scrocchi & Cruz, 1993)",Xenodon matogrossensis,"(Scrocchi & Cruz, 1993)",Partial,1993,-20.2406,-56.3783,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
+Snakes,Dipsadidae,Xenodon,"Xenodon nattereri (Steindachner, 1867)",Xenodon nattereri,"(Steindachner, 1867)",Wide,1867,NA,NA,Atlas,n,LC,Nogueira et al 2010; Azevedo et al 2016
