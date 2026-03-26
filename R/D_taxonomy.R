@@ -1,6 +1,3 @@
-
-
-
 list <- read.csv(here::here("data", "spplist.csv"))
 
 library(letsRept)
@@ -22,3 +19,18 @@ reptSearch("Mesotes rutilus", getRef = TRUE)
 split <- reptSplitCheck(matched, pubDate = 2000, cores = 9)
 
 reptSearch("Tropidurus madeiramamore", getRef = TRUE)
+
+
+# checking SALVE nomenclature ---------------------------------------------
+
+db <- read.csv(here::here("data", "br_squamata_270325.csv"))
+length(unique(db$species))
+
+squam <- unique(db$species)
+
+review <- reptCompare(squam, filter = "review")
+matched <- reptCompare(squam, filter = "matched")
+
+
+br_squam_rdb <- reptAdvancedSearch(location = "Brazil", higher = "squamata")
+
