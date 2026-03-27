@@ -1,47 +1,75 @@
-# loading and simplifying SALVE database ----------------------------------
-library(readxl)
+# SALVE species list manipulation -----------------------------------------
+names(list_raw)
 
+list_raw <- list_raw[,c(4:7, 13:14, 16, 22)]
+head(list_raw)
+
+names(list_raw) <- c("order", "family", "genus", "species", "evalDate", "threatStatus", "criteria", "biomes")
+
+list_raw <- list_raw[list_raw$order %in% c("Squamata", "Serpentes"),]
+list_raw$order[list_raw$order == "Serpentes"] <- "Squamata"
+
+table(list_raw$threatStatus)
+list_raw$threatStatus[list_raw$threatStatus=="Menos Preocupante"] <- "LC"
+list_raw$threatStatus[list_raw$threatStatus=="Quase Ameaçada"] <- "NT"
+list_raw$threatStatus[list_raw$threatStatus=="Vulnerável"] <- "VU"
+list_raw$threatStatus[list_raw$threatStatus=="Em Perigo"] <- "EN"
+list_raw$threatStatus[list_raw$threatStatus=="Criticamente em Perigo"] <- "CR"
+list_raw$threatStatus[list_raw$threatStatus=="Dados Insuficientes"] <- "DD"
+
+write.table(list_raw, here::here("data","processed", "lists", "salve-squamata-simplified.txt"),
+            fileEncoding = "UTF8",
+            sep= "\t",
+            row.names = FALSE)
+
+# loading and simplifying SALVE database ----------------------------------
 dataFiles <- c(dir(here::here("data", "distribution", "salve-raw")))
 
-my_data <- read_excel(here::here("data", "distribution", "salve-raw", dataFiles[1]))
-
-names(my_data)
+my_data <- read.csv(here::here("data", "distribution", "salve-raw", dataFiles[1]))
 
 for(i in 2:length(dataFiles))
 {
-  my_data2 <- read_excel(here::here("data", "distribution", "salve-raw", dataFiles[i]))
+  my_data2 <- read.csv(here::here("data", "distribution", "salve-raw", dataFiles[i]))
   my_data <- as.data.frame(rbind(my_data, my_data2))
 }
 
-# checking for nomenclature issues between distribution and assess --------
-unique(my_data$Espécie)[which(!unique(my_data$Espécie) %in% unique(list$Reptile.Database))] 
+names(my_data)
 
-#three species with wrong nomenclature: Apostolepis tertulianobeui, Liotyphlops beui and Liotyphlops sousai
-my_data$Espécie[my_data$Espécie=="Apostolepis tertulianobeui"] <- "Apostolepis assimilis" #Following Reptile Database
-my_data$Espécie[my_data$Espécie%in%c("Liotyphlops beui","Liotyphlops sousai")] <- "Liotyphlops ternetzii" #Following Reptile Database
+db <- my_data[,c(4,5,7,10,11)] #especie, latitude, longitude
+names(db) <- c("order", "family", "species", "latitude", "longitude")
+str(db)
+head(db)
 
-unique(my_data$Espécie)[which(!unique(my_data$Espécie) %in% unique(list$salve))] #all fixed between distribution data and list of species
+unique(db$order)
 
-db <- my_data[,c(7,11,12)] #Espécie, Latitude, Longitude
-names(db) <- c("species", "latitude", "longitude")
-str(db) #coordinates read as character.
+db <- db[db$order %in% c("Squamata", "Serpentes"),]
+db$order[db$order == "Serpentes"] <- "Squamata"
 
-# fixing coordinates data attribute as numeric ----------------------------
+db <- db[,-1]
 
-coords <- db[,c(2,3)] #extracting coordinates
-str(coords) #coordinates read as character
-coords$lat <- gsub(",", ".", coords$latitude) #substitution of commas to dot as decimal separator
-coords$long <- gsub(",", ".", coords$longitude) #substitution of commas to dot as decimal separator
-
-coords$lat <- round(as.numeric(coords$lat), 6) #treating as numeric and rounding
-coords$long <- round(as.numeric(coords$long), 6) #treating as numeric and rounding
-str(coords)
-
-db$latitude <- coords$lat
-db$longitude <- coords$long
+# proceed to select only unique records -----------------------------------
+db$unique <- paste(db$family, db$species, db$latitude, db$longitude, sep=",")
 
 head(db)
-str(db) #coordinates corrected
+
+uniquerec <- data.frame(unique(db$unique)) #Seleciona combinacoes unicas de spp+lat+long da coluna combinada
+#100976 unique records
+
+head(uniquerec)
+
+db_unique <- tidyr::separate(data=uniquerec, col="unique.db.unique.", 
+                             into=c("family","species", "latitude", "longitude"), sep=",",
+                             convert=TRUE) #funcao de separacao
+
+head(db_unique)
+db_unique <- db_unique[order(db_unique$species),]
+
+###########################################################################
+# save unique records database --------------------------------------------
+write.csv(db_unique, here::here("data", "distribution", "salve-combined.csv"), row.names = FALSE)
+###########################################################################
+
+
 
 # loading Micrurus obscurus data from Nogueira et al. 2019 ----------------
 mobscurus <- read.csv(here::here("data", "distribution", "added_spp", "m_obscurus_atlas.csv"))
@@ -76,25 +104,3 @@ head(db)
 write.table(db, here::here("data", "distribution", "salve-combined", "dbSalve_short.txt"), fileEncoding = "utf-8", sep=",", row.names = FALSE) #seems to work!
 ###########################################################################
 
-# proceed to select only unique records -----------------------------------
-db <- db_unique 
-db$unique <- paste(db$species, db$latitude, db$longitude, sep=",")
-
-head(db)
-
-uniquerec <- data.frame(unique(db$unique)) #Seleciona combinacoes unicas de spp+lat+long da coluna combinada
-#83622 unique records
-
-head(uniquerec)
-
-db_unique <- tidyr::separate(data=uniquerec, col="unique.db.unique.", 
-                     into=c("species", "latitude", "longitude"), sep=",",
-                     convert=TRUE) #funcao de separacao
-
-head(db_unique)
-db_unique <- db_unique[order(db_unique$species),]
-
-###########################################################################
-# save unique records database --------------------------------------------
-write.csv(db_unique, here::here("data", "distribution", "salve-combined", "db_unique.csv"), row.names = FALSE)
-###########################################################################
