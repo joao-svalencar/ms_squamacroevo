@@ -3,4 +3,8 @@ list_simple <- read.table(here::here("data", "processed", "lists", "salve-squama
 
 list <- read.table(here::here("data", "processed", "lists", "salve-squamata-taxonomy-reviewed.txt"), h = T, sep = "\t")
 
-tree <- ape::read.tree(here::here("data", "phylogenetic", "title_pruned_br.tre")) #phylogenetic tree (title et al 2024)
+tree_raw <- ape::read.tree(here::here("data", "raw","phylogeny", "main_title.tre")) #phylogenetic tree (title et al 2024)
+tree_pruned <- ape::read.tree(here::here("data", "processed","phylogeny", "title_br.tre")) #pruned to SALVE species
+
+repttraits_raw <- read.csv(here::here("data", "raw","traits", "repttraits-raw.csv"))
+squambase_raw <- read.csv(here::here("data", "raw","traits", "squambase-raw.csv"))

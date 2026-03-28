@@ -1,794 +1,794 @@
-query	RDB	status	order	family	genus	evalDate	threatStatus	criteria	biomes
-Acratosaura mentalis	Acratosaura mentalis	up_to_date	Squamata	Gymnophthalmidae	Acratosaura	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Acratosaura spinosa	Acratosaura spinosa	up_to_date	Squamata	Gymnophthalmidae	Acratosaura	Apr-21	EN	B1ab(iii)	Caatinga
-Taeniophallus occipitalis	Adelphostigma occipitalis	updated	Squamata	Dipsadidae	Taeniophallus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Taeniophallus quadriocellatus	Adelphostigma quadriocellata	updated	Squamata	Dipsadidae	Taeniophallus	Nov-19	LC		Amaz™nia
-Alexandresaurus camacan	Alexandresaurus camacan	up_to_date	Squamata	Gymnophthalmidae	Alexandresaurus	Apr-21	VU	B1ab(iii)	Mata Atl‰ntica
-Alopoglossus amazonius	Alopoglossus amazonius	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Apr-21	LC		Amaz™nia
-Alopoglossus angulatus	Alopoglossus angulatus	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Oct-20	LC		Amaz™nia
-Alopoglossus atriventris	Alopoglossus atriventris	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Oct-20	LC		Amaz™nia
-Alopoglossus avilapiresae	Alopoglossus avilapiresae	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Apr-21	LC		Amaz™nia
-Alopoglossus brevifrontalis	Alopoglossus brevifrontalis	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Oct-20	LC		Amaz™nia
-Alopoglossus buckleyi	Alopoglossus buckleyi	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Apr-21	LC		Amaz™nia
-Alopoglossus collii	Alopoglossus collii	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Apr-21	VU	"B1ab(ii,iii)"	Amaz™nia
-Alopoglossus meloi	Alopoglossus meloi	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Apr-21	LC		Amaz™nia
-Alopoglossus theodorusi	Alopoglossus theodorusi	up_to_date	Squamata	Alopoglossidae	Alopoglossus	Apr-21	LC		Amaz™nia
-Amapasaurus tetradactylus	Amapasaurus tetradactylus	up_to_date	Squamata	Gymnophthalmidae	Amapasaurus	Oct-20	LC		Amaz™nia
-Ameiva ameiva	Ameiva ameiva	up_to_date	Squamata	Teiidae	Ameiva	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Ameiva jacuba	Ameiva jacuba	up_to_date	Squamata	Teiidae	Ameiva	Mar-21	VU	B1ab(iii)+2ab(iii)	Cerrado
-Ameiva parecis	Ameiva parecis	up_to_date	Squamata	Teiidae	Ameiva	Apr-22	EN	B2ab(iii)	"Amaz™nia, Cerrado"
-Ameivula cipoensis	Ameivula cipoensis	up_to_date	Squamata	Teiidae	Ameivula	Mar-21	EN	B1ab(iii)+2ab(iii)	Cerrado
-Ameivula confusioniba	Ameivula confusioniba	up_to_date	Squamata	Teiidae	Ameivula	Apr-21	LC		"Caatinga, Cerrado"
-Ameivula jalapensis	Ameivula jalapensis	up_to_date	Squamata	Teiidae	Ameivula	Mar-21	LC		Cerrado
-Ameivula mumbuca	Ameivula mumbuca	up_to_date	Squamata	Teiidae	Ameivula	Oct-20	LC		Cerrado
-Ameivula nativo	Ameivula nativo	up_to_date	Squamata	Teiidae	Ameivula	Mar-21	NT	A2ac	Mata Atl‰ntica
-Ameivula nigrigula	Ameivula nigrigula	up_to_date	Squamata	Teiidae	Ameivula	Apr-21	LC		"Caatinga, Cerrado"
-Ameivula ocellifera	Ameivula ocellifera	up_to_date	Squamata	Teiidae	Ameivula	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Ameivula pyrrhogularis	Ameivula pyrrhogularis	up_to_date	Squamata	Teiidae	Ameivula	Apr-21	LC		Caatinga
-Ameivula xacriaba	Ameivula xacriaba	up_to_date	Squamata	Teiidae	Ameivula	Mar-21	LC		Cerrado
-Amerotyphlops amoipira	Amerotyphlops amoipira	up_to_date	Squamata	Typhlopidae	Amerotyphlops	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Amerotyphlops arenensis	Amerotyphlops arenensis	up_to_date	Squamata	Typhlopidae	Amerotyphlops	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Amerotyphlops brongersmianus	Amerotyphlops brongersmianus	up_to_date	Squamata	Typhlopidae	Amerotyphlops	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal, Sistema Costeiro-Marinho"
-Amerotyphlops minuisquamus	Amerotyphlops minuisquamus	up_to_date	Squamata	Typhlopidae	Amerotyphlops	Nov-19	LC		Amaz™nia
-Amerotyphlops paucisquamus	Amerotyphlops paucisquamus	up_to_date	Squamata	Typhlopidae	Amerotyphlops	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Amerotyphlops reticulatus	Amerotyphlops reticulatus	up_to_date	Squamata	Typhlopidae	Amerotyphlops	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Sistema Costeiro-Marinho"
-Amerotyphlops yonenagae	Amerotyphlops yonenagae	up_to_date	Squamata	Typhlopidae	Amerotyphlops	Nov-19	DD		Caatinga
-Amnesteophis melanauchen	Amnesteophis melanauchen	up_to_date	Squamata	Dipsadidae	Amnesteophis	Nov-19	DD		
-Echinanthera amoena	Amnisiophis amoenus	updated	Squamata	Dipsadidae	Echinanthera	Nov-19	LC		Mata Atl‰ntica
-Amphisbaena absaberi	Amphisbaena absaberi	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	DD		Pantanal
-Amphisbaena acangaoba	Amphisbaena acangaoba	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	EN	B1ab(iii)+2ab(iii)	Caatinga
-Amphisbaena acrobeles	Amphisbaena acrobeles	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	LC		Cerrado
-Amphisbaena alba	Amphisbaena alba	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Amphisbaena anaemariae	Amphisbaena anaemariae	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Cerrado, Mata Atl‰ntica"
-Amphisbaena anomala	Amphisbaena anomala	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado"
-Amphisbaena arda	Amphisbaena arda	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	VU	B1ab(iii)	Cerrado
-Amphisbaena arenaria	Amphisbaena arenaria	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	EN	B1ab(iii)	Caatinga
-Amphisbaena arenicola	Amphisbaena arenicola	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	NT		Mata Atl‰ntica
-Amphisbaena bahiana	Amphisbaena bahiana	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	EN	B1ab(iii)	"Caatinga, Mata Atl‰ntica"
-Amphisbaena bedai	Amphisbaena bedai	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		Cerrado
-Amphisbaena bilabialata	Amphisbaena bilabialata	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Cerrado"
-Amphisbaena brasiliana	Amphisbaena brasiliana	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Cerrado"
-Amphisbaena brevis	Amphisbaena brevis	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	DD		Cerrado
-Amphisbaena caetitensis	Amphisbaena caetitensis	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	DD		Caatinga
-Amphisbaena caiari	Amphisbaena caiari	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	NT		Amaz™nia
-Amphisbaena camura	Amphisbaena camura	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Cerrado, Pantanal"
-Amphisbaena carli	Amphisbaena carli	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	VU	"B1ab(ii,iii)"	Cerrado
-Amphisbaena carvalhoi	Amphisbaena carvalhoi	updated	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	LC		"Caatinga, Mata Atl‰ntica"
-Amphisbaena crisae	Amphisbaena crisae	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	LC		Cerrado
-Amphisbaena cuiabana	Amphisbaena cuiabana	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Cerrado"
-Amphisbaena cunhai	Amphisbaena cunhai	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		Amaz™nia
-Amphisbaena darwinii	Amphisbaena darwinii	updated	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Amphisbaena dubia	Amphisbaena dubia	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		Mata Atl‰ntica
-Amphisbaena filiformis	Amphisbaena filiformis	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	DD		Cerrado
-Amphisbaena frontalis	Amphisbaena frontalis	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	LC	B1ab(iii)	"Amaz™nia, Caatinga, Cerrado"
-Amphisbaena fuliginosa	Amphisbaena fuliginosa	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Amphisbaena hastata	Amphisbaena hastata	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Caatinga, Cerrado"
-Amphisbaena heathi	Amphisbaena heathi	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	VU	"B1ab(ii,iii)"	"Caatinga, Mata Atl‰ntica"
-Amphisbaena hiata	Amphisbaena hiata	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	DD		Pantanal
-Amphisbaena hogei	Amphisbaena hogei	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Cerrado, Mata Atl‰ntica"
-Amphisbaena hoogmoedi	Amphisbaena hoogmoedi	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	DD		Amaz™nia
-Amphisbaena ignatiana	Amphisbaena ignatiana	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	LC		"Caatinga, Mata Atl‰ntica"
-Amphisbaena kingii	Amphisbaena kingii	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Mata Atl‰ntica, Pampa"
-Amphisbaena kiriri	Amphisbaena kiriri	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	EN	B1ab(iii)	Caatinga
-Amphisbaena kraoh	Amphisbaena kraoh	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		Cerrado
-Amphisbaena leeseri	Amphisbaena leeseri	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Amphisbaena leucocephala	Amphisbaena leucocephala	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	VU	B1ab(iii)+2ab(iii)	Mata Atl‰ntica
-Amphisbaena littoralis	Amphisbaena littoralis	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	VU	"B1ab(ii,iii)+2ab(ii,iii)"	"Caatinga, Mata Atl‰ntica"
-Amphisbaena longinqua	Amphisbaena longinqua	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	DD		Caatinga
-Amphisbaena maranhensis	Amphisbaena maranhensis	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	DD		Cerrado
-Amphisbaena mebengokre	Amphisbaena mebengokre	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	DD		Cerrado
-Amphisbaena mertensii	Amphisbaena mertensii	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Cerrado, Mata Atl‰ntica"
-Amphisbaena metallurga	Amphisbaena metallurga	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	EN	B1ab(iii)	Mata Atl‰ntica
-Amphisbaena miringoera	Amphisbaena miringoera	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Amphisbaena mitchelli	Amphisbaena mitchelli	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		Amaz™nia
-Amphisbaena mongoyo	Amphisbaena mongoyo	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	DD		Mata Atl‰ntica
-Amphisbaena munoai	Amphisbaena munoai	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	NT		Pampa
-Amphisbaena nana	Amphisbaena nana	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	LC		"Mata Atl‰ntica, Pampa"
-Amphisbaena neglecta	Amphisbaena neglecta	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	DD		Cerrado
-Amphisbaena nigricauda	Amphisbaena nigricauda	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	VU	"B1ab(ii,iii)"	Mata Atl‰ntica
-Amphisbaena persephone	Amphisbaena persephone	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	VU	D2	Cerrado
-Amphisbaena pretrei	Amphisbaena pretrei	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Amphisbaena prunicolor	Amphisbaena prunicolor	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Amphisbaena ridleyi	Amphisbaena ridleyi	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	EN	"B1ab(iii,v)+2ab(iii,v)"	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Amphisbaena roberti	Amphisbaena roberti	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Amphisbaena sanctaeritae	Amphisbaena sanctaeritae	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	EN	B1ab(iii)	Cerrado
-Amphisbaena saxosa	Amphisbaena saxosa	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	EN	"B1ab(ii,iii)"	Cerrado
-Amphisbaena silvestrii	Amphisbaena silvestrii	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Cerrado, Pantanal"
-Amphisbaena slevini	Amphisbaena slevini	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		Amaz™nia
-Amphisbaena steindachneri	Amphisbaena steindachneri	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Cerrado, Pantanal"
-Amphisbaena supernumeraria	Amphisbaena supernumeraria	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	EN	B1ab(iii)+2ab(iii)	"Caatinga, Mata Atl‰ntica"
-Amphisbaena talisiae	Amphisbaena talisiae	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	LC		Cerrado
-Amphisbaena tiaraju	Amphisbaena tiaraju	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Mar-21	VU	"B1ab(ii,iii)"	Mata Atl‰ntica
-Amphisbaena tragorrhectes	Amphisbaena tragorrhectes	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		Amaz™nia
-Amphisbaena uroxena	Amphisbaena uroxena	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Apr-21	EN	B1ab(iii)	Caatinga
-Amphisbaena vanzolinii	Amphisbaena vanzolinii	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		Amaz™nia
-Amphisbaena vermicularis	Amphisbaena vermicularis	up_to_date	Squamata	Amphisbaenidae	Amphisbaena	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Anilius scytale	Anilius scytale	up_to_date	Squamata	Aniliidae	Anilius	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado"
-Norops auratus	Anolis auratus	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Norops bombiceps	Anolis bombiceps	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Norops brasiliensis	Anolis brasiliensis	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Norops chrysolepis	Anolis chrysolepis	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Dactyloa dissimilis	Anolis dissimilis	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Norops fuscoauratus	Anolis fuscoauratus	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Norops meridionalis	Anolis meridionalis	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Dactyloa nasofrontalis	Anolis nasofrontalis	updated	Squamata	Dactyloidae	Anolis	Mar-21	CR	B1ab(iii)	Mata Atl‰ntica
-Dactyloa neglecta	Anolis neglectus	updated	Squamata	Dactyloidae	Anolis	Mar-21	DD		Mata Atl‰ntica
-Norops ortonii	Anolis ortonii	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Dactyloa phyllorhina	Anolis phyllorhinus	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Norops planiceps	Anolis planiceps	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Dactyloa pseudotigrina	Anolis pseudotigrinus	updated	Squamata	Dactyloidae	Anolis	Mar-21	CR	B1ab(iii)	Mata Atl‰ntica
-Dactyloa punctata	Anolis punctatus	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Norops scypheus	Anolis scypheus	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Norops williamsii	Anolis sericeus	updated	Squamata	Dactyloidae	Anolis	Apr-21	DD		
-Norops tandai	Anolis tandai	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Norops trachyderma	Anolis trachyderma	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Dactyloa transversalis	Anolis transversalis	updated	Squamata	Dactyloidae	Anolis	Oct-20	LC		Amaz™nia
-Anotosaura collaris	Anotosaura collaris	up_to_date	Squamata	Gymnophthalmidae	Anotosaura	Apr-21	EN	B1ab(iii)+2ab(iii)	Caatinga
-Anotosaura vanzolinia	Anotosaura vanzolinia	up_to_date	Squamata	Gymnophthalmidae	Anotosaura	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Apostolepis adhara	Apostolepis adhara	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	DD		Cerrado
-Apostolepis albicollaris	Apostolepis albicollaris	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		Cerrado
-Apostolepis ambiniger	Apostolepis ambiniger	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Cerrado, Pantanal"
-Apostolepis arenaria	Apostolepis arenaria	up_to_date	Squamata	Dipsadidae	Apostolepis	Jul-21	EN	B1ab(iii)	Caatinga
-Apostolepis assimilis	Apostolepis assimilis	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Apostolepis borellii	Apostolepis borellii	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		Pantanal
-Apostolepis cearensis	Apostolepis cearensis	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Apostolepis christineae	Apostolepis christineae	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Amaz™nia, Cerrado"
-Apostolepis dimidiata	Apostolepis dimidiata	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Apostolepis flavotorquata	Apostolepis flavotorquata	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Apostolepis gaboi	Apostolepis gaboi	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	VU	B1ab(iii)	"Caatinga, Cerrado"
-Apostolepis goiasensis	Apostolepis goiasensis	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Apostolepis intermedia	Apostolepis intermedia	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
-Apostolepis kikoi	Apostolepis kikoi	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	DD		Cerrado
-Apostolepis lineata	Apostolepis lineata	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	DD		Cerrado
-Apostolepis longicaudata	Apostolepis longicaudata	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Apostolepis nelsonjorgei	Apostolepis nelsonjorgei	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Amaz™nia, Cerrado"
-Apostolepis nigrolineata	Apostolepis nigrolineata	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		Amaz™nia
-Apostolepis nigroterminata	Apostolepis nigroterminata	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
-Apostolepis phillipsi	Apostolepis phillipsae	updated	Squamata	Dipsadidae	Apostolepis	Nov-19	EN	B1ab(iii)	Amaz™nia
-Apostolepis polylepis	Apostolepis polylepis	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		Cerrado
-Apostolepis quinquelineata	Apostolepis quinquelineata	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		Amaz™nia
-Apostolepis quirogai	Apostolepis quirogai	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	EN	B1ab(iii)	Mata Atl‰ntica
-Apostolepis sanctaeritae	Apostolepis sanctaeritae	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Apostolepis serrana	Apostolepis serrana	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	DD		Cerrado
-Apostolepis striata	Apostolepis striata	up_to_date	Squamata	Dipsadidae	Apostolepis	Jul-21	VU	B1ab(iii)	Amaz™nia
-Apostolepis thalesdelemai	Apostolepis thalesdelemai	up_to_date	Squamata	Dipsadidae	Apostolepis	Nov-19	VU	B1ab(iii)+2ab(iii)	Caatinga
-Apostolepis vittata	Apostolepis vittata	up_to_date	Squamata	Dipsadidae	Apostolepis	Jun-21	EN	B1ab(iii)+2ab(iii)	Cerrado
-Arthrosaura kockii	Arthrosaura kockii	up_to_date	Squamata	Gymnophthalmidae	Arthrosaura	Oct-20	LC		Amaz™nia
-Arthrosaura reticulata	Arthrosaura reticulata	up_to_date	Squamata	Gymnophthalmidae	Arthrosaura	Oct-20	LC		"Amaz™nia, Cerrado"
-Arthrosaura versteegii	Arthrosaura versteegii	up_to_date	Squamata	Gymnophthalmidae	Arthrosaura	Apr-21	LC		Amaz™nia
-Aspronema dorsivittatum	Aspronema dorsivittatum	up_to_date	Squamata	Mabuyidae	Aspronema	Oct-20	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Atractus aboiporu	Atractus aboiporu	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus akerios	Atractus akerios	up_to_date	Squamata	Dipsadidae	Atractus	Oct-22	LC		Amaz™nia
-Atractus albuquerquei	Atractus albuquerquei	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Atractus alphonsehogei	Atractus alphonsehogei	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus altagratiae	Atractus altagratiae	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus badius	Atractus badius	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus boimirim	Atractus boimirim	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus caete	Atractus caete	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	EN	B1ab(iii)	Mata Atl‰ntica
-Atractus caxiuana	Atractus caxiuana	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus collaris	Atractus collaris	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus dapsilis	Atractus dapsilis	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus edioi	Atractus edioi	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	DD		Cerrado
-Atractus elaps	Atractus elaps	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus emmeli	Atractus emmeli	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus flammigerus	Atractus flammigerus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus francoi	Atractus francoi	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Mata Atl‰ntica
-Atractus guentheri	Atractus guentheri	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Mata Atl‰ntica
-Atractus hoogmoedi	Atractus hoogmoedi	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	DD		Amaz™nia
-Atractus insipidus	Atractus insipidus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus latifrons	Atractus latifrons	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
-Atractus maculatus	Atractus maculatus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Mata Atl‰ntica
-Atractus major	Atractus major	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus natans	Atractus natans	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus nawa	Atractus nawa	up_to_date	Squamata	Dipsadidae	Atractus	Oct-22	LC		Amaz™nia
-Atractus pantostictus	Atractus pantostictus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Atractus paraguayensis	Atractus paraguayensis	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Atractus poeppigi	Atractus poeppigi	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus potschi	Atractus potschi	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Caatinga, Mata Atl‰ntica"
-Atractus reticulatus	Atractus reticulatus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Atractus riveroi	Atractus riveroi	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus ronnie	Atractus ronnie	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	VU	B2ab(iii)	Caatinga
-Atractus serranus	Atractus serranus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Mata Atl‰ntica
-Atractus snethlageae	Atractus snethlageae	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Amaz™nia, Cerrado"
-Atractus spinalis	Atractus spinalis	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	DD		Cerrado
-Atractus stygius	Atractus stygius	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Amaz™nia, Cerrado"
-Atractus surucucu	Atractus surucucu	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus tartarus	Atractus tartarus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Amaz™nia, Cerrado"
-Atractus thalesdelemai	Atractus thalesdelemai	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	EN	B1ab(iii)	Mata Atl‰ntica
-Atractus torquatus	Atractus torquatus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus trefauti	Atractus trefauti	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus trihedrurus	Atractus trihedrurus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Mata Atl‰ntica
-Atractus trilineatus	Atractus trilineatus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Atractus zebrinus	Atractus zebrinus	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Atractus zidoki	Atractus zidoki	up_to_date	Squamata	Dipsadidae	Atractus	Nov-19	LC		Amaz™nia
-Bachia bresslaui	Bachia bresslaui	up_to_date	Squamata	Gymnophthalmidae	Bachia	Mar-21	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Bachia cacerensis	Bachia cacerensis	up_to_date	Squamata	Gymnophthalmidae	Bachia	Mar-21	DD		Pantanal
-Bachia didactyla	Bachia didactyla	up_to_date	Squamata	Gymnophthalmidae	Bachia	Apr-21	EN	"B1ab(ii,iii)"	"Amaz™nia, Cerrado"
-Bachia dorbignyi	Bachia dorbignyi	up_to_date	Squamata	Gymnophthalmidae	Bachia	Oct-20	LC		"Amaz™nia, Cerrado"
-Bachia flavescens	Bachia flavescens	up_to_date	Squamata	Gymnophthalmidae	Bachia	Oct-20	LC		Amaz™nia
-Bachia geralista	Bachia geralista	up_to_date	Squamata	Gymnophthalmidae	Bachia	Mar-21	NT		Cerrado
-Bachia micromela	Bachia micromela	up_to_date	Squamata	Gymnophthalmidae	Bachia	Mar-21	DD		Cerrado
-Bachia oxyrhina	Bachia oxyrhina	up_to_date	Squamata	Gymnophthalmidae	Bachia	Mar-21	LC		Cerrado
-Bachia panoplia	Bachia panoplia	up_to_date	Squamata	Gymnophthalmidae	Bachia	Oct-20	LC		Amaz™nia
-Bachia peruana	Bachia peruana	up_to_date	Squamata	Gymnophthalmidae	Bachia	Oct-20	LC		Amaz™nia
-Bachia psamophila	Bachia psamophila	up_to_date	Squamata	Gymnophthalmidae	Bachia	Mar-21	VU	"B1ab(ii,iii,iv)"	Cerrado
-Bachia pyburni	Bachia pyburni	up_to_date	Squamata	Gymnophthalmidae	Bachia	Oct-20	LC		Amaz™nia
-Bachia remota	Bachia remota	up_to_date	Squamata	Gymnophthalmidae	Bachia	Apr-21	LC		Amaz™nia
-Bachia scaea	Bachia scaea	up_to_date	Squamata	Gymnophthalmidae	Bachia	Apr-21	LC		Amaz™nia
-Bachia scolecoides	Bachia scolecoides	up_to_date	Squamata	Gymnophthalmidae	Bachia	Oct-20	LC		"Amaz™nia, Cerrado"
-Bachia trisanale	Bachia trisanale	up_to_date	Squamata	Gymnophthalmidae	Bachia	Apr-21	LC		Amaz™nia
-Boa constrictor	Boa constrictor	up_to_date	Squamata	Boidae	Boa	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Boiruna maculata	Boiruna maculata	up_to_date	Squamata	Dipsadidae	Boiruna	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Boiruna sertaneja	Boiruna sertaneja	up_to_date	Squamata	Dipsadidae	Boiruna	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Bothrocophias hyoprora	Bothrocophias hyoprora	up_to_date	Squamata	Viperidae	Bothrocophias	Nov-19	LC		Amaz™nia
-Bothrocophias microphthalmus	Bothrocophias microphthalmus	up_to_date	Squamata	Viperidae	Bothrocophias	Nov-19	LC		Amaz™nia
-Bothrops alcatraz	Bothrops alcatraz	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	VU	D2	
-Bothrops alternatus	Bothrops alternatus	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Bothrops atrox	Bothrops atrox	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Amaz™nia, Cerrado"
-Bothrops bilineatus	Bothrops bilineatus	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Amaz™nia, Mata Atl‰ntica"
-Bothrops brazili	Bothrops brazili	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		Amaz™nia
-Bothrops cotiara	Bothrops cotiara	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Bothrops diporus	Bothrops diporus	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Bothrops erythromelas	Bothrops erythromelas	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Bothrops fonsecai	Bothrops fonsecai	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		Mata Atl‰ntica
-Bothrops germanoi	Bothrops germanoi	up_to_date	Squamata	Viperidae	Bothrops	Oct-22	VU	D1+2	
-Bothrops insularis	Bothrops insularis	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	CR	B1ab(v)+2ab(v)	
-Bothrops itapetiningae	Bothrops itapetiningae	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	VU	"B2ab(ii,iii)"	"Cerrado, Mata Atl‰ntica"
-Bothrops jabrensis	Bothrops jabrensis	up_to_date	Squamata	Viperidae	Bothrops	Oct-22	CR	B1ab(iii)	Caatinga
-Bothrops jararaca	Bothrops jararaca	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Bothrops jararacussu	Bothrops jararacussu	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Bothrops leucurus	Bothrops leucurus	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Caatinga, Mata Atl‰ntica"
-Bothrops lutzi	Bothrops lutzi	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Bothrops marajoensis	Bothrops marajoensis	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		Amaz™nia
-Bothrops marmoratus	Bothrops marmoratus	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Bothrops mattogrossensis	Bothrops mattogrossensis	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Bothrops moojeni	Bothrops moojeni	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Bothrops muriciensis	Bothrops muriciensis	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	CR	B1ab(iii)	Mata Atl‰ntica
-Bothrops neuwiedi	Bothrops neuwiedi	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Bothrops oligobalius	Bothrops oligobalius	up_to_date	Squamata	Viperidae	Bothrops	Oct-22	LC		Amaz™nia
-Bothrops otavioi	Bothrops otavioi	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	CR	"B1ab(iii,v)+2ab(iii,v)"	
-Bothrops pauloensis	Bothrops pauloensis	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Bothrops pirajai	Bothrops pirajai	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	NT	B1ab(iii)	Mata Atl‰ntica
-Bothrops pubescens	Bothrops pubescens	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Bothrops sazimai	Bothrops sazimai	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	CR	"B1ab(iii,v)+2ab(iii,v)"	Sistema Costeiro-Marinho
-Bothrops taeniatus	Bothrops taeniatus	up_to_date	Squamata	Viperidae	Bothrops	Nov-19	LC		Amaz™nia
-Brasiliscincus agilis	Brasiliscincus agilis	up_to_date	Squamata	Mabuyidae	Brasiliscincus	Oct-20	LC		Mata Atl‰ntica
-Brasiliscincus caissara	Brasiliscincus caissara	up_to_date	Squamata	Mabuyidae	Brasiliscincus	Mar-21	EN	B1ab(iii)	Mata Atl‰ntica
-Brasiliscincus heathi	Brasiliscincus heathi	up_to_date	Squamata	Mabuyidae	Brasiliscincus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Caaeteboia amarali	Caaeteboia amarali	up_to_date	Squamata	Dipsadidae	Caaeteboia	Nov-19	LC		Mata Atl‰ntica
-Caaeteboia gaeli	Caaeteboia gaeli	up_to_date	Squamata	Dipsadidae	Caaeteboia	Oct-22	EN	"B1ab(ii,iii)"	"Caatinga, Mata Atl‰ntica"
-Calamodontophis paucidens	Calamodontophis paucidens	up_to_date	Squamata	Dipsadidae	Calamodontophis	Nov-19	LC		Pampa
-Calamodontophis ronaldoi	Calamodontophis ronaldoi	up_to_date	Squamata	Dipsadidae	Calamodontophis	Nov-19	EN	B1ab(iii)	Mata Atl‰ntica
-Calyptommatus confusionibus	Calyptommatus confusionibus	up_to_date	Squamata	Gymnophthalmidae	Calyptommatus	Apr-21	LC		"Caatinga, Cerrado"
-Calyptommatus leiolepis	Calyptommatus leiolepis	up_to_date	Squamata	Gymnophthalmidae	Calyptommatus	Apr-21	VU	B1ab(iii)	"Caatinga, Cerrado"
-Calyptommatus nicterus	Calyptommatus nicterus	up_to_date	Squamata	Gymnophthalmidae	Calyptommatus	Apr-21	EN	B1ab(iii)+2ab(iii)	Caatinga
-Calyptommatus sinebrachiatus	Calyptommatus sinebrachiatus	up_to_date	Squamata	Gymnophthalmidae	Calyptommatus	Apr-21	EN	B1ab(iii)+2ab(iii)	Caatinga
-Caparaonia itaiquara	Caparaonia itaiquara	up_to_date	Squamata	Gymnophthalmidae	Caparaonia	Mar-21	EN	B1ab(iii)	Mata Atl‰ntica
-Cercophis auratus	Cercophis auratus	up_to_date	Squamata	Dipsadidae	Cercophis	Nov-19	LC		
-Cercosaura anordosquama	Cercosaura anordosquama	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Apr-21	LC		Amaz™nia
-Cercosaura argulus	Cercosaura argulus	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Oct-20	LC		Amaz™nia
-Cercosaura bassleri	Cercosaura bassleri	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Apr-21	LC		Amaz™nia
-Cercosaura eigenmanni	Cercosaura eigenmanni	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Oct-20	LC		"Amaz™nia, Cerrado, Pantanal"
-Cercosaura ocellata	Cercosaura ocellata	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Oct-20	LC		Amaz™nia
-Cercosaura olivacea	Cercosaura olivacea	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Mar-21	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Cercosaura oshaughnessyi	Cercosaura oshaughnessyi	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Oct-20	LC		Amaz™nia
-Cercosaura parkeri	Cercosaura parkeri	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Oct-20	LC		"Amaz™nia, Cerrado, Pantanal"
-Cercosaura quadrilineata	Cercosaura quadrilineata	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Mar-21	LC		"Cerrado, Mata Atl‰ntica"
-Cercosaura schreibersii	Cercosaura schreibersii	up_to_date	Squamata	Gymnophthalmidae	Cercosaura	Oct-20	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa"
-Chatogekko amazonicus	Chatogekko amazonicus	up_to_date	Squamata	Sphaerodactylidae	Chatogekko	Oct-20	LC		Amaz™nia
-Chironius bicarinatus	Chironius bicarinatus	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Chironius brazili	Chironius brazili	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Chironius carinatus	Chironius carinatus	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Chironius diamantina	Chironius diamantina	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		Caatinga
-Chironius dixoni	Chironius dixoni	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
-Chironius exoletus	Chironius exoletus	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Chironius flavolineatus	Chironius flavolineatus	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Chironius foveatus	Chironius foveatus	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Chironius fuscus	Chironius fuscus	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Chironius gouveai	Chironius gouveai	up_to_date	Squamata	Colubridae	Chironius	Oct-22	LC		"Mata Atl‰ntica, Pampa"
-Chironius laevicollis	Chironius laevicollis	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Chironius maculoventris	Chironius maculoventris	up_to_date	Squamata	Colubridae	Chironius	Nov-19	DD		Pampa
-Chironius multiventris	Chironius multiventris	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		Amaz™nia
-Chironius quadricarinatus	Chironius quadricarinatus	up_to_date	Squamata	Colubridae	Chironius	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Chironius scurrulus	Chironius scurrula	updated	Squamata	Colubridae	Chironius	Nov-19	LC		"Amaz™nia, Cerrado"
-Chlorosoma dunupyana	Chlorosoma dunupyana	up_to_date	Squamata	Dipsadidae	Chlorosoma	Oct-22	LC		Amaz™nia
-Chlorosoma laticeps	Chlorosoma laticeps	up_to_date	Squamata	Dipsadidae	Chlorosoma	Nov-19	VU	B1ab(iii)	Mata Atl‰ntica
-Philodryas viridissima	Chlorosoma viridissimum	updated	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Clelia clelia	Clelia clelia	up_to_date	Squamata	Dipsadidae	Clelia	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
-Clelia hussami	Clelia hussami	up_to_date	Squamata	Dipsadidae	Clelia	Nov-19	LC		Mata Atl‰ntica
-Clelia plumbea	Clelia plumbea	up_to_date	Squamata	Dipsadidae	Clelia	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Cnemidophorus cryptus	Cnemidophorus cryptus	up_to_date	Squamata	Teiidae	Cnemidophorus	Oct-20	LC		"Amaz™nia, Cerrado"
-Cnemidophorus gramivagus	Cnemidophorus gramivagus	up_to_date	Squamata	Teiidae	Cnemidophorus	Oct-20	LC		Amaz™nia
-Cnemidophorus lemniscatus	Cnemidophorus lemniscatus	up_to_date	Squamata	Teiidae	Cnemidophorus	Oct-20	LC		Amaz™nia
-Coleodactylus brachystoma	Coleodactylus brachystoma	up_to_date	Squamata	Sphaerodactylidae	Coleodactylus	Oct-20	LC		"Amaz™nia, Cerrado, Pantanal"
-Coleodactylus elizae	Coleodactylus elizae	up_to_date	Squamata	Sphaerodactylidae	Coleodactylus	Apr-21	CR	B1ab(iii)	Mata Atl‰ntica
-Coleodactylus meridionalis	Coleodactylus meridionalis	up_to_date	Squamata	Sphaerodactylidae	Coleodactylus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Coleodactylus natalensis	Coleodactylus natalensis	up_to_date	Squamata	Sphaerodactylidae	Coleodactylus	Apr-21	EN	B1ab(iii)+2ab(iii)	Mata Atl‰ntica
-Coleodactylus septentrionalis	Coleodactylus septentrionalis	up_to_date	Squamata	Sphaerodactylidae	Coleodactylus	Oct-20	LC		Amaz™nia
-Colobodactylus dalcyanus	Colobodactylus dalcyanus	up_to_date	Squamata	Gymnophthalmidae	Colobodactylus	Mar-21	EN	B1ab(iii)	Mata Atl‰ntica
-Colobodactylus taunayi	Colobodactylus taunayi	up_to_date	Squamata	Gymnophthalmidae	Colobodactylus	Oct-20	LC		Mata Atl‰ntica
-Colobosaura modesta	Colobosaura modesta	up_to_date	Squamata	Gymnophthalmidae	Colobosaura	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Colobosauroides carvalhoi	Colobosauroides carvalhoi	up_to_date	Squamata	Gymnophthalmidae	Colobosauroides	Apr-21	LC		"Caatinga, Cerrado"
-Colobosauroides cearensis	Colobosauroides cearensis	up_to_date	Squamata	Gymnophthalmidae	Colobosauroides	Oct-20	LC		Caatinga
-Contomastix lacertoides	Contomastix lacertoides	up_to_date	Squamata	Teiidae	Contomastix	Mar-21	DD		"Mata Atl‰ntica, Pampa"
-Contomastix vacariensis	Contomastix vacariensis	up_to_date	Squamata	Teiidae	Contomastix	Mar-21	EN	"B2ab(ii,iii,iv)"	"Cerrado, Mata Atl‰ntica"
-Copeoglossum arajara	Copeoglossum arajara	up_to_date	Squamata	Mabuyidae	Copeoglossum	Oct-20	LC		Caatinga
-Copeoglossum nigropunctatum	Copeoglossum nigropunctatum	up_to_date	Squamata	Mabuyidae	Copeoglossum	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Corallus batesii	Corallus batesii	up_to_date	Squamata	Boidae	Corallus	Nov-19	LC		"Amaz™nia, Cerrado"
-Corallus caninus	Corallus caninus	up_to_date	Squamata	Boidae	Corallus	Nov-19	LC		Amaz™nia
-Corallus cropanii	Corallus cropanii	up_to_date	Squamata	Boidae	Corallus	Nov-19	EN	B1ab(iii)	Mata Atl‰ntica
-Corallus hortulanus	Corallus hortulana	updated	Squamata	Boidae	Corallus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Coronelaps lepidus	Coronelaps lepidus	up_to_date	Squamata	Dipsadidae	Coronelaps	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Crocodilurus amazonicus	Crocodilurus amazonicus	up_to_date	Squamata	Teiidae	Crocodilurus	Oct-20	LC		Amaz™nia
-Crotalus durissus	Crotalus durissus	up_to_date	Squamata	Viperidae	Crotalus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Dendrophidion atlantica	Dendrophidion atlantica	up_to_date	Squamata	Colubridae	Dendrophidion	Nov-19	LC		"Caatinga, Mata Atl‰ntica"
-Dendrophidion dendrophis	Dendrophidion dendrophis	up_to_date	Squamata	Colubridae	Dendrophidion	Nov-19	LC		"Amaz™nia, Cerrado"
-Taeniophallus affinis	Dibernardia affinis	updated	Squamata	Dipsadidae	Dibernardia	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Taeniophallus bilineatus	Dibernardia bilineata	updated	Squamata	Dipsadidae	Dibernardia	Nov-19	LC		Mata Atl‰ntica
-Taeniophallus persimilis	Dibernardia persimilis	updated	Squamata	Dipsadidae	Dibernardia	Nov-19	LC		Mata Atl‰ntica
-Taeniophallus poecilopogon	Dibernardia poecilopogon	updated	Squamata	Dipsadidae	Dibernardia	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Diploglossus fasciatus	Diploglossus fasciatus	up_to_date	Squamata	Diploglossidae	Diploglossus	Oct-20	LC		"Amaz™nia, Mata Atl‰ntica"
-Diploglossus lessonae	Diploglossus lessonae	up_to_date	Squamata	Diploglossidae	Diploglossus	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Dipsas albifrons	Dipsas albifrons	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		Mata Atl‰ntica
-Dipsas alternans	Dipsas alternans	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
-Dipsas bothropoides	Dipsas bothropoides	up_to_date	Squamata	Dipsadidae	Dipsas	Oct-22	NT		Mata Atl‰ntica
-Dipsas bucephala	Dipsas bucephala	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Dipsas catesbyi	Dipsas catesbyi	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Dipsas copei	Dipsas copei	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		Amaz™nia
-Dipsas indica	Dipsas indica	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Dipsas lavillai	Dipsas lavillai	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		Pantanal
-Dipsas mikanii	Dipsas mikanii	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Dipsas neuwiedi	Dipsas neuwiedi	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
-Dipsas pavonina	Dipsas pavonina	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Amaz™nia, Cerrado"
-Dipsas sazimai	Dipsas sazimai	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Caatinga, Mata Atl‰ntica"
-Dipsas turgida	Dipsas turgida	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Dipsas variegata	Dipsas variegata	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Amaz™nia, Caatinga, Mata Atl‰ntica"
-Dipsas ventrimaculata	Dipsas ventrimaculata	up_to_date	Squamata	Dipsadidae	Dipsas	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Ditaxodon taeniatus	Ditaxodon taeniatus	up_to_date	Squamata	Dipsadidae	Ditaxodon	Nov-19	VU	B2ab(iii)	"Cerrado, Mata Atl‰ntica"
-Dracaena guianensis	Dracaena guianensis	up_to_date	Squamata	Teiidae	Dracaena	Oct-20	LC		Amaz™nia
-Dracaena paraguayensis	Dracaena paraguayensis	up_to_date	Squamata	Teiidae	Dracaena	Oct-20	LC		"Cerrado, Pantanal"
-Drepanoides anomalus	Drepanoides anomalus	up_to_date	Squamata	Dipsadidae	Drepanoides	Nov-19	LC		"Amaz™nia, Cerrado"
-Dryadosaura nordestina	Dryadosaura nordestina	up_to_date	Squamata	Gymnophthalmidae	Dryadosaura	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Drymarchon corais	Drymarchon corais	up_to_date	Squamata	Colubridae	Drymarchon	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Drymobius rhombifer	Drymobius rhombifer	up_to_date	Squamata	Colubridae	Drymobius	Nov-19	LC		Amaz™nia
-Drymoluber brazili	Drymoluber brazili	up_to_date	Squamata	Colubridae	Drymoluber	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Drymoluber dichrous	Drymoluber dichrous	up_to_date	Squamata	Colubridae	Drymoluber	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Thamnodynastes almae	Dryophylax almae	updated	Squamata	Dipsadidae	Dryophylax	Nov-19	LC		"Caatinga, Mata Atl‰ntica"
-Dryophylax chaquensis	Dryophylax chaquensis	up_to_date	Squamata	Dipsadidae	Dryophylax	Nov-19	LC		"Cerrado, Pantanal"
-Dryophylax hypoconia	Dryophylax hypoconia	up_to_date	Squamata	Dipsadidae	Dryophylax	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Dryophylax nattereri	Dryophylax nattereri	up_to_date	Squamata	Dipsadidae	Dryophylax	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Thamnodynastes phoenix	Dryophylax phoenix	updated	Squamata	Dipsadidae	Dryophylax	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Dryophylax ramonriveroi	Dryophylax ramonriveroi	up_to_date	Squamata	Dipsadidae	Dryophylax	Nov-19	LC		Amaz™nia
-Echinanthera cephalomaculata	Echinanthera cephalomaculata	up_to_date	Squamata	Dipsadidae	Echinanthera	Nov-19	EN	B1ab(iii)	"Caatinga, Mata Atl‰ntica"
-Echinanthera cephalostriata	Echinanthera cephalostriata	up_to_date	Squamata	Dipsadidae	Echinanthera	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Echinanthera cyanopleura	Echinanthera cyanopleura	up_to_date	Squamata	Dipsadidae	Echinanthera	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Echinanthera melanostigma	Echinanthera melanostigma	up_to_date	Squamata	Dipsadidae	Echinanthera	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Echinanthera undulata	Echinanthera undulata	up_to_date	Squamata	Dipsadidae	Echinanthera	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Ecpleopus gaudichaudii	Ecpleopus gaudichaudii	up_to_date	Squamata	Gymnophthalmidae	Ecpleopus	Oct-20	LC		Mata Atl‰ntica
-Elapomorphus quinquelineatus	Elapomorphus quinquelineatus	up_to_date	Squamata	Dipsadidae	Elapomorphus	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Elapomorphus wuchereri	Elapomorphus wuchereri	up_to_date	Squamata	Dipsadidae	Elapomorphus	Nov-19	LC		Mata Atl‰ntica
-Enyalioides laticeps	Enyalioides laticeps	up_to_date	Squamata	Hoplocercidae	Enyalioides	Oct-20	LC		Amaz™nia
-Enyalioides palpebralis	Enyalioides palpebralis	up_to_date	Squamata	Hoplocercidae	Enyalioides	Oct-20	LC		Amaz™nia
-Enyalius bibronii	Enyalius bibronii	up_to_date	Squamata	Leiosauridae	Enyalius	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Enyalius bilineatus	Enyalius bilineatus	up_to_date	Squamata	Leiosauridae	Enyalius	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Enyalius boulengeri	Enyalius boulengeri	up_to_date	Squamata	Leiosauridae	Enyalius	Mar-21	LC		Mata Atl‰ntica
-Enyalius brasiliensis	Enyalius brasiliensis	up_to_date	Squamata	Leiosauridae	Enyalius	Mar-21	VU	B1ab(iii)	Mata Atl‰ntica
-Enyalius capetinga	Enyalius capetinga	up_to_date	Squamata	Leiosauridae	Enyalius	Apr-22	VU	"B2ab(ii,iii)"	Cerrado
-Enyalius catenatus	Enyalius catenatus	up_to_date	Squamata	Leiosauridae	Enyalius	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Enyalius erythroceneus	Enyalius erythroceneus	up_to_date	Squamata	Leiosauridae	Enyalius	Apr-21	EN	B1ab(iii)	Caatinga
-Enyalius iheringii	Enyalius iheringii	up_to_date	Squamata	Leiosauridae	Enyalius	Oct-20	LC		"Mata Atl‰ntica, Pampa"
-Enyalius leechii	Enyalius leechii	up_to_date	Squamata	Leiosauridae	Enyalius	Oct-20	LC		"Amaz™nia, Cerrado"
-Enyalius perditus	Enyalius perditus	up_to_date	Squamata	Leiosauridae	Enyalius	Oct-20	LC		Mata Atl‰ntica
-Enyalius pictus	Enyalius pictus	up_to_date	Squamata	Leiosauridae	Enyalius	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Epicrates assisi	Epicrates assisi	up_to_date	Squamata	Boidae	Epicrates	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Epicrates cenchria	Epicrates cenchria	up_to_date	Squamata	Boidae	Epicrates	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Epicrates crassus	Epicrates crassus	up_to_date	Squamata	Boidae	Epicrates	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Epicrates maurus	Epicrates maurus	up_to_date	Squamata	Boidae	Epicrates	Nov-19	LC		Amaz™nia
-Epictia albifrons	Epictia albifrons	up_to_date	Squamata	Leptotyphlopidae	Epictia	Nov-19	LC		"Amaz™nia, Cerrado"
-Epictia borapeliotes	Epictia borapeliotes	up_to_date	Squamata	Leptotyphlopidae	Epictia	Nov-19	LC		"Caatinga, Mata Atl‰ntica"
-Epictia clinorostris	Epictia clinorostris	up_to_date	Squamata	Leptotyphlopidae	Epictia	Nov-19	LC		Cerrado
-Epictia munoai	Epictia munoai	up_to_date	Squamata	Leptotyphlopidae	Epictia	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Epictia striatula	Epictia striatula	up_to_date	Squamata	Leptotyphlopidae	Epictia	Nov-19	LC		Amaz™nia
-Epictia vellardi	Epictia vellardi	up_to_date	Squamata	Leptotyphlopidae	Epictia	Nov-19	LC		Pantanal
-Erythrolamprus aenigma	Erythrolamprus aenigma	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Oct-22	LC		Amaz™nia
-Erythrolamprus aesculapii	Erythrolamprus aesculapii	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Erythrolamprus almadensis	Erythrolamprus almadensis	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Erythrolamprus atraventer	Erythrolamprus atraventer	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		Mata Atl‰ntica
-Erythrolamprus breviceps	Erythrolamprus breviceps	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		Amaz™nia
-Erythrolamprus carajasensis	Erythrolamprus carajasensis	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	NT		Amaz™nia
-Erythrolamprus cobella	Erythrolamprus cobella	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		Amaz™nia
-Erythrolamprus dorsocorallinus	Erythrolamprus dorsocorallinus	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		Amaz™nia
-Erythrolamprus frenatus	Erythrolamprus frenatus	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Erythrolamprus jaegeri	Erythrolamprus jaegeri	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Erythrolamprus macrosomus	Erythrolamprus macrosomus	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Erythrolamprus maryellenae	Erythrolamprus maryellenae	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Erythrolamprus miliaris	Erythrolamprus miliaris	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Erythrolamprus mossoroensis	Erythrolamprus mossoroensis	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Erythrolamprus oligolepis	Erythrolamprus oligolepis	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Cerrado"
-Erythrolamprus poecilogyrus	Erythrolamprus poecilogyrus	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Erythrolamprus pygmaeus	Erythrolamprus pygmaeus	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		Amaz™nia
-Erythrolamprus reginae	Erythrolamprus reginae	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Erythrolamprus rochai	Erythrolamprus rochai	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		Amaz™nia
-Erythrolamprus semiaureus	Erythrolamprus semiaureus	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Erythrolamprus taeniogaster	Erythrolamprus taeniogaster	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Erythrolamprus trebbaui	Erythrolamprus trebbaui	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	DD		Amaz™nia
-Erythrolamprus typhlus	Erythrolamprus typhlus	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Erythrolamprus viridis	Erythrolamprus viridis	up_to_date	Squamata	Dipsadidae	Erythrolamprus	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Eunectes deschauenseei	Eunectes deschauenseei	up_to_date	Squamata	Boidae	Eunectes	Nov-19	LC		Amaz™nia
-Eunectes murinus	Eunectes murinus	up_to_date	Squamata	Boidae	Eunectes	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Eunectes notaeus	Eunectes notaeus	up_to_date	Squamata	Boidae	Eunectes	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Eurolophosaurus amathites	Eurolophosaurus amathites	up_to_date	Squamata	Tropiduridae	Eurolophosaurus	Apr-21	VU	B1ab(iii)+2ab(iii)	Caatinga
-Eurolophosaurus divaricatus	Eurolophosaurus divaricatus	up_to_date	Squamata	Tropiduridae	Eurolophosaurus	Apr-21	VU	B1ab(iii)+2ab(iii)	"Caatinga, Cerrado"
-Eurolophosaurus nanuzae	Eurolophosaurus nanuzae	up_to_date	Squamata	Tropiduridae	Eurolophosaurus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Eutrachelophis papilio	Eutrachelophis papilio	up_to_date	Squamata	Dipsadidae	Eutrachelophis	Oct-22	LC		Amaz™nia
-Exila nigropalmata	Exila nigropalmata	up_to_date	Squamata	Mabuyidae	Exila	Oct-20	LC		Amaz™nia
-Glaucomastix abaetensis	Glaucomastix abaetensis	up_to_date	Squamata	Teiidae	Glaucomastix	Apr-21	EN	"B1ab(i,ii,iii,iv)+2ab(i,ii,iii,iv)"	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Glaucomastix cyanura	Glaucomastix cyanura	up_to_date	Squamata	Teiidae	Glaucomastix	Apr-21	VU	B1ab(iii)	Caatinga
-Glaucomastix itabaianensis	Glaucomastix itabaianensis	up_to_date	Squamata	Teiidae	Glaucomastix	Apr-21	EN	"B1ab(ii,iii)+2ab(ii,iii)"	Mata Atl‰ntica
-Glaucomastix littoralis	Glaucomastix littoralis	up_to_date	Squamata	Teiidae	Glaucomastix	Mar-21	EN	"B2ab(ii,iii)"	Mata Atl‰ntica
-Glaucomastix venetacauda	Glaucomastix venetacauda	up_to_date	Squamata	Teiidae	Glaucomastix	Oct-20	LC		Caatinga
-Gomesophis brasiliensis	Gomesophis brasiliensis	up_to_date	Squamata	Dipsadidae	Gomesophis	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Gonatodes annularis	Gonatodes annularis	up_to_date	Squamata	Sphaerodactylidae	Gonatodes	Oct-20	LC		Amaz™nia
-Gonatodes eladioi	Gonatodes eladioi	up_to_date	Squamata	Sphaerodactylidae	Gonatodes	Oct-20	LC		Amaz™nia
-Gonatodes hasemani	Gonatodes hasemani	up_to_date	Squamata	Sphaerodactylidae	Gonatodes	Oct-20	LC		Amaz™nia
-Gonatodes humeralis	Gonatodes humeralis	up_to_date	Squamata	Sphaerodactylidae	Gonatodes	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Pantanal"
-Gonatodes nascimentoi	Gonatodes nascimentoi	up_to_date	Squamata	Sphaerodactylidae	Gonatodes	Oct-20	LC		Amaz™nia
-Gonatodes tapajonicus	Gonatodes tapajonicus	up_to_date	Squamata	Sphaerodactylidae	Gonatodes	Dec-25	NT	B1ab(iii)	Amaz™nia
-Gymnodactylus amarali	Gymnodactylus amarali	up_to_date	Squamata	Phyllodactylidae	Gymnodactylus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado"
-Gymnodactylus darwinii	Gymnodactylus darwinii	up_to_date	Squamata	Phyllodactylidae	Gymnodactylus	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Gymnodactylus geckoides	Gymnodactylus geckoides	up_to_date	Squamata	Phyllodactylidae	Gymnodactylus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Gymnodactylus guttulatus	Gymnodactylus guttulatus	up_to_date	Squamata	Phyllodactylidae	Gymnodactylus	Mar-21	LC		Cerrado
-Gymnodactylus vanzolinii	Gymnodactylus vanzolinii	up_to_date	Squamata	Phyllodactylidae	Gymnodactylus	Apr-21	EN	B1ab(iii)	Caatinga
-Gymnophthalmus leucomystax	Gymnophthalmus leucomystax	up_to_date	Squamata	Gymnophthalmidae	Gymnophthalmus	Apr-21	NT		Amaz™nia
-Gymnophthalmus underwoodi	Gymnophthalmus underwoodi	up_to_date	Squamata	Gymnophthalmidae	Gymnophthalmus	Oct-20	LC		Amaz™nia
-Gymnophthalmus vanzoi	Gymnophthalmus vanzoi	up_to_date	Squamata	Gymnophthalmidae	Gymnophthalmus	Oct-20	LC		Amaz™nia
-Epictia collaris	Habrophallos collaris	updated	Squamata	Leptotyphlopidae	Habrophallos	Nov-19	LC		Amaz™nia
-Helicops acangussu	Helicops acangussu	up_to_date	Squamata	Dipsadidae	Helicops	Oct-22	DD		Amaz™nia
-Helicops angulatus	Helicops angulatus	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Helicops apiaka	Helicops apiaka	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	DD		Amaz™nia
-Helicops boitata	Helicops boitata	up_to_date	Squamata	Dipsadidae	Helicops	Oct-22	EN	B1ab(iii)	Pantanal
-Helicops carinicaudus	Helicops carinicaudus	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
-Helicops gomesi	Helicops gomesi	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Helicops hagmanni	Helicops hagmanni	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		Amaz™nia
-Helicops infrataeniatus	Helicops infrataeniatus	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Helicops leopardinus	Helicops leopardinus	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Helicops modestus	Helicops modestus	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Helicops nentur	Helicops nentur	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Caatinga, Mata Atl‰ntica"
-Helicops phantasma	Helicops phantasma	up_to_date	Squamata	Dipsadidae	Helicops	Oct-22	LC		Cerrado
-Helicops polylepis	Helicops polylepis	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
-Helicops tapajonicus	Helicops tapajonicus	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		Amaz™nia
-Helicops trivittatus	Helicops trivittatus	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		"Amaz™nia, Cerrado"
-Helicops yacu	Helicops yacu	up_to_date	Squamata	Dipsadidae	Helicops	Nov-19	LC		Amaz™nia
-Hemidactylus agrius	Hemidactylus agrius	up_to_date	Squamata	Gekkonidae	Hemidactylus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Hemidactylus brasilianus	Hemidactylus brasilianus	up_to_date	Squamata	Gekkonidae	Hemidactylus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Hemidactylus palaichthus	Hemidactylus palaichthus	up_to_date	Squamata	Gekkonidae	Hemidactylus	Oct-20	LC		Amaz™nia
-Heterodactylus imbricatus	Heterodactylus imbricatus	up_to_date	Squamata	Gymnophthalmidae	Heterodactylus	Oct-20	LC		Mata Atl‰ntica
-Heterodactylus lundii	Heterodactylus lundii	up_to_date	Squamata	Gymnophthalmidae	Heterodactylus	Apr-22	VU	"B2ab(ii,iii)"	"Cerrado, Mata Atl‰ntica"
-Heterodactylus septentrionalis	Heterodactylus septentrionalis	up_to_date	Squamata	Gymnophthalmidae	Heterodactylus	Apr-21	EN	B1ab(iii)	Caatinga
-Homonota uruguayensis	Homonota uruguayensis	up_to_date	Squamata	Phyllodactylidae	Homonota	Mar-21	VU	"B1ab(ii,iii)"	Pampa
-Hoplocercus spinosus	Hoplocercus spinosus	up_to_date	Squamata	Hoplocercidae	Hoplocercus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Hydrodynastes bicinctus	Hydrodynastes bicinctus	up_to_date	Squamata	Dipsadidae	Hydrodynastes	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Hydrodynastes gigas	Hydrodynastes gigas	up_to_date	Squamata	Dipsadidae	Hydrodynastes	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Hydrops caesurus	Hydrops caesurus	up_to_date	Squamata	Dipsadidae	Hydrops	Nov-19	LC		"Cerrado, Pantanal"
-Hydrops martii	Hydrops martii	up_to_date	Squamata	Dipsadidae	Hydrops	Nov-19	LC		"Amaz™nia, Cerrado"
-Hydrops triangularis	Hydrops triangularis	up_to_date	Squamata	Dipsadidae	Hydrops	Nov-19	LC		"Amaz™nia, Cerrado"
-Iguana iguana	Iguana iguana	up_to_date	Squamata	Iguanidae	Iguana	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Imantodes cenchoa	Imantodes cenchoa	up_to_date	Squamata	Dipsadidae	Imantodes	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Imantodes lentiferus	Imantodes lentiferus	up_to_date	Squamata	Dipsadidae	Imantodes	Nov-19	LC		Amaz™nia
-Iphisa elegans	Iphisa elegans	up_to_date	Squamata	Gymnophthalmidae	Iphisa	Oct-20	LC		Amaz™nia
-Kentropyx altamazonica	Kentropyx altamazonica	up_to_date	Squamata	Teiidae	Kentropyx	Oct-20	LC		Amaz™nia
-Kentropyx calcarata	Kentropyx calcarata	up_to_date	Squamata	Teiidae	Kentropyx	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Kentropyx paulensis	Kentropyx paulensis	up_to_date	Squamata	Teiidae	Kentropyx	Oct-20	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Kentropyx pelviceps	Kentropyx pelviceps	up_to_date	Squamata	Teiidae	Kentropyx	Oct-20	LC		Amaz™nia
-Kentropyx striata	Kentropyx striata	up_to_date	Squamata	Teiidae	Kentropyx	Oct-20	LC		Amaz™nia
-Kentropyx vanzoi	Kentropyx vanzoi	up_to_date	Squamata	Teiidae	Kentropyx	Mar-21	LC	A2c	"Amaz™nia, Cerrado, Pantanal"
-Kentropyx viridistriga	Kentropyx viridistriga	up_to_date	Squamata	Teiidae	Kentropyx	Apr-22	VU	A2c	Pantanal
-Lachesis muta	Lachesis muta	up_to_date	Squamata	Viperidae	Lachesis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Lepidoblepharis heyerorum	Lepidoblepharis heyerorum	up_to_date	Squamata	Sphaerodactylidae	Lepidoblepharis	Oct-20	LC		Amaz™nia
-Lepidoblepharis hoogmoedi	Lepidoblepharis hoogmoedi	up_to_date	Squamata	Sphaerodactylidae	Lepidoblepharis	Oct-20	LC		Amaz™nia
-Leposoma annectans	Leposoma annectans	up_to_date	Squamata	Gymnophthalmidae	Leposoma	Apr-21	VU	"B1ab(ii,iii)"	Mata Atl‰ntica
-Leposoma baturitensis	Leposoma baturitensis	up_to_date	Squamata	Gymnophthalmidae	Leposoma	Apr-21	VU	"B2ab(ii,iii)"	"Caatinga, Mata Atl‰ntica"
-Leposoma nanodactylus	Leposoma nanodactylus	up_to_date	Squamata	Gymnophthalmidae	Leposoma	Apr-21	EN	B1ab(iii)	Mata Atl‰ntica
-Leposoma puk	Leposoma puk	up_to_date	Squamata	Gymnophthalmidae	Leposoma	Apr-21	VU	B1ab(iii)	Mata Atl‰ntica
-Leposoma scincoides	Leposoma scincoides	up_to_date	Squamata	Gymnophthalmidae	Leposoma	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Leposoma sinepollex	Leposoma sinepollex	up_to_date	Squamata	Gymnophthalmidae	Leposoma	Apr-21	EN	"B1ab(ii,iii)"	Mata Atl‰ntica
-Leposternon cerradensis	Leposternon cerradensis	up_to_date	Squamata	Amphisbaenidae	Leposternon	Mar-21	DD		Cerrado
-Leposternon infraorbitale	Leposternon infraorbitale	up_to_date	Squamata	Amphisbaenidae	Leposternon	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Leposternon kisteumacheri	Leposternon kisteumacheri	up_to_date	Squamata	Amphisbaenidae	Leposternon	Mar-21	VU	B1ab(iii)	"Caatinga, Mata Atl‰ntica"
-Leposternon maximus	Leposternon maximus	up_to_date	Squamata	Amphisbaenidae	Leposternon	Mar-21	EN	"B1ab(ii,iii,iv)"	Cerrado
-Leposternon microcephalum	Leposternon microcephalum	up_to_date	Squamata	Amphisbaenidae	Leposternon	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Leposternon mineiro	Leposternon mineiro	up_to_date	Squamata	Amphisbaenidae	Leposternon	Mar-21	VU	"B1ab(ii,iii)"	Cerrado
-Leposternon octostegum	Leposternon octostegum	up_to_date	Squamata	Amphisbaenidae	Leposternon	Apr-21	EN	B1ab(iii)	Mata Atl‰ntica
-Leposternon polystegum	Leposternon polystegum	up_to_date	Squamata	Amphisbaenidae	Leposternon	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Leposternon scutigerum	Leposternon scutigerum	up_to_date	Squamata	Amphisbaenidae	Leposternon	Mar-21	EN	"B1ab(ii,iii)+2ab(ii,iii)"	Mata Atl‰ntica
-Leposternon wuchereri	Leposternon wuchereri	up_to_date	Squamata	Amphisbaenidae	Leposternon	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Leptodeira annulata	Leptodeira annulata	up_to_date	Squamata	Dipsadidae	Leptodeira	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Leptodeira ashmeadii	Leptodeira ashmeadii	up_to_date	Squamata	Dipsadidae	Leptodeira	Oct-22	LC		Amaz™nia
-Leptodeira pulchriceps	Leptodeira pulchriceps	up_to_date	Squamata	Dipsadidae	Leptodeira	Oct-22	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Leptodeira tarairiu	Leptodeira tarairiu	up_to_date	Squamata	Dipsadidae	Leptodeira	Oct-22	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Leptomicrurus collaris	Leptomicrurus collaris	up_to_date	Squamata	Elapidae	Leptomicrurus	Nov-19	LC		Amaz™nia
-Leptomicrurus narducci	Leptomicrurus narduccii	updated	Squamata	Elapidae	Leptomicrurus	Nov-19	LC		Amaz™nia
-Leptomicrurus scutiventris	Leptomicrurus scutiventris	up_to_date	Squamata	Elapidae	Leptomicrurus	Nov-19	LC		Amaz™nia
-Leptophis ahaetulla	Leptophis ahaetulla	up_to_date	Squamata	Colubridae	Leptophis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Leptophis dibernardoi	Leptophis dibernardoi	up_to_date	Squamata	Colubridae	Leptophis	Oct-22	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Leptophis liocercus	Leptophis liocercus	up_to_date	Squamata	Colubridae	Leptophis	Oct-22	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Leptophis marginatus	Leptophis marginatus	up_to_date	Squamata	Colubridae	Leptophis	Oct-22	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Leptophis nigromarginatus	Leptophis nigromarginatus	up_to_date	Squamata	Colubridae	Leptophis	Oct-22	LC		Amaz™nia
-Lioheterophis iheringi	Lioheterophis iheringi	up_to_date	Squamata	Dipsadidae	Lioheterophis	Nov-19	DD		Caatinga
-Liolaemus arambarensis	Liolaemus arambarensis	up_to_date	Squamata	Liolaemidae	Liolaemus	Mar-21	EN	"B1ab(ii,iii)+2ab(ii,iii); C1"	Pampa
-Liolaemus lutzae	Liolaemus lutzae	up_to_date	Squamata	Liolaemidae	Liolaemus	Mar-21	EN	"B1ab(ii,iii,iv,v)+2ab(ii,iii,iv,v)"	Mata Atl‰ntica
-Liolaemus occipitalis	Liolaemus occipitalis	up_to_date	Squamata	Liolaemidae	Liolaemus	Mar-21	VU	"B1ab(ii,iii)"	"Mata Atl‰ntica, Pampa"
-Liotyphlops caissara	Liotyphlops caissara	up_to_date	Squamata	Anomalepididae	Liotyphlops	Nov-19	LC		Mata Atl‰ntica
-Liotyphlops schubarti	Liotyphlops schubarti	up_to_date	Squamata	Anomalepididae	Liotyphlops	Nov-19	DD		Mata Atl‰ntica
-Liotyphlops taylori	Liotyphlops taylori	up_to_date	Squamata	Anomalepididae	Liotyphlops	Nov-19	LC		Cerrado
-Liotyphlops ternetzii	Liotyphlops ternetzii	up_to_date	Squamata	Anomalepididae	Liotyphlops	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Liotyphlops ternetzii	Liotyphlops ternetzii	up_to_date	Squamata	Anomalepididae	Liotyphlops	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Liotyphlops trefauti	Liotyphlops trefauti	up_to_date	Squamata	Anomalepididae	Liotyphlops	Nov-19	LC		"Caatinga, Mata Atl‰ntica"
-Liotyphlops wilderi	Liotyphlops wilderi	up_to_date	Squamata	Anomalepididae	Liotyphlops	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Loxopholis ferreirai	Loxopholis ferreirai	up_to_date	Squamata	Gymnophthalmidae	Loxopholis	Apr-21	LC		Amaz™nia
-Loxopholis guianense	Loxopholis guianense	up_to_date	Squamata	Gymnophthalmidae	Loxopholis	Oct-20	LC		Amaz™nia
-Loxopholis osvaldoi	Loxopholis osvaldoi	up_to_date	Squamata	Gymnophthalmidae	Loxopholis	Oct-20	LC		"Amaz™nia, Cerrado"
-Loxopholis percarinatum	Loxopholis percarinatum	up_to_date	Squamata	Gymnophthalmidae	Loxopholis	Oct-20	LC		"Amaz™nia, Cerrado"
-Loxopholis snethlageae	Loxopholis snethlageae	up_to_date	Squamata	Gymnophthalmidae	Loxopholis	Oct-20	LC		Amaz™nia
-Lygodactylus klugei	Lygodactylus klugei	up_to_date	Squamata	Gekkonidae	Lygodactylus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Lygodactylus wetzeli	Lygodactylus wetzeli	up_to_date	Squamata	Gekkonidae	Lygodactylus	Oct-20	LC		"Cerrado, Pantanal"
-Lygophis anomalus	Lygophis anomalus	up_to_date	Squamata	Dipsadidae	Lygophis	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Lygophis dilepis	Lygophis dilepis	up_to_date	Squamata	Dipsadidae	Lygophis	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Lygophis flavifrenatus	Lygophis flavifrenatus	up_to_date	Squamata	Dipsadidae	Lygophis	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Lygophis lineatus	Lygophis lineatus	up_to_date	Squamata	Dipsadidae	Lygophis	Nov-19	LC		Amaz™nia
-Lygophis meridionalis	Lygophis meridionalis	up_to_date	Squamata	Dipsadidae	Lygophis	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Lygophis paucidens	Lygophis paucidens	up_to_date	Squamata	Dipsadidae	Lygophis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Varzea altamazonica	Mabuya altamazonica	updated	Squamata	Mabuyidae	Mabuya	Oct-20	LC		Amaz™nia
-Varzea bistriata	Mabuya bistriata	updated	Squamata	Mabuyidae	Mabuya	Oct-20	LC		Amaz™nia
-Manciola guaporicola	Manciola guaporicola	up_to_date	Squamata	Mabuyidae	Manciola	Oct-20	LC		"Amaz™nia, Cerrado, Pantanal"
-Marinussaurus curupira	Marinussaurus curupira	up_to_date	Squamata	Gymnophthalmidae	Marinussaurus	Apr-21	VU	D2	Amaz™nia
-Mastigodryas boddaerti	Mastigodryas boddaerti	up_to_date	Squamata	Colubridae	Mastigodryas	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Pantanal"
-Mastigodryas moratoi	Mastigodryas moratoi	up_to_date	Squamata	Colubridae	Mastigodryas	Nov-19	LC		Amaz™nia
-Mastigodryas pleei	Mastigodryas pleei	up_to_date	Squamata	Colubridae	Mastigodryas	Nov-19	LC		Amaz™nia
-Mesobaena rhachicephala	Mesobaena rhachicephala	up_to_date	Squamata	Amphisbaenidae	Mesobaena	Apr-21	LC		Amaz™nia
-Thamnodynastes rutilus	Mesotes rutilus	updated	Squamata	Dipsadidae	Mesotes	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Mesotes strigatus	Mesotes strigatus	up_to_date	Squamata	Dipsadidae	Mesotes	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Micrablepharus atticolus	Micrablepharus atticolus	up_to_date	Squamata	Gymnophthalmidae	Micrablepharus	Oct-20	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Micrablepharus maximiliani	Micrablepharus maximiliani	up_to_date	Squamata	Gymnophthalmidae	Micrablepharus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Micrurus albicinctus	Micrurus albicinctus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus altirostris	Micrurus altirostris	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Micrurus annellatus	Micrurus annellatus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus averyi	Micrurus averyi	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus boicora	Micrurus boicora	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus brasiliensis	Micrurus brasiliensis	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Caatinga, Cerrado"
-Micrurus corallinus	Micrurus corallinus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Micrurus decoratus	Micrurus decoratus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Micrurus diana	Micrurus diana	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Amaz™nia, Cerrado"
-Micrurus diutius	Micrurus diutius	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus filiformis	Micrurus filiformis	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Amaz™nia, Cerrado"
-Micrurus frontalis	Micrurus frontalis	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Micrurus hemprichii	Micrurus hemprichii	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus ibiboboca	Micrurus ibiboboca	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	DD		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Micrurus isozonus	Micrurus isozonus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus langsdorffi	Micrurus langsdorffi	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus lemniscatus	Micrurus lemniscatus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Micrurus mipartitus	Micrurus mipartitus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus nattereri	Micrurus nattereri	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus pacaraimae	Micrurus pacaraimae	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus paraensis	Micrurus paraensis	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Amaz™nia, Cerrado"
-Micrurus potyguara	Micrurus potyguara	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	NT		Mata Atl‰ntica
-Micrurus psyches	Micrurus psyches	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus putumayensis	Micrurus putumayensis	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus pyrrhocryptus	Micrurus pyrrhocryptus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Pantanal
-Micrurus remotus	Micrurus remotus	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus silviae	Micrurus silviae	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Micrurus spixii	Micrurus spixii	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Amaz™nia, Cerrado"
-Micrurus surinamensis	Micrurus surinamensis	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Amaz™nia, Cerrado"
-Micrurus tikuna	Micrurus tikuna	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		Amaz™nia
-Micrurus tricolor	Micrurus tricolor	up_to_date	Squamata	Elapidae	Micrurus	Nov-19	LC		"Cerrado, Pantanal"
-Mussurana bicolor	Mussurana bicolor	up_to_date	Squamata	Dipsadidae	Mussurana	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Mussurana montana	Mussurana montana	up_to_date	Squamata	Dipsadidae	Mussurana	Nov-19	LC		Mata Atl‰ntica
-Mussurana quimi	Mussurana quimi	up_to_date	Squamata	Dipsadidae	Mussurana	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Neusticurus arekuna	Neusticurus arekuna	up_to_date	Squamata	Gymnophthalmidae	Neusticurus	Apr-21	LC		Amaz™nia
-Neusticurus bicarinatus	Neusticurus bicarinatus	up_to_date	Squamata	Gymnophthalmidae	Neusticurus	Oct-20	LC		"Amaz™nia, Cerrado"
-Neusticurus medemi	Neusticurus medemi	up_to_date	Squamata	Gymnophthalmidae	Neusticurus	Apr-21	LC		Amaz™nia
-Neusticurus racenisi	Neusticurus racenisi	up_to_date	Squamata	Gymnophthalmidae	Neusticurus	Oct-20	LC		Amaz™nia
-Neusticurus surinamensis	Neusticurus surinamensis	up_to_date	Squamata	Gymnophthalmidae	Neusticurus	Apr-21	LC		Amaz™nia
-Ninia hudsoni	Ninia hudsoni	up_to_date	Squamata	Dipsadidae	Ninia	Nov-19	LC		"Amaz™nia, Cerrado"
-Nothobachia ablephara	Nothobachia ablephara	up_to_date	Squamata	Gymnophthalmidae	Nothobachia	Apr-21	LC		"Caatinga, Cerrado"
-Notomabuya frenata	Notomabuya frenata	up_to_date	Squamata	Mabuyidae	Notomabuya	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Ophiodes enso	Ophiodes enso	up_to_date	Squamata	Diploglossidae	Ophiodes	Mar-21	EN	B1ab(iii)	Pampa
-Ophiodes fragilis	Ophiodes fragilis	up_to_date	Squamata	Diploglossidae	Ophiodes	Mar-21	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Ophiodes striatus	Ophiodes striatus	up_to_date	Squamata	Diploglossidae	Ophiodes	Mar-21	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Oxybelis aeneus	Oxybelis aeneus	up_to_date	Squamata	Colubridae	Oxybelis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Oxybelis fulgidus	Oxybelis fulgidus	up_to_date	Squamata	Colubridae	Oxybelis	Nov-19	LC		"Amaz™nia, Cerrado"
-Oxyrhopus clathratus	Oxyrhopus clathratus	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Oxyrhopus formosus	Oxyrhopus formosus	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Nov-19	DD		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Oxyrhopus guibei	Oxyrhopus guibei	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Oxyrhopus melanogenys	Oxyrhopus melanogenys	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado"
-Oxyrhopus occipitalis	Oxyrhopus occipitalis	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Oct-12	LC		
-Oxyrhopus petolarius	Oxyrhopus petolarius	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Oxyrhopus rhombifer	Oxyrhopus rhombifer	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Oxyrhopus trigeminus	Oxyrhopus trigeminus	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Oxyrhopus vanidicus	Oxyrhopus vanidicus	up_to_date	Squamata	Dipsadidae	Oxyrhopus	Nov-19	LC		Amaz™nia
-Palusophis bifossatus	Palusophis bifossatus	up_to_date	Squamata	Colubridae	Palusophis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Panopa carvalhoi	Panopa carvalhoi	up_to_date	Squamata	Mabuyidae	Panopa	Oct-20	LC		Amaz™nia
-Paraphimophis rusticus	Paraphimophis rusticus	up_to_date	Squamata	Dipsadidae	Paraphimophis	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Phalotris concolor	Phalotris concolor	up_to_date	Squamata	Dipsadidae	Phalotris	Jun-21	NT		Cerrado
-Phalotris labiomaculatus	Phalotris labiomaculatus	up_to_date	Squamata	Dipsadidae	Phalotris	Nov-19	LC		Cerrado
-Phalotris lativittatus	Phalotris lativittatus	up_to_date	Squamata	Dipsadidae	Phalotris	Nov-19	VU	"B2ab(ii,iii)"	"Cerrado, Mata Atl‰ntica"
-Phalotris lemniscatus	Phalotris lemniscatus	up_to_date	Squamata	Dipsadidae	Phalotris	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Phalotris matogrossensis	Phalotris matogrossensis	up_to_date	Squamata	Dipsadidae	Phalotris	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Phalotris mertensi	Phalotris mertensi	up_to_date	Squamata	Dipsadidae	Phalotris	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Phalotris multipunctatus	Phalotris multipunctatus	up_to_date	Squamata	Dipsadidae	Phalotris	Jul-21	CR	"B1ab(ii,iii)"	"Cerrado, Mata Atl‰ntica"
-Phalotris nasutus	Phalotris nasutus	up_to_date	Squamata	Dipsadidae	Phalotris	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Phalotris reticulatus	Phalotris reticulatus	up_to_date	Squamata	Dipsadidae	Phalotris	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Phalotris tricolor	Phalotris tricolor	up_to_date	Squamata	Dipsadidae	Phalotris	Nov-19	LC		"Cerrado, Pantanal"
-Philodryas aestiva	Philodryas aestiva	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Philodryas agassizii	Philodryas agassizii	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Philodryas arnaldoi	Philodryas arnaldoi	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Philodryas livida	Philodryas livida	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	VU	"B2ab(ii,iii)"	"Cerrado, Pantanal"
-Philodryas mattogrossensis	Philodryas mattogrossensis	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Philodryas nattereri	Philodryas nattereri	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Philodryas olfersii	Philodryas olfersii	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Philodryas patagoniensis	Philodryas patagoniensis	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Philodryas psammophidea	Philodryas psammophidea	up_to_date	Squamata	Dipsadidae	Philodryas	Nov-19	LC		"Cerrado, Pantanal"
-Phimophis guerini	Phimophis guerini	up_to_date	Squamata	Dipsadidae	Phimophis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Phimophis guianensis	Phimophis guianensis	up_to_date	Squamata	Dipsadidae	Phimophis	Nov-19	LC		Amaz™nia
-Phrynonax polylepis	Phrynonax sexcarinatus	updated	Squamata	Colubridae	Phrynonax	Nov-19	LC		"Amaz™nia, Cerrado"
-Phyllopezus lutzae	Phyllopezus lutzae	up_to_date	Squamata	Phyllodactylidae	Phyllopezus	Oct-20	LC		Mata Atl‰ntica
-Phyllopezus periosus	Phyllopezus periosus	up_to_date	Squamata	Phyllodactylidae	Phyllopezus	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Phyllopezus pollicaris	Phyllopezus pollicaris	up_to_date	Squamata	Phyllodactylidae	Phyllopezus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Phyllopezus przewalskii	Phyllopezus przewalskii	up_to_date	Squamata	Phyllodactylidae	Phyllopezus	Mar-21	LC		"Cerrado, Pantanal"
-Placosoma cipoense	Placosoma cipoense	up_to_date	Squamata	Gymnophthalmidae	Placosoma	Mar-21	EN	B1ab(iii)	"Cerrado, Mata Atl‰ntica"
-Placosoma cordylinum	Placosoma cordylinum	up_to_date	Squamata	Gymnophthalmidae	Placosoma	Mar-21	LC		Mata Atl‰ntica
-Placosoma glabellum	Placosoma glabellum	up_to_date	Squamata	Gymnophthalmidae	Placosoma	Oct-20	LC		"Cerrado, Mata Atl‰ntica"
-Placosoma limaverdorum	Placosoma limaverdorum	up_to_date	Squamata	Gymnophthalmidae	Placosoma	Apr-21	EN	"B1ab(ii,iii)+2ab(ii,iii)"	Caatinga
-Plica plica	Plica plica	up_to_date	Squamata	Tropiduridae	Plica	Oct-20	LC		"Amaz™nia, Pantanal"
-Plica umbra	Plica umbra	up_to_date	Squamata	Tropiduridae	Plica	Oct-20	LC		"Amaz™nia, Cerrado"
-Polychrus acutirostris	Polychrus acutirostris	up_to_date	Squamata	Polychrotidae	Polychrus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Polychrus liogaster	Polychrus liogaster	up_to_date	Squamata	Polychrotidae	Polychrus	Oct-20	LC		"Amaz™nia, Cerrado"
-Polychrus marmoratus	Polychrus marmoratus	up_to_date	Squamata	Polychrotidae	Polychrus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Potamites ecpleopus	Potamites ecpleopus	up_to_date	Squamata	Gymnophthalmidae	Potamites	Oct-20	LC		Amaz™nia
-Potamites juruazensis	Potamites juruazensis	up_to_date	Squamata	Gymnophthalmidae	Potamites	Oct-20	LC		Amaz™nia
-Procellosaurinus erythrocercus	Procellosaurinus erythrocercus	up_to_date	Squamata	Gymnophthalmidae	Procellosaurinus	Oct-20	LC		"Caatinga, Cerrado"
-Procellosaurinus tetradactylus	Procellosaurinus tetradactylus	up_to_date	Squamata	Gymnophthalmidae	Procellosaurinus	Apr-21	EN	B1ab(iii)+2ab(iii)	Caatinga
-Pseudoboa coronata	Pseudoboa coronata	up_to_date	Squamata	Dipsadidae	Pseudoboa	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
-Pseudoboa haasi	Pseudoboa haasi	up_to_date	Squamata	Dipsadidae	Pseudoboa	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Pseudoboa martinsi	Pseudoboa martinsi	up_to_date	Squamata	Dipsadidae	Pseudoboa	Nov-19	LC		Amaz™nia
-Pseudoboa neuwiedii	Pseudoboa neuwiedii	up_to_date	Squamata	Dipsadidae	Pseudoboa	Nov-19	LC		"Amaz™nia, Cerrado"
-Pseudoboa nigra	Pseudoboa nigra	up_to_date	Squamata	Dipsadidae	Pseudoboa	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Pseudoboa serrana	Pseudoboa serrana	up_to_date	Squamata	Dipsadidae	Pseudoboa	Nov-19	LC		Mata Atl‰ntica
-Pseudoeryx plicatilis	Pseudoeryx plicatilis	up_to_date	Squamata	Dipsadidae	Pseudoeryx	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
-Pseudogonatodes gasconi	Pseudogonatodes gasconi	up_to_date	Squamata	Sphaerodactylidae	Pseudogonatodes	Oct-20	LC		Amaz™nia
-Pseudogonatodes guianensis	Pseudogonatodes guianensis	up_to_date	Squamata	Sphaerodactylidae	Pseudogonatodes	Oct-20	LC		Amaz™nia
-Psilops mucugensis	Psilops mucugensis	up_to_date	Squamata	Gymnophthalmidae	Psilops	Apr-21	VU	B1ab(iii)+2ab(iii)	Caatinga
-Psilops paeminosus	Psilops paeminosus	up_to_date	Squamata	Gymnophthalmidae	Psilops	Apr-21	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Psilops seductus	Psilops seductus	up_to_date	Squamata	Gymnophthalmidae	Psilops	Apr-21	VU	"B1ab(ii,iii)"	Cerrado
-Psomophis genimaculatus	Psomophis genimaculatus	up_to_date	Squamata	Dipsadidae	Psomophis	Nov-19	LC		"Cerrado, Pantanal"
-Psomophis joberti	Psomophis joberti	up_to_date	Squamata	Dipsadidae	Psomophis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Psomophis obtusus	Psomophis obtusus	up_to_date	Squamata	Dipsadidae	Psomophis	Nov-19	LC		Pampa
-Psychosaura agmosticha	Psychosaura agmosticha	up_to_date	Squamata	Mabuyidae	Psychosaura	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Psychosaura macrorhyncha	Psychosaura macrorhyncha	up_to_date	Squamata	Mabuyidae	Psychosaura	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Ptychophis flavovirgatus	Ptychophis flavovirgatus	up_to_date	Squamata	Dipsadidae	Ptychophis	Nov-19	LC		"Mata Atl‰ntica, Pampa"
-Rhachidelus brazili	Rhachidelus brazili	up_to_date	Squamata	Dipsadidae	Rhachidelus	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Rhachisaurus brachylepis	Rhachisaurus brachylepis	up_to_date	Squamata	Gymnophthalmidae	Rhachisaurus	Mar-21	NT		"Cerrado, Mata Atl‰ntica"
-Rhinobothryum lentiginosum	Rhinobothryum lentiginosum	up_to_date	Squamata	Colubridae	Rhinobothryum	Nov-19	LC		Amaz™nia
-Riolama grandis	Riolama grandis	up_to_date	Squamata	Gymnophthalmidae	Riolama	Apr-21	LC		Amaz™nia
-Riolama stellata	Riolama stellata	up_to_date	Squamata	Gymnophthalmidae	Riolama	Apr-21	LC		Amaz™nia
-Rodriguesophis chui	Rodriguesophis chui	up_to_date	Squamata	Dipsadidae	Rodriguesophis	Nov-19	VU	B1ab(iii)	Caatinga
-Rodriguesophis iglesiasi	Rodriguesophis iglesiasi	up_to_date	Squamata	Dipsadidae	Rodriguesophis	Nov-19	LC		"Caatinga, Cerrado"
-Rodriguesophis scriptorcibatus	Rodriguesophis scriptorcibatus	up_to_date	Squamata	Dipsadidae	Rodriguesophis	Jul-21	VU	B1ab(iii)	"Caatinga, Cerrado"
-Rondonops biscutatus	Rondonops biscutatus	up_to_date	Squamata	Gymnophthalmidae	Rondonops	Apr-21	LC		"Amaz™nia, Cerrado"
-Rondonops xanthomystax	Rondonops xanthomystax	up_to_date	Squamata	Gymnophthalmidae	Rondonops	Apr-21	LC		Amaz™nia
-Salvator duseni	Salvator duseni	up_to_date	Squamata	Teiidae	Salvator	Oct-20	LC		"Cerrado, Mata Atl‰ntica"
-Salvator merianae	Salvator merianae	up_to_date	Squamata	Teiidae	Salvator	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Scriptosaura catimbau	Scriptosaura catimbau	up_to_date	Squamata	Gymnophthalmidae	Scriptosaura	Apr-21	EN	B1ab(iii)+2ab(iii)	Caatinga
-Siagonodon cupinensis	Siagonodon cupinensis	up_to_date	Squamata	Leptotyphlopidae	Siagonodon	Nov-19	LC		"Amaz™nia, Cerrado"
-Siagonodon septemstriatus	Siagonodon septemstriatus	up_to_date	Squamata	Leptotyphlopidae	Siagonodon	Nov-19	LC		Amaz™nia
-Sibon nebulatus	Sibon nebulatus	up_to_date	Squamata	Dipsadidae	Sibon	Nov-19	LC		"Amaz™nia, Caatinga, Mata Atl‰ntica"
-Simophis rhinostoma	Simophis rhinostoma	up_to_date	Squamata	Colubridae	Simophis	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Siphlophis cervinus	Siphlophis cervinus	up_to_date	Squamata	Dipsadidae	Siphlophis	Nov-19	LC		Amaz™nia
-Siphlophis compressus	Siphlophis compressus	up_to_date	Squamata	Dipsadidae	Siphlophis	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Siphlophis leucocephalus	Siphlophis leucocephalus	up_to_date	Squamata	Dipsadidae	Siphlophis	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Siphlophis longicaudatus	Siphlophis longicaudatus	up_to_date	Squamata	Dipsadidae	Siphlophis	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Siphlophis pulcher	Siphlophis pulcher	up_to_date	Squamata	Dipsadidae	Siphlophis	Nov-19	LC		Mata Atl‰ntica
-Siphlophis worontzowi	Siphlophis worontzowi	up_to_date	Squamata	Dipsadidae	Siphlophis	Nov-19	LC		"Amaz™nia, Cerrado"
-Sordellina punctata	Sordellina punctata	up_to_date	Squamata	Dipsadidae	Sordellina	Nov-19	LC		Mata Atl‰ntica
-Spilotes pullatus	Spilotes pullatus	up_to_date	Squamata	Colubridae	Spilotes	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Spilotes sulphureus	Spilotes sulphureus	up_to_date	Squamata	Colubridae	Spilotes	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Stenocercus albolineatus	Stenocercus albolineatus	up_to_date	Squamata	Tropiduridae	Stenocercus	Apr-21	LC		"Amaz™nia, Cerrado"
-Stenocercus azureus	Stenocercus azureus	up_to_date	Squamata	Tropiduridae	Stenocercus	Mar-21	EN	"B2ab(ii,iii,iv)"	"Cerrado, Mata Atl‰ntica, Pampa"
-Stenocercus caducus	Stenocercus caducus	up_to_date	Squamata	Tropiduridae	Stenocercus	Oct-20	LC		"Amaz™nia, Cerrado, Pantanal"
-Stenocercus canastra	Stenocercus canastra	up_to_date	Squamata	Tropiduridae	Stenocercus	Mar-21	LC		Cerrado
-Stenocercus dumerilii	Stenocercus dumerilii	up_to_date	Squamata	Tropiduridae	Stenocercus	Apr-21	LC	A2c	"Amaz™nia, Cerrado"
-Stenocercus fimbriatus	Stenocercus fimbriatus	up_to_date	Squamata	Tropiduridae	Stenocercus	Oct-20	LC		Amaz™nia
-Stenocercus quinarius	Stenocercus quinarius	up_to_date	Squamata	Tropiduridae	Stenocercus	Mar-21	VU	"B2ab(ii,iii,iv)"	Cerrado
-Stenocercus roseiventris	Stenocercus roseiventris	up_to_date	Squamata	Tropiduridae	Stenocercus	Oct-20	LC		Amaz™nia
-Stenocercus sinesaccus	Stenocercus sinesaccus	up_to_date	Squamata	Tropiduridae	Stenocercus	Oct-20	LC		Cerrado
-Stenocercus squarrosus	Stenocercus squarrosus	up_to_date	Squamata	Tropiduridae	Stenocercus	Apr-21	LC		"Caatinga, Cerrado"
-Stenocercus tricristatus	Stenocercus tricristatus	up_to_date	Squamata	Tropiduridae	Stenocercus	Mar-21	DD		Desconhecido
-Stenolepis ridleyi	Stenolepis ridleyi	up_to_date	Squamata	Gymnophthalmidae	Stenolepis	Apr-21	LC		"Caatinga, Mata Atl‰ntica"
-Strobilurus torquatus	Strobilurus torquatus	up_to_date	Squamata	Tropiduridae	Strobilurus	Oct-20	LC		"Caatinga, Mata Atl‰ntica"
-Tachymenis ocellata	Tachymenis ocellata	up_to_date	Squamata	Dipsadidae	Tachymenis	Nov-19	LC		Pampa
-Taeniophallus brevirostris	Taeniophallus brevirostris	up_to_date	Squamata	Dipsadidae	Taeniophallus	Nov-19	LC		Amaz™nia
-Taeniophallus nicagus	Taeniophallus nicagus	up_to_date	Squamata	Dipsadidae	Taeniophallus	Nov-19	LC		Amaz™nia
-Tantilla boipiranga	Tantilla boipiranga	up_to_date	Squamata	Colubridae	Tantilla	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Tantilla melanocephala	Tantilla melanocephala	up_to_date	Squamata	Colubridae	Tantilla	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Teius oculatus	Teius oculatus	up_to_date	Squamata	Teiidae	Teius	Oct-20	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Teius teyou	Teius teyou	up_to_date	Squamata	Teiidae	Teius	Mar-21	LC		Pantanal
-Thamnodynastes longicaudus	Thamnodynastes longicaudus	up_to_date	Squamata	Dipsadidae	Thamnodynastes	Nov-19	LC		Mata Atl‰ntica
-Thamnodynastes pallidus	Thamnodynastes pallidus	up_to_date	Squamata	Dipsadidae	Thamnodynastes	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Thamnodynastes sertanejo	Thamnodynastes sertanejo	up_to_date	Squamata	Dipsadidae	Thamnodynastes	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Thamnodynastes silvai	Thamnodynastes silvai	up_to_date	Squamata	Dipsadidae	Thamnodynastes	Oct-22	LC		Amaz™nia
-Thecadactylus rapicauda	Thecadactylus rapicauda	up_to_date	Squamata	Phyllodactylidae	Thecadactylus	Oct-20	LC		"Amaz™nia, Cerrado"
-Thecadactylus solimoensis	Thecadactylus solimoensis	up_to_date	Squamata	Phyllodactylidae	Thecadactylus	Oct-20	LC		Amaz™nia
-Tomodon dorsatus	Tomodon dorsatus	up_to_date	Squamata	Dipsadidae	Tomodon	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Trachylepis atlantica	Trachylepis atlantica	up_to_date	Squamata	Mabuyidae	Trachylepis	Apr-21	EN	"B1ab(iii,v)+2ab(iii,v)"	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Tretioscincus agilis	Tretioscincus agilis	up_to_date	Squamata	Gymnophthalmidae	Tretioscincus	Oct-20	LC		Amaz™nia
-Tretioscincus oriximinensis	Tretioscincus oriximinensis	up_to_date	Squamata	Gymnophthalmidae	Tretioscincus	Oct-20	LC		Amaz™nia
-Siagonodon acutirostris	Trilepida acutirostris	updated	Squamata	Leptotyphlopidae	Trilepida	Nov-19	LC		Cerrado
-Trilepida brasiliensis	Trilepida brasiliensis	up_to_date	Squamata	Leptotyphlopidae	Trilepida	Nov-19	LC		"Caatinga, Cerrado, Pantanal"
-Trilepida dimidiata	Trilepida dimidiata	up_to_date	Squamata	Leptotyphlopidae	Trilepida	Nov-19	LC		Amaz™nia
-Trilepida fuliginosa	Trilepida fuliginosa	up_to_date	Squamata	Leptotyphlopidae	Trilepida	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Trilepida jani	Trilepida jani	up_to_date	Squamata	Leptotyphlopidae	Trilepida	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Trilepida koppesi	Trilepida koppesi	up_to_date	Squamata	Leptotyphlopidae	Trilepida	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Trilepida macrolepis	Trilepida macrolepis	up_to_date	Squamata	Leptotyphlopidae	Trilepida	Nov-19	LC		"Amaz™nia, Cerrado"
-Trilepida salgueiroi	Trilepida salgueiroi	up_to_date	Squamata	Leptotyphlopidae	Trilepida	Nov-19	LC		"Cerrado, Mata Atl‰ntica"
-Tropidodryas serra	Tropidodryas serra	up_to_date	Squamata	Dipsadidae	Tropidodryas	Nov-19	LC		Mata Atl‰ntica
-Tropidodryas striaticeps	Tropidodryas striaticeps	up_to_date	Squamata	Dipsadidae	Tropidodryas	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Tropidophis grapiuna	Tropidophis grapiuna	up_to_date	Squamata	Tropidophiidae	Tropidophis	Nov-19	NT	"B2ab(i,iii)"	Mata Atl‰ntica
-Tropidophis paucisquamis	Tropidophis paucisquamis	up_to_date	Squamata	Tropidophiidae	Tropidophis	Nov-19	LC		Mata Atl‰ntica
-Tropidophis preciosus	Tropidophis preciosus	up_to_date	Squamata	Tropidophiidae	Tropidophis	Nov-19	NT		"Cerrado, Mata Atl‰ntica"
-Tropidurus callathelys	Tropidurus callathelys	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	EN	B1ab(iii)+2ab(iii)	Amaz™nia
-Tropidurus catalanensis	Tropidurus catalanensis	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		"Mata Atl‰ntica, Pampa"
-Tropidurus chromatops	Tropidurus chromatops	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	EN	B1ab(iii)+2ab(iii)	Amaz™nia
-Tropidurus cocorobensis	Tropidurus cocorobensis	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		Caatinga
-Tropidurus erythrocephalus	Tropidurus erythrocephalus	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	EN	"B2ab(ii,iii)"	Caatinga
-Tropidurus etheridgei	Tropidurus etheridgei	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Tropidurus helenae	Tropidurus helenae	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	LC		Caatinga
-Tropidurus hispidus	Tropidurus hispidus	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Tropidurus hygomi	Tropidurus hygomi	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	VU	"B1ab(ii,iii)"	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Tropidurus imbituba	Tropidurus imbituba	up_to_date	Squamata	Tropiduridae	Tropidurus	Mar-21	DD	B2ab(iii)	Sistema Costeiro-Marinho
-Tropidurus insulanus	Tropidurus insulanus	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		"Amaz™nia, Cerrado"
-Tropidurus itambere	Tropidurus itambere	up_to_date	Squamata	Tropiduridae	Tropidurus	Mar-21	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Tropidurus jaguaribanus	Tropidurus jaguaribanus	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	LC		Caatinga
-Tropidurus lagunablanca	Tropidurus lagunablanca	up_to_date	Squamata	Tropiduridae	Tropidurus	Mar-21	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Tropidurus montanus	Tropidurus montanus	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Tropidurus mucujensis	Tropidurus mucujensis	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	EN	B1ab(iii)	Caatinga
-Tropidurus oreadicus	Tropidurus oreadicus	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Pantanal"
-Tropidurus pinima	Tropidurus pinima	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		Caatinga
-Tropidurus psammonastes	Tropidurus psammonastes	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	LC	B1ab(iii)	"Caatinga, Cerrado"
-Tropidurus semitaeniatus	Tropidurus semitaeniatus	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Tropidurus sertanejo	Tropidurus sertanejo	up_to_date	Squamata	Tropiduridae	Tropidurus	Apr-21	DD		Caatinga
-Tropidurus torquatus	Tropidurus torquatus	up_to_date	Squamata	Tropiduridae	Tropidurus	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal, Sistema Costeiro-Marinho"
-Tupinambis cryptus	Tupinambis cryptus	up_to_date	Squamata	Teiidae	Tupinambis	Apr-21	LC		Amaz™nia
-Tupinambis cuzcoensis	Tupinambis cuzcoensis	up_to_date	Squamata	Teiidae	Tupinambis	Apr-21	LC		Amaz™nia
-Tupinambis longilineus	Tupinambis longilineus	up_to_date	Squamata	Teiidae	Tupinambis	Oct-20	LC		Amaz™nia
-Tupinambis matipu	Tupinambis matipu	up_to_date	Squamata	Teiidae	Tupinambis	Mar-21	LC		"Amaz™nia, Cerrado, Pantanal"
-Tupinambis palustris	Tupinambis palustris	up_to_date	Squamata	Teiidae	Tupinambis	Mar-21	DD		Mata Atl‰ntica
-Tupinambis quadrilineatus	Tupinambis quadrilineatus	up_to_date	Squamata	Teiidae	Tupinambis	Oct-20	LC		"Amaz™nia, Cerrado, Pantanal"
-Tupinambis teguixin	Tupinambis teguixin	up_to_date	Squamata	Teiidae	Tupinambis	Oct-20	LC		"Amaz™nia, Caatinga, Cerrado"
-Typhlophis squamosus	Typhlophis squamosus	up_to_date	Squamata	Anomalepididae	Typhlophis	Nov-19	LC		Amaz™nia
-Uracentron azureum	Uracentron azureum	up_to_date	Squamata	Tropiduridae	Uracentron	Oct-20	LC		Amaz™nia
-Uracentron flaviceps	Uracentron flaviceps	up_to_date	Squamata	Tropiduridae	Uracentron	Oct-20	LC		Amaz™nia
-Uranoscodon superciliosus	Uranoscodon superciliosus	up_to_date	Squamata	Tropiduridae	Uranoscodon	Oct-20	LC		"Amaz™nia, Cerrado"
-Anisolepis grilli	Urostrophus grilli	updated	Squamata	Leiosauridae	Anisolepis	Oct-20	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Anisolepis longicauda	Urostrophus longicauda	updated	Squamata	Leiosauridae	Anisolepis	Mar-21	DD		Mata Atl‰ntica
-Anisolepis undulatus	Urostrophus undulatus	updated	Squamata	Leiosauridae	Anisolepis	Mar-21	VU	D2	Pampa
-Urostrophus vautieri	Urostrophus vautieri	up_to_date	Squamata	Leiosauridae	Anisolepis	Oct-20	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Vanzosaura multiscutata	Vanzosaura multiscutata	up_to_date	Squamata	Gymnophthalmidae	Vanzosaura	Oct-20	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Vanzosaura rubricauda	Vanzosaura rubricauda	up_to_date	Squamata	Gymnophthalmidae	Vanzosaura	Oct-20	LC		"Cerrado, Mata Atl‰ntica, Pantanal"
-Vanzosaura savanicola	Vanzosaura savanicola	up_to_date	Squamata	Gymnophthalmidae	Vanzosaura	Oct-20	LC		Cerrado
-Xenodon dorbignyi	Xenodon dorbignyi	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	LC		"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
-Xenodon guentheri	Xenodon guentheri	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	LC		Mata Atl‰ntica
-Xenodon histricus	Xenodon histricus	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	DD		"Cerrado, Mata Atl‰ntica, Pampa"
-Xenodon matogrossensis	Xenodon matogrossensis	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	LC		"Cerrado, Pantanal"
-Xenodon merremii	Xenodon merremii	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	LC		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Xenodon nattereri	Xenodon nattereri	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	DD		"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Xenodon neuwiedii	Xenodon neuwiedii	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	LC		"Cerrado, Mata Atl‰ntica, Pampa"
-Xenodon pulcher	Xenodon pulcher	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	NT		Pantanal
-Xenodon rabdocephalus	Xenodon rabdocephalus	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal, Sistema Costeiro-Marinho"
-Xenodon severus	Xenodon severus	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	LC		"Amaz™nia, Cerrado"
-Xenodon werneri	Xenodon werneri	up_to_date	Squamata	Dipsadidae	Xenodon	Nov-19	LC		Amaz™nia
-Xenopholis scalaris	Xenopholis scalaris	up_to_date	Squamata	Dipsadidae	Xenopholis	Nov-19	LC		"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Xenopholis undulatus	Xenopholis undulatus	up_to_date	Squamata	Dipsadidae	Xenopholis	Nov-19	LC		"Caatinga, Cerrado, Mata Atl‰ntica"
-Xenopholis werdingorum	Xenopholis werdingorum	up_to_date	Squamata	Dipsadidae	Xenopholis	Nov-19	LC		"Cerrado, Pantanal"
-Xenoxybelis argenteus	Xenoxybelis argenteus	up_to_date	Squamata	Colubridae	Xenoxybelis	Nov-19	LC		Amaz™nia
-Philodryas georgeboulengeri	Xenoxybelis boulengeri	updated	Squamata	Dipsadidae	Xenoxybelis	Nov-19	LC		Amaz™nia
-Zonateres lanei	Zonateres lanei	up_to_date	Squamata	Dipsadidae	Zonateres	Nov-19	LC		"Amaz™nia, Cerrado, Pantanal"
+order	family	genus	species	biomes
+Squamata	Gymnophthalmidae	Acratosaura	Acratosaura mentalis	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Acratosaura	Acratosaura spinosa	Caatinga
+Squamata	Dipsadidae	Adelphostigma	Adelphostigma occipitalis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Adelphostigma	Adelphostigma quadriocellata	Amaz™nia
+Squamata	Gymnophthalmidae	Alexandresaurus	Alexandresaurus camacan	Mata Atl‰ntica
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus amazonius	Amaz™nia
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus angulatus	Amaz™nia
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus atriventris	Amaz™nia
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus avilapiresae	Amaz™nia
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus brevifrontalis	Amaz™nia
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus buckleyi	Amaz™nia
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus collii	Amaz™nia
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus meloi	Amaz™nia
+Squamata	Alopoglossidae	Alopoglossus	Alopoglossus theodorusi	Amaz™nia
+Squamata	Gymnophthalmidae	Amapasaurus	Amapasaurus tetradactylus	Amaz™nia
+Squamata	Teiidae	Ameiva	Ameiva ameiva	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Teiidae	Ameiva	Ameiva jacuba	Cerrado
+Squamata	Teiidae	Ameiva	Ameiva parecis	"Amaz™nia, Cerrado"
+Squamata	Teiidae	Ameivula	Ameivula cipoensis	Cerrado
+Squamata	Teiidae	Ameivula	Ameivula confusioniba	"Caatinga, Cerrado"
+Squamata	Teiidae	Ameivula	Ameivula jalapensis	Cerrado
+Squamata	Teiidae	Ameivula	Ameivula mumbuca	Cerrado
+Squamata	Teiidae	Ameivula	Ameivula nativo	Mata Atl‰ntica
+Squamata	Teiidae	Ameivula	Ameivula nigrigula	"Caatinga, Cerrado"
+Squamata	Teiidae	Ameivula	Ameivula ocellifera	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Teiidae	Ameivula	Ameivula pyrrhogularis	Caatinga
+Squamata	Teiidae	Ameivula	Ameivula xacriaba	Cerrado
+Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops amoipira	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops arenensis	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops brongersmianus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal, Sistema Costeiro-Marinho"
+Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops minuisquamus	Amaz™nia
+Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops paucisquamus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops reticulatus	"Amaz™nia, Caatinga, Cerrado, Sistema Costeiro-Marinho"
+Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops yonenagae	Caatinga
+Squamata	Dipsadidae	Amnesteophis	Amnesteophis melanauchen	
+Squamata	Dipsadidae	Amnisiophis 	Amnisiophis amoenus	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena absaberi	Pantanal
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena acangaoba	Caatinga
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena acrobeles	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena alba	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena anaemariae	"Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena anomala	"Amaz™nia, Caatinga, Cerrado"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena arda	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena arenaria	Caatinga
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena arenicola	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena bahiana	"Caatinga, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena bedai	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena bilabialata	"Amaz™nia, Cerrado"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena brasiliana	"Amaz™nia, Cerrado"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena brevis	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena caetitensis	Caatinga
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena caiari	Amaz™nia
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena camura	"Cerrado, Pantanal"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena carli	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena carvalhoi	"Caatinga, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena crisae	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena cuiabana	"Amaz™nia, Cerrado"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena cunhai	Amaz™nia
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena darwinii	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena dubia	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena filiformis	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena frontalis	"Amaz™nia, Caatinga, Cerrado"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena fuliginosa	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena hastata	"Caatinga, Cerrado"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena heathi	"Caatinga, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena hiata	Pantanal
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena hogei	"Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena hoogmoedi	Amaz™nia
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena ignatiana	"Caatinga, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena kingii	"Mata Atl‰ntica, Pampa"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena kiriri	Caatinga
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena kraoh	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena leeseri	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena leucocephala	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena littoralis	"Caatinga, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena longinqua	Caatinga
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena maranhensis	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena mebengokre	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena mertensii	"Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena metallurga	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena miringoera	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena mitchelli	Amaz™nia
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena mongoyo	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena munoai	Pampa
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena nana	"Mata Atl‰ntica, Pampa"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena neglecta	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena nigricauda	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena persephone	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena pretrei	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena prunicolor	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena ridleyi	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena roberti	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena sanctaeritae	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena saxosa	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena silvestrii	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena slevini	Amaz™nia
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena steindachneri	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena supernumeraria	"Caatinga, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena talisiae	Cerrado
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena tiaraju	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena tragorrhectes	Amaz™nia
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena uroxena	Caatinga
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena vanzolinii	Amaz™nia
+Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena vermicularis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Aniliidae	Anilius	Anilius scytale	"Amaz™nia, Caatinga, Cerrado"
+Squamata	Dactyloidae	Anolis	Anolis auratus	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis bombiceps	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis brasiliensis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dactyloidae	Anolis	Anolis chrysolepis	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis dissimilis	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis fuscoauratus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dactyloidae	Anolis	Anolis meridionalis	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dactyloidae	Anolis	Anolis nasofrontalis	Mata Atl‰ntica
+Squamata	Dactyloidae	Anolis	Anolis neglectus	Mata Atl‰ntica
+Squamata	Dactyloidae	Anolis	Anolis ortonii	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dactyloidae	Anolis	Anolis phyllorhinus	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis planiceps	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis pseudotigrinus	Mata Atl‰ntica
+Squamata	Dactyloidae	Anolis	Anolis punctatus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dactyloidae	Anolis	Anolis scypheus	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis sericeus	
+Squamata	Dactyloidae	Anolis	Anolis tandai	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis trachyderma	Amaz™nia
+Squamata	Dactyloidae	Anolis	Anolis transversalis	Amaz™nia
+Squamata	Gymnophthalmidae	Anotosaura	Anotosaura collaris	Caatinga
+Squamata	Gymnophthalmidae	Anotosaura	Anotosaura vanzolinia	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Apostolepis	Apostolepis adhara	Cerrado
+Squamata	Dipsadidae	Apostolepis	Apostolepis albicollaris	Cerrado
+Squamata	Dipsadidae	Apostolepis	Apostolepis ambiniger	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Apostolepis	Apostolepis arenaria	Caatinga
+Squamata	Dipsadidae	Apostolepis	Apostolepis assimilis	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Apostolepis	Apostolepis borellii	Pantanal
+Squamata	Dipsadidae	Apostolepis	Apostolepis cearensis	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Apostolepis	Apostolepis christineae	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Apostolepis	Apostolepis dimidiata	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Apostolepis	Apostolepis flavotorquata	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Apostolepis	Apostolepis gaboi	"Caatinga, Cerrado"
+Squamata	Dipsadidae	Apostolepis	Apostolepis goiasensis	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Apostolepis	Apostolepis intermedia	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Dipsadidae	Apostolepis	Apostolepis kikoi	Cerrado
+Squamata	Dipsadidae	Apostolepis	Apostolepis lineata	Cerrado
+Squamata	Dipsadidae	Apostolepis	Apostolepis longicaudata	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Apostolepis	Apostolepis nelsonjorgei	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Apostolepis	Apostolepis nigrolineata	Amaz™nia
+Squamata	Dipsadidae	Apostolepis	Apostolepis nigroterminata	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Dipsadidae	Apostolepis	Apostolepis phillipsae	Amaz™nia
+Squamata	Dipsadidae	Apostolepis	Apostolepis polylepis	Cerrado
+Squamata	Dipsadidae	Apostolepis	Apostolepis quinquelineata	Amaz™nia
+Squamata	Dipsadidae	Apostolepis	Apostolepis quirogai	Mata Atl‰ntica
+Squamata	Dipsadidae	Apostolepis	Apostolepis sanctaeritae	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Apostolepis	Apostolepis serrana	Cerrado
+Squamata	Dipsadidae	Apostolepis	Apostolepis striata	Amaz™nia
+Squamata	Dipsadidae	Apostolepis	Apostolepis thalesdelemai	Caatinga
+Squamata	Dipsadidae	Apostolepis	Apostolepis vittata	Cerrado
+Squamata	Gymnophthalmidae	Arthrosaura	Arthrosaura kockii	Amaz™nia
+Squamata	Gymnophthalmidae	Arthrosaura	Arthrosaura reticulata	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Arthrosaura	Arthrosaura versteegii	Amaz™nia
+Squamata	Mabuyidae	Aspronema	Aspronema dorsivittatum	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Atractus	Atractus aboiporu	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus akerios	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus albuquerquei	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Atractus	Atractus alphonsehogei	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus altagratiae	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus badius	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus boimirim	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus caete	Mata Atl‰ntica
+Squamata	Dipsadidae	Atractus	Atractus caxiuana	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus collaris	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus dapsilis	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus edioi	Cerrado
+Squamata	Dipsadidae	Atractus	Atractus elaps	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus emmeli	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus flammigerus	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus francoi	Mata Atl‰ntica
+Squamata	Dipsadidae	Atractus	Atractus guentheri	Mata Atl‰ntica
+Squamata	Dipsadidae	Atractus	Atractus hoogmoedi	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus insipidus	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus latifrons	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Dipsadidae	Atractus	Atractus maculatus	Mata Atl‰ntica
+Squamata	Dipsadidae	Atractus	Atractus major	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus natans	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus nawa	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus pantostictus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Atractus	Atractus paraguayensis	"Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Atractus	Atractus poeppigi	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus potschi	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Atractus	Atractus reticulatus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Atractus	Atractus riveroi	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus ronnie	Caatinga
+Squamata	Dipsadidae	Atractus	Atractus serranus	Mata Atl‰ntica
+Squamata	Dipsadidae	Atractus	Atractus snethlageae	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Atractus	Atractus spinalis	Cerrado
+Squamata	Dipsadidae	Atractus	Atractus stygius	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Atractus	Atractus surucucu	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus tartarus	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Atractus	Atractus thalesdelemai	Mata Atl‰ntica
+Squamata	Dipsadidae	Atractus	Atractus torquatus	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus trefauti	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus trihedrurus	Mata Atl‰ntica
+Squamata	Dipsadidae	Atractus	Atractus trilineatus	Amaz™nia
+Squamata	Dipsadidae	Atractus	Atractus zebrinus	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Atractus	Atractus zidoki	Amaz™nia
+Squamata	Gymnophthalmidae	Bachia	Bachia bresslaui	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Gymnophthalmidae	Bachia	Bachia cacerensis	Pantanal
+Squamata	Gymnophthalmidae	Bachia	Bachia didactyla	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Bachia	Bachia dorbignyi	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Bachia	Bachia flavescens	Amaz™nia
+Squamata	Gymnophthalmidae	Bachia	Bachia geralista	Cerrado
+Squamata	Gymnophthalmidae	Bachia	Bachia micromela	Cerrado
+Squamata	Gymnophthalmidae	Bachia	Bachia oxyrhina	Cerrado
+Squamata	Gymnophthalmidae	Bachia	Bachia panoplia	Amaz™nia
+Squamata	Gymnophthalmidae	Bachia	Bachia peruana	Amaz™nia
+Squamata	Gymnophthalmidae	Bachia	Bachia psamophila	Cerrado
+Squamata	Gymnophthalmidae	Bachia	Bachia pyburni	Amaz™nia
+Squamata	Gymnophthalmidae	Bachia	Bachia remota	Amaz™nia
+Squamata	Gymnophthalmidae	Bachia	Bachia scaea	Amaz™nia
+Squamata	Gymnophthalmidae	Bachia	Bachia scolecoides	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Bachia	Bachia trisanale	Amaz™nia
+Squamata	Boidae	Boa	Boa constrictor	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Boiruna	Boiruna maculata	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Boiruna	Boiruna sertaneja	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrocophias	Bothrocophias hyoprora	Amaz™nia
+Squamata	Viperidae	Bothrocophias	Bothrocophias microphthalmus	Amaz™nia
+Squamata	Viperidae	Bothrops	Bothrops alcatraz	
+Squamata	Viperidae	Bothrops	Bothrops alternatus	"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Viperidae	Bothrops	Bothrops atrox	"Amaz™nia, Cerrado"
+Squamata	Viperidae	Bothrops	Bothrops bilineatus	"Amaz™nia, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops brazili	Amaz™nia
+Squamata	Viperidae	Bothrops	Bothrops cotiara	"Cerrado, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops diporus	"Mata Atl‰ntica, Pampa"
+Squamata	Viperidae	Bothrops	Bothrops erythromelas	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops fonsecai	Mata Atl‰ntica
+Squamata	Viperidae	Bothrops	Bothrops germanoi	
+Squamata	Viperidae	Bothrops	Bothrops insularis	
+Squamata	Viperidae	Bothrops	Bothrops itapetiningae	"Cerrado, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops jabrensis	Caatinga
+Squamata	Viperidae	Bothrops	Bothrops jararaca	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Viperidae	Bothrops	Bothrops jararacussu	"Cerrado, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops leucurus	"Caatinga, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops lutzi	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops marajoensis	Amaz™nia
+Squamata	Viperidae	Bothrops	Bothrops marmoratus	"Cerrado, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops mattogrossensis	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Viperidae	Bothrops	Bothrops moojeni	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Viperidae	Bothrops	Bothrops muriciensis	Mata Atl‰ntica
+Squamata	Viperidae	Bothrops	Bothrops neuwiedi	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Viperidae	Bothrops	Bothrops oligobalius	Amaz™nia
+Squamata	Viperidae	Bothrops	Bothrops otavioi	
+Squamata	Viperidae	Bothrops	Bothrops pauloensis	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Viperidae	Bothrops	Bothrops pirajai	Mata Atl‰ntica
+Squamata	Viperidae	Bothrops	Bothrops pubescens	"Mata Atl‰ntica, Pampa"
+Squamata	Viperidae	Bothrops	Bothrops sazimai	Sistema Costeiro-Marinho
+Squamata	Viperidae	Bothrops	Bothrops taeniatus	Amaz™nia
+Squamata	Mabuyidae	Brasiliscincus	Brasiliscincus agilis	Mata Atl‰ntica
+Squamata	Mabuyidae	Brasiliscincus	Brasiliscincus caissara	Mata Atl‰ntica
+Squamata	Mabuyidae	Brasiliscincus	Brasiliscincus heathi	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Caaeteboia	Caaeteboia amarali	Mata Atl‰ntica
+Squamata	Dipsadidae	Caaeteboia	Caaeteboia gaeli	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Calamodontophis	Calamodontophis paucidens	Pampa
+Squamata	Dipsadidae	Calamodontophis	Calamodontophis ronaldoi	Mata Atl‰ntica
+Squamata	Gymnophthalmidae	Calyptommatus	Calyptommatus confusionibus	"Caatinga, Cerrado"
+Squamata	Gymnophthalmidae	Calyptommatus	Calyptommatus leiolepis	"Caatinga, Cerrado"
+Squamata	Gymnophthalmidae	Calyptommatus	Calyptommatus nicterus	Caatinga
+Squamata	Gymnophthalmidae	Calyptommatus	Calyptommatus sinebrachiatus	Caatinga
+Squamata	Gymnophthalmidae	Caparaonia	Caparaonia itaiquara	Mata Atl‰ntica
+Squamata	Dipsadidae	Cercophis	Cercophis auratus	
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura anordosquama	Amaz™nia
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura argulus	Amaz™nia
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura bassleri	Amaz™nia
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura eigenmanni	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura ocellata	Amaz™nia
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura olivacea	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura oshaughnessyi	Amaz™nia
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura parkeri	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura quadrilineata	"Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Cercosaura	Cercosaura schreibersii	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Sphaerodactylidae	Chatogekko	Chatogekko amazonicus	Amaz™nia
+Squamata	Colubridae	Chironius	Chironius bicarinatus	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Colubridae	Chironius	Chironius brazili	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Colubridae	Chironius	Chironius carinatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Colubridae	Chironius	Chironius diamantina	Caatinga
+Squamata	Colubridae	Chironius	Chironius dixoni	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Colubridae	Chironius	Chironius exoletus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Colubridae	Chironius	Chironius flavolineatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Colubridae	Chironius	Chironius foveatus	"Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
+Squamata	Colubridae	Chironius	Chironius fuscus	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Colubridae	Chironius	Chironius gouveai	"Mata Atl‰ntica, Pampa"
+Squamata	Colubridae	Chironius	Chironius laevicollis	"Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
+Squamata	Colubridae	Chironius	Chironius maculoventris	Pampa
+Squamata	Colubridae	Chironius	Chironius multiventris	Amaz™nia
+Squamata	Colubridae	Chironius	Chironius quadricarinatus	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Colubridae	Chironius	Chironius scurrula	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Chlorosoma	Chlorosoma dunupyana	Amaz™nia
+Squamata	Dipsadidae	Chlorosoma	Chlorosoma laticeps	Mata Atl‰ntica
+Squamata	Dipsadidae	Chlorosoma	Chlorosoma viridissimum	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Clelia	Clelia clelia	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Dipsadidae	Clelia	Clelia hussami	Mata Atl‰ntica
+Squamata	Dipsadidae	Clelia	Clelia plumbea	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Teiidae	Cnemidophorus	Cnemidophorus cryptus	"Amaz™nia, Cerrado"
+Squamata	Teiidae	Cnemidophorus	Cnemidophorus gramivagus	Amaz™nia
+Squamata	Teiidae	Cnemidophorus	Cnemidophorus lemniscatus	Amaz™nia
+Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus brachystoma	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus elizae	Mata Atl‰ntica
+Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus meridionalis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus natalensis	Mata Atl‰ntica
+Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus septentrionalis	Amaz™nia
+Squamata	Gymnophthalmidae	Colobodactylus	Colobodactylus dalcyanus	Mata Atl‰ntica
+Squamata	Gymnophthalmidae	Colobodactylus	Colobodactylus taunayi	Mata Atl‰ntica
+Squamata	Gymnophthalmidae	Colobosaura	Colobosaura modesta	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Colobosauroides	Colobosauroides carvalhoi	"Caatinga, Cerrado"
+Squamata	Gymnophthalmidae	Colobosauroides	Colobosauroides cearensis	Caatinga
+Squamata	Teiidae	Contomastix	Contomastix lacertoides	"Mata Atl‰ntica, Pampa"
+Squamata	Teiidae	Contomastix	Contomastix vacariensis	"Cerrado, Mata Atl‰ntica"
+Squamata	Mabuyidae	Copeoglossum	Copeoglossum arajara	Caatinga
+Squamata	Mabuyidae	Copeoglossum	Copeoglossum nigropunctatum	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Boidae	Corallus	Corallus batesii	"Amaz™nia, Cerrado"
+Squamata	Boidae	Corallus	Corallus caninus	Amaz™nia
+Squamata	Boidae	Corallus	Corallus cropanii	Mata Atl‰ntica
+Squamata	Boidae	Corallus	Corallus hortulana	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Coronelaps	Coronelaps lepidus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Teiidae	Crocodilurus	Crocodilurus amazonicus	Amaz™nia
+Squamata	Viperidae	Crotalus	Crotalus durissus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Colubridae	Dendrophidion	Dendrophidion atlantica	"Caatinga, Mata Atl‰ntica"
+Squamata	Colubridae	Dendrophidion	Dendrophidion dendrophis	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Dibernardia	Dibernardia affinis	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Dibernardia	Dibernardia bilineata	Mata Atl‰ntica
+Squamata	Dipsadidae	Dibernardia	Dibernardia persimilis	Mata Atl‰ntica
+Squamata	Dipsadidae	Dibernardia	Dibernardia poecilopogon	"Mata Atl‰ntica, Pampa"
+Squamata	Diploglossidae	Diploglossus	Diploglossus fasciatus	"Amaz™nia, Mata Atl‰ntica"
+Squamata	Diploglossidae	Diploglossus	Diploglossus lessonae	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Dipsas	Dipsas albifrons	Mata Atl‰ntica
+Squamata	Dipsadidae	Dipsas	Dipsas alternans	"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
+Squamata	Dipsadidae	Dipsas	Dipsas bothropoides	Mata Atl‰ntica
+Squamata	Dipsadidae	Dipsas	Dipsas bucephala	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Dipsas	Dipsas catesbyi	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Dipsas	Dipsas copei	Amaz™nia
+Squamata	Dipsadidae	Dipsas	Dipsas indica	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Dipsas	Dipsas lavillai	Pantanal
+Squamata	Dipsadidae	Dipsas	Dipsas mikanii	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Dipsas	Dipsas neuwiedi	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
+Squamata	Dipsadidae	Dipsas	Dipsas pavonina	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Dipsas	Dipsas sazimai	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Dipsas	Dipsas turgida	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Dipsas	Dipsas variegata	"Amaz™nia, Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Dipsas	Dipsas ventrimaculata	"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Ditaxodon	Ditaxodon taeniatus	"Cerrado, Mata Atl‰ntica"
+Squamata	Teiidae	Dracaena	Dracaena guianensis	Amaz™nia
+Squamata	Teiidae	Dracaena	Dracaena paraguayensis	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Drepanoides	Drepanoides anomalus	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Dryadosaura	Dryadosaura nordestina	"Caatinga, Mata Atl‰ntica"
+Squamata	Colubridae	Drymarchon	Drymarchon corais	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Colubridae	Drymobius	Drymobius rhombifer	Amaz™nia
+Squamata	Colubridae	Drymoluber	Drymoluber brazili	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Colubridae	Drymoluber	Drymoluber dichrous	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Dryophylax	Dryophylax almae	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Dryophylax	Dryophylax chaquensis	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Dryophylax	Dryophylax hypoconia	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Dryophylax	Dryophylax nattereri	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Dryophylax	Dryophylax phoenix	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Dryophylax	Dryophylax ramonriveroi	Amaz™nia
+Squamata	Dipsadidae	Echinanthera	Echinanthera cephalomaculata	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Echinanthera	Echinanthera cephalostriata	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Echinanthera	Echinanthera cyanopleura	"Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Echinanthera	Echinanthera melanostigma	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Echinanthera	Echinanthera undulata	"Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Ecpleopus	Ecpleopus gaudichaudii	Mata Atl‰ntica
+Squamata	Dipsadidae	Elapomorphus	Elapomorphus quinquelineatus	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Elapomorphus	Elapomorphus wuchereri	Mata Atl‰ntica
+Squamata	Hoplocercidae	Enyalioides	Enyalioides laticeps	Amaz™nia
+Squamata	Hoplocercidae	Enyalioides	Enyalioides palpebralis	Amaz™nia
+Squamata	Leiosauridae	Enyalius	Enyalius bibronii	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Leiosauridae	Enyalius	Enyalius bilineatus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Leiosauridae	Enyalius	Enyalius boulengeri	Mata Atl‰ntica
+Squamata	Leiosauridae	Enyalius	Enyalius brasiliensis	Mata Atl‰ntica
+Squamata	Leiosauridae	Enyalius	Enyalius capetinga	Cerrado
+Squamata	Leiosauridae	Enyalius	Enyalius catenatus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Leiosauridae	Enyalius	Enyalius erythroceneus	Caatinga
+Squamata	Leiosauridae	Enyalius	Enyalius iheringii	"Mata Atl‰ntica, Pampa"
+Squamata	Leiosauridae	Enyalius	Enyalius leechii	"Amaz™nia, Cerrado"
+Squamata	Leiosauridae	Enyalius	Enyalius perditus	Mata Atl‰ntica
+Squamata	Leiosauridae	Enyalius	Enyalius pictus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Boidae	Epicrates	Epicrates assisi	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Boidae	Epicrates	Epicrates cenchria	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Boidae	Epicrates	Epicrates crassus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Boidae	Epicrates	Epicrates maurus	Amaz™nia
+Squamata	Leptotyphlopidae	Epictia	Epictia albifrons	"Amaz™nia, Cerrado"
+Squamata	Leptotyphlopidae	Epictia	Epictia borapeliotes	"Caatinga, Mata Atl‰ntica"
+Squamata	Leptotyphlopidae	Epictia	Epictia clinorostris	Cerrado
+Squamata	Leptotyphlopidae	Epictia	Epictia munoai	"Mata Atl‰ntica, Pampa"
+Squamata	Leptotyphlopidae	Epictia	Epictia striatula	Amaz™nia
+Squamata	Leptotyphlopidae	Epictia	Epictia vellardi	Pantanal
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus aenigma	Amaz™nia
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus aesculapii	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus almadensis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus atraventer	Mata Atl‰ntica
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus breviceps	Amaz™nia
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus carajasensis	Amaz™nia
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus cobella	Amaz™nia
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus dorsocorallinus	Amaz™nia
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus frenatus	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus jaegeri	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus macrosomus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus maryellenae	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus miliaris	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus mossoroensis	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus oligolepis	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus poecilogyrus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus pygmaeus	Amaz™nia
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus reginae	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus rochai	Amaz™nia
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus semiaureus	"Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus taeniogaster	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus trebbaui	Amaz™nia
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus typhlus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus viridis	"Caatinga, Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
+Squamata	Boidae	Eunectes	Eunectes deschauenseei	Amaz™nia
+Squamata	Boidae	Eunectes	Eunectes murinus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Boidae	Eunectes	Eunectes notaeus	"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Tropiduridae	Eurolophosaurus	Eurolophosaurus amathites	Caatinga
+Squamata	Tropiduridae	Eurolophosaurus	Eurolophosaurus divaricatus	"Caatinga, Cerrado"
+Squamata	Tropiduridae	Eurolophosaurus	Eurolophosaurus nanuzae	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Eutrachelophis	Eutrachelophis papilio	Amaz™nia
+Squamata	Mabuyidae	Exila	Exila nigropalmata	Amaz™nia
+Squamata	Teiidae	Glaucomastix	Glaucomastix abaetensis	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
+Squamata	Teiidae	Glaucomastix	Glaucomastix cyanura	Caatinga
+Squamata	Teiidae	Glaucomastix	Glaucomastix itabaianensis	Mata Atl‰ntica
+Squamata	Teiidae	Glaucomastix	Glaucomastix littoralis	Mata Atl‰ntica
+Squamata	Teiidae	Glaucomastix	Glaucomastix venetacauda	Caatinga
+Squamata	Dipsadidae	Gomesophis	Gomesophis brasiliensis	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Sphaerodactylidae	Gonatodes	Gonatodes annularis	Amaz™nia
+Squamata	Sphaerodactylidae	Gonatodes	Gonatodes eladioi	Amaz™nia
+Squamata	Sphaerodactylidae	Gonatodes	Gonatodes hasemani	Amaz™nia
+Squamata	Sphaerodactylidae	Gonatodes	Gonatodes humeralis	"Amaz™nia, Caatinga, Cerrado, Pantanal"
+Squamata	Sphaerodactylidae	Gonatodes	Gonatodes nascimentoi	Amaz™nia
+Squamata	Sphaerodactylidae	Gonatodes	Gonatodes tapajonicus	Amaz™nia
+Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus amarali	"Amaz™nia, Caatinga, Cerrado"
+Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus darwinii	"Caatinga, Mata Atl‰ntica"
+Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus geckoides	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus guttulatus	Cerrado
+Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus vanzolinii	Caatinga
+Squamata	Gymnophthalmidae	Gymnophthalmus	Gymnophthalmus leucomystax	Amaz™nia
+Squamata	Gymnophthalmidae	Gymnophthalmus	Gymnophthalmus underwoodi	Amaz™nia
+Squamata	Gymnophthalmidae	Gymnophthalmus	Gymnophthalmus vanzoi	Amaz™nia
+Squamata	Leptotyphlopidae	Habrophallos	Habrophallos collaris	Amaz™nia
+Squamata	Dipsadidae	Helicops	Helicops acangussu	Amaz™nia
+Squamata	Dipsadidae	Helicops	Helicops angulatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Helicops	Helicops apiaka	Amaz™nia
+Squamata	Dipsadidae	Helicops	Helicops boitata	Pantanal
+Squamata	Dipsadidae	Helicops	Helicops carinicaudus	"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
+Squamata	Dipsadidae	Helicops	Helicops gomesi	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Helicops	Helicops hagmanni	Amaz™nia
+Squamata	Dipsadidae	Helicops	Helicops infrataeniatus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Helicops	Helicops leopardinus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Helicops	Helicops modestus	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Helicops	Helicops nentur	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Helicops	Helicops phantasma	Cerrado
+Squamata	Dipsadidae	Helicops	Helicops polylepis	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Dipsadidae	Helicops	Helicops tapajonicus	Amaz™nia
+Squamata	Dipsadidae	Helicops	Helicops trivittatus	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Helicops	Helicops yacu	Amaz™nia
+Squamata	Gekkonidae	Hemidactylus	Hemidactylus agrius	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Gekkonidae	Hemidactylus	Hemidactylus brasilianus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Gekkonidae	Hemidactylus	Hemidactylus palaichthus	Amaz™nia
+Squamata	Gymnophthalmidae	Heterodactylus	Heterodactylus imbricatus	Mata Atl‰ntica
+Squamata	Gymnophthalmidae	Heterodactylus	Heterodactylus lundii	"Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Heterodactylus	Heterodactylus septentrionalis	Caatinga
+Squamata	Phyllodactylidae	Homonota	Homonota uruguayensis	Pampa
+Squamata	Hoplocercidae	Hoplocercus	Hoplocercus spinosus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Hydrodynastes	Hydrodynastes bicinctus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Hydrodynastes	Hydrodynastes gigas	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Hydrops	Hydrops caesurus	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Hydrops	Hydrops martii	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Hydrops	Hydrops triangularis	"Amaz™nia, Cerrado"
+Squamata	Iguanidae	Iguana	Iguana iguana	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Imantodes	Imantodes cenchoa	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Imantodes	Imantodes lentiferus	Amaz™nia
+Squamata	Gymnophthalmidae	Iphisa	Iphisa elegans	Amaz™nia
+Squamata	Teiidae	Kentropyx	Kentropyx altamazonica	Amaz™nia
+Squamata	Teiidae	Kentropyx	Kentropyx calcarata	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Teiidae	Kentropyx	Kentropyx paulensis	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Teiidae	Kentropyx	Kentropyx pelviceps	Amaz™nia
+Squamata	Teiidae	Kentropyx	Kentropyx striata	Amaz™nia
+Squamata	Teiidae	Kentropyx	Kentropyx vanzoi	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Teiidae	Kentropyx	Kentropyx viridistriga	Pantanal
+Squamata	Viperidae	Lachesis	Lachesis muta	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Sphaerodactylidae	Lepidoblepharis	Lepidoblepharis heyerorum	Amaz™nia
+Squamata	Sphaerodactylidae	Lepidoblepharis	Lepidoblepharis hoogmoedi	Amaz™nia
+Squamata	Gymnophthalmidae	Leposoma	Leposoma annectans	Mata Atl‰ntica
+Squamata	Gymnophthalmidae	Leposoma	Leposoma baturitensis	"Caatinga, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Leposoma	Leposoma nanodactylus	Mata Atl‰ntica
+Squamata	Gymnophthalmidae	Leposoma	Leposoma puk	Mata Atl‰ntica
+Squamata	Gymnophthalmidae	Leposoma	Leposoma scincoides	"Caatinga, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Leposoma	Leposoma sinepollex	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Leposternon	Leposternon cerradensis	Cerrado
+Squamata	Amphisbaenidae	Leposternon	Leposternon infraorbitale	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Leposternon	Leposternon kisteumacheri	"Caatinga, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Leposternon	Leposternon maximus	Cerrado
+Squamata	Amphisbaenidae	Leposternon	Leposternon microcephalus	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Amphisbaenidae	Leposternon	Leposternon mineiro	Cerrado
+Squamata	Amphisbaenidae	Leposternon	Leposternon octostegum	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Leposternon	Leposternon polystegum	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Amphisbaenidae	Leposternon	Leposternon scutigerum	Mata Atl‰ntica
+Squamata	Amphisbaenidae	Leposternon	Leposternon wuchereri	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Leptodeira	Leptodeira annulata	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Leptodeira	Leptodeira ashmeadii	Amaz™nia
+Squamata	Dipsadidae	Leptodeira	Leptodeira pulchriceps	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Leptodeira	Leptodeira tarairiu	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Elapidae	Leptomicrurus	Leptomicrurus collaris	Amaz™nia
+Squamata	Elapidae	Leptomicrurus	Leptomicrurus narduccii	Amaz™nia
+Squamata	Elapidae	Leptomicrurus	Leptomicrurus scutiventris	Amaz™nia
+Squamata	Colubridae	Leptophis	Leptophis ahaetulla	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Colubridae	Leptophis	Leptophis dibernardoi	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Colubridae	Leptophis	Leptophis liocercus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Colubridae	Leptophis	Leptophis marginatus	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Colubridae	Leptophis	Leptophis nigromarginatus	Amaz™nia
+Squamata	Dipsadidae	Lioheterophis	Lioheterophis iheringi	Caatinga
+Squamata	Liolaemidae	Liolaemus	Liolaemus arambarensis	Pampa
+Squamata	Liolaemidae	Liolaemus	Liolaemus lutzae	Mata Atl‰ntica
+Squamata	Liolaemidae	Liolaemus	Liolaemus occipitalis	"Mata Atl‰ntica, Pampa"
+Squamata	Anomalepididae	Liotyphlops	Liotyphlops caissara	Mata Atl‰ntica
+Squamata	Anomalepididae	Liotyphlops	Liotyphlops schubarti	Mata Atl‰ntica
+Squamata	Anomalepididae	Liotyphlops	Liotyphlops taylori	Cerrado
+Squamata	Anomalepididae	Liotyphlops	Liotyphlops ternetzii	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Anomalepididae	Liotyphlops	Liotyphlops ternetzii	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Anomalepididae	Liotyphlops	Liotyphlops trefauti	"Caatinga, Mata Atl‰ntica"
+Squamata	Anomalepididae	Liotyphlops	Liotyphlops wilderi	"Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Loxopholis	Loxopholis ferreirai	Amaz™nia
+Squamata	Gymnophthalmidae	Loxopholis	Loxopholis guianense	Amaz™nia
+Squamata	Gymnophthalmidae	Loxopholis	Loxopholis osvaldoi	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Loxopholis	Loxopholis percarinatum	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Loxopholis	Loxopholis snethlageae	Amaz™nia
+Squamata	Gekkonidae	Lygodactylus	Lygodactylus klugei	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Gekkonidae	Lygodactylus	Lygodactylus wetzeli	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Lygophis	Lygophis anomalus	"Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Lygophis	Lygophis dilepis	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Lygophis	Lygophis flavifrenatus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Lygophis	Lygophis lineatus	Amaz™nia
+Squamata	Dipsadidae	Lygophis	Lygophis meridionalis	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Lygophis	Lygophis paucidens	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Mabuyidae	Mabuya	Mabuya altamazonica	Amaz™nia
+Squamata	Mabuyidae	Mabuya	Mabuya bistriata	Amaz™nia
+Squamata	Mabuyidae	Manciola	Manciola guaporicola	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Gymnophthalmidae	Marinussaurus	Marinussaurus curupira	Amaz™nia
+Squamata	Colubridae	Mastigodryas	Mastigodryas boddaerti	"Amaz™nia, Caatinga, Cerrado, Pantanal"
+Squamata	Colubridae	Mastigodryas	Mastigodryas moratoi	Amaz™nia
+Squamata	Colubridae	Mastigodryas	Mastigodryas pleei	Amaz™nia
+Squamata	Amphisbaenidae	Mesobaena	Mesobaena rhachicephala	Amaz™nia
+Squamata	Dipsadidae	Mesotes	Mesotes rutilus	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Mesotes	Mesotes strigatus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Gymnophthalmidae	Micrablepharus	Micrablepharus atticolus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Micrablepharus	Micrablepharus maximiliani	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Elapidae	Micrurus	Micrurus albicinctus	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus altirostris	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Elapidae	Micrurus	Micrurus annellatus	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus averyi	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus boicora	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus brasiliensis	"Caatinga, Cerrado"
+Squamata	Elapidae	Micrurus	Micrurus corallinus	"Cerrado, Mata Atl‰ntica"
+Squamata	Elapidae	Micrurus	Micrurus decoratus	"Cerrado, Mata Atl‰ntica"
+Squamata	Elapidae	Micrurus	Micrurus diana	"Amaz™nia, Cerrado"
+Squamata	Elapidae	Micrurus	Micrurus diutius	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus filiformis	"Amaz™nia, Cerrado"
+Squamata	Elapidae	Micrurus	Micrurus frontalis	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Elapidae	Micrurus	Micrurus hemprichii	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus ibiboboca	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Elapidae	Micrurus	Micrurus isozonus	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus langsdorffi	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus lemniscatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Elapidae	Micrurus	Micrurus mipartitus	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus nattereri	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus pacaraimae	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus paraensis	"Amaz™nia, Cerrado"
+Squamata	Elapidae	Micrurus	Micrurus potyguara	Mata Atl‰ntica
+Squamata	Elapidae	Micrurus	Micrurus psyches	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus putumayensis	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus pyrrhocryptus	Pantanal
+Squamata	Elapidae	Micrurus	Micrurus remotus	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus silviae	"Mata Atl‰ntica, Pampa"
+Squamata	Elapidae	Micrurus	Micrurus spixii	"Amaz™nia, Cerrado"
+Squamata	Elapidae	Micrurus	Micrurus surinamensis	"Amaz™nia, Cerrado"
+Squamata	Elapidae	Micrurus	Micrurus tikuna	Amaz™nia
+Squamata	Elapidae	Micrurus	Micrurus tricolor	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Mussurana	Mussurana bicolor	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Mussurana	Mussurana montana	Mata Atl‰ntica
+Squamata	Dipsadidae	Mussurana	Mussurana quimi	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Gymnophthalmidae	Neusticurus	Neusticurus arekuna	Amaz™nia
+Squamata	Gymnophthalmidae	Neusticurus	Neusticurus bicarinatus	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Neusticurus	Neusticurus medemi	Amaz™nia
+Squamata	Gymnophthalmidae	Neusticurus	Neusticurus racenisi	Amaz™nia
+Squamata	Gymnophthalmidae	Neusticurus	Neusticurus surinamensis	Amaz™nia
+Squamata	Dipsadidae	Ninia	Ninia hudsoni	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Nothobachia	Nothobachia ablephara	"Caatinga, Cerrado"
+Squamata	Mabuyidae	Notomabuya	Notomabuya frenata	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Diploglossidae	Ophiodes	Ophiodes enso	Pampa
+Squamata	Diploglossidae	Ophiodes	Ophiodes fragilis	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Diploglossidae	Ophiodes	Ophiodes striatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Colubridae	Oxybelis	Oxybelis aeneus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Colubridae	Oxybelis	Oxybelis fulgidus	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus clathratus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus formosus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus guibei	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus melanogenys	"Amaz™nia, Caatinga, Cerrado"
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus occipitalis	
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus petolarius	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus rhombifer	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus trigeminus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus vanidicus	Amaz™nia
+Squamata	Colubridae	Palusophis	Palusophis bifossatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Mabuyidae	Panopa	Panopa carvalhoi	Amaz™nia
+Squamata	Dipsadidae	Paraphimophis	Paraphimophis rusticus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Phalotris	Phalotris concolor	Cerrado
+Squamata	Dipsadidae	Phalotris	Phalotris labiomaculatus	Cerrado
+Squamata	Dipsadidae	Phalotris	Phalotris lativittatus	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Phalotris	Phalotris lemniscatus	"Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Phalotris	Phalotris matogrossensis	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Phalotris	Phalotris mertensi	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Phalotris	Phalotris multipunctatus	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Phalotris	Phalotris nasutus	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Phalotris	Phalotris reticulatus	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Phalotris	Phalotris tricolor	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Philodryas	Philodryas aestiva	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Philodryas	Philodryas agassizii	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Philodryas	Philodryas arnaldoi	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Philodryas	Philodryas livida	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Philodryas	Philodryas mattogrossensis	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Philodryas	Philodryas nattereri	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Philodryas	Philodryas olfersii	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Philodryas	Philodryas patagoniensis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Philodryas	Philodryas psammophidea	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Phimophis	Phimophis guerini	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Phimophis	Phimophis guianensis	Amaz™nia
+Squamata	Colubridae	Phrynonax	Phrynonax sexcarinatus	"Amaz™nia, Cerrado"
+Squamata	Phyllodactylidae	Phyllopezus	Phyllopezus lutzae	Mata Atl‰ntica
+Squamata	Phyllodactylidae	Phyllopezus	Phyllopezus periosus	"Caatinga, Mata Atl‰ntica"
+Squamata	Phyllodactylidae	Phyllopezus	Phyllopezus pollicaris	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Phyllodactylidae	Phyllopezus	Phyllopezus przewalskii	"Cerrado, Pantanal"
+Squamata	Gymnophthalmidae	Placosoma	Placosoma cipoense	"Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Placosoma	Placosoma cordylinum	Mata Atl‰ntica
+Squamata	Gymnophthalmidae	Placosoma	Placosoma glabellum	"Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Placosoma	Placosoma limaverdorum	Caatinga
+Squamata	Tropiduridae	Plica	Plica plica	"Amaz™nia, Pantanal"
+Squamata	Tropiduridae	Plica	Plica umbra	"Amaz™nia, Cerrado"
+Squamata	Polychrotidae	Polychrus	Polychrus acutirostris	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Polychrotidae	Polychrus	Polychrus liogaster	"Amaz™nia, Cerrado"
+Squamata	Polychrotidae	Polychrus	Polychrus marmoratus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Potamites	Potamites ecpleopus	Amaz™nia
+Squamata	Gymnophthalmidae	Potamites	Potamites juruazensis	Amaz™nia
+Squamata	Gymnophthalmidae	Procellosaurinus	Procellosaurinus erythrocercus	"Caatinga, Cerrado"
+Squamata	Gymnophthalmidae	Procellosaurinus	Procellosaurinus tetradactylus	Caatinga
+Squamata	Dipsadidae	Pseudoboa	Pseudoboa coronata	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Dipsadidae	Pseudoboa	Pseudoboa haasi	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Pseudoboa	Pseudoboa martinsi	Amaz™nia
+Squamata	Dipsadidae	Pseudoboa	Pseudoboa neuwiedii	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Pseudoboa	Pseudoboa nigra	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Pseudoboa	Pseudoboa serrana	Mata Atl‰ntica
+Squamata	Dipsadidae	Pseudoeryx	Pseudoeryx plicatilis	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Sphaerodactylidae	Pseudogonatodes	Pseudogonatodes gasconi	Amaz™nia
+Squamata	Sphaerodactylidae	Pseudogonatodes	Pseudogonatodes guianensis	Amaz™nia
+Squamata	Gymnophthalmidae	Psilops	Psilops mucugensis	Caatinga
+Squamata	Gymnophthalmidae	Psilops	Psilops paeminosus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Psilops	Psilops seductus	Cerrado
+Squamata	Dipsadidae	Psomophis	Psomophis genimaculatus	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Psomophis	Psomophis joberti	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
+Squamata	Dipsadidae	Psomophis	Psomophis obtusus	Pampa
+Squamata	Mabuyidae	Psychosaura	Psychosaura agmosticha	"Caatinga, Mata Atl‰ntica"
+Squamata	Mabuyidae	Psychosaura	Psychosaura macrorhyncha	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Ptychophis	Ptychophis flavovirgatus	"Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Rhachidelus	Rhachidelus brazili	"Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Rhachisaurus	Rhachisaurus brachylepis	"Cerrado, Mata Atl‰ntica"
+Squamata	Colubridae	Rhinobothryum	Rhinobothryum lentiginosum	Amaz™nia
+Squamata	Gymnophthalmidae	Riolama	Riolama grandis	Amaz™nia
+Squamata	Gymnophthalmidae	Riolama	Riolama stellata	Amaz™nia
+Squamata	Dipsadidae	Rodriguesophis	Rodriguesophis chui	Caatinga
+Squamata	Dipsadidae	Rodriguesophis	Rodriguesophis iglesiasi	"Caatinga, Cerrado"
+Squamata	Dipsadidae	Rodriguesophis	Rodriguesophis scriptorcibatus	"Caatinga, Cerrado"
+Squamata	Gymnophthalmidae	Rondonops	Rondonops biscutatus	"Amaz™nia, Cerrado"
+Squamata	Gymnophthalmidae	Rondonops	Rondonops xanthomystax	Amaz™nia
+Squamata	Teiidae	Salvator	Salvator duseni	"Cerrado, Mata Atl‰ntica"
+Squamata	Teiidae	Salvator	Salvator merianae	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Gymnophthalmidae	Scriptosaura	Scriptosaura catimbau	Caatinga
+Squamata	Leptotyphlopidae	Siagonodon	Siagonodon cupinensis	"Amaz™nia, Cerrado"
+Squamata	Leptotyphlopidae	Siagonodon	Siagonodon septemstriatus	Amaz™nia
+Squamata	Dipsadidae	Sibon	Sibon nebulatus	"Amaz™nia, Caatinga, Mata Atl‰ntica"
+Squamata	Colubridae	Simophis	Simophis rhinostoma	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Dipsadidae	Siphlophis	Siphlophis cervinus	Amaz™nia
+Squamata	Dipsadidae	Siphlophis	Siphlophis compressus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Siphlophis	Siphlophis leucocephalus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Siphlophis	Siphlophis longicaudatus	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Siphlophis	Siphlophis pulcher	Mata Atl‰ntica
+Squamata	Dipsadidae	Siphlophis	Siphlophis worontzowi	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Sordellina	Sordellina punctata	Mata Atl‰ntica
+Squamata	Colubridae	Spilotes	Spilotes pullatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Colubridae	Spilotes	Spilotes sulphureus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Tropiduridae	Stenocercus	Stenocercus albolineatus	"Amaz™nia, Cerrado"
+Squamata	Tropiduridae	Stenocercus	Stenocercus azureus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Tropiduridae	Stenocercus	Stenocercus caducus	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Tropiduridae	Stenocercus	Stenocercus canastra	Cerrado
+Squamata	Tropiduridae	Stenocercus	Stenocercus dumerilii	"Amaz™nia, Cerrado"
+Squamata	Tropiduridae	Stenocercus	Stenocercus fimbriatus	Amaz™nia
+Squamata	Tropiduridae	Stenocercus	Stenocercus quinarius	Cerrado
+Squamata	Tropiduridae	Stenocercus	Stenocercus roseiventris	Amaz™nia
+Squamata	Tropiduridae	Stenocercus	Stenocercus sinesaccus	Cerrado
+Squamata	Tropiduridae	Stenocercus	Stenocercus squarrosus	"Caatinga, Cerrado"
+Squamata	Tropiduridae	Stenocercus	Stenocercus tricristatus	Desconhecido
+Squamata	Gymnophthalmidae	Stenolepis	Stenolepis ridleyi	"Caatinga, Mata Atl‰ntica"
+Squamata	Tropiduridae	Strobilurus	Strobilurus torquatus	"Caatinga, Mata Atl‰ntica"
+Squamata	Dipsadidae	Tachymenis	Tachymenis ocellata	Pampa
+Squamata	Dipsadidae	Taeniophallus	Taeniophallus brevirostris	Amaz™nia
+Squamata	Dipsadidae	Taeniophallus	Taeniophallus nicagus	Amaz™nia
+Squamata	Colubridae	Tantilla	Tantilla boipiranga	"Cerrado, Mata Atl‰ntica"
+Squamata	Colubridae	Tantilla	Tantilla melanocephala	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Teiidae	Teius	Teius oculatus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Teiidae	Teius	Teius teyou	Pantanal
+Squamata	Dipsadidae	Thamnodynastes	Thamnodynastes longicaudus	Mata Atl‰ntica
+Squamata	Dipsadidae	Thamnodynastes	Thamnodynastes pallidus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Thamnodynastes	Thamnodynastes sertanejo	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Thamnodynastes	Thamnodynastes silvai	Amaz™nia
+Squamata	Phyllodactylidae	Thecadactylus	Thecadactylus rapicauda	"Amaz™nia, Cerrado"
+Squamata	Phyllodactylidae	Thecadactylus	Thecadactylus solimoensis	Amaz™nia
+Squamata	Dipsadidae	Tomodon	Tomodon dorsatus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Mabuyidae	Trachylepis	Trachylepis atlantica	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
+Squamata	Gymnophthalmidae	Tretioscincus	Tretioscincus agilis	Amaz™nia
+Squamata	Gymnophthalmidae	Tretioscincus	Tretioscincus oriximinensis	Amaz™nia
+Squamata	Leptotyphlopidae	Trilepida	Trilepida acutirostris	Cerrado
+Squamata	Leptotyphlopidae	Trilepida	Trilepida brasiliensis	"Caatinga, Cerrado, Pantanal"
+Squamata	Leptotyphlopidae	Trilepida	Trilepida dimidiata	Amaz™nia
+Squamata	Leptotyphlopidae	Trilepida	Trilepida fuliginosa	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Leptotyphlopidae	Trilepida	Trilepida jani	"Cerrado, Mata Atl‰ntica"
+Squamata	Leptotyphlopidae	Trilepida	Trilepida koppesi	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Leptotyphlopidae	Trilepida	Trilepida macrolepis	"Amaz™nia, Cerrado"
+Squamata	Leptotyphlopidae	Trilepida	Trilepida salgueiroi	"Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Tropidodryas	Tropidodryas serra	Mata Atl‰ntica
+Squamata	Dipsadidae	Tropidodryas	Tropidodryas striaticeps	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Tropidophiidae	Tropidophis	Tropidophis grapiuna	Mata Atl‰ntica
+Squamata	Tropidophiidae	Tropidophis	Tropidophis paucisquamis	Mata Atl‰ntica
+Squamata	Tropidophiidae	Tropidophis	Tropidophis preciosus	"Cerrado, Mata Atl‰ntica"
+Squamata	Tropiduridae	Tropidurus	Tropidurus callathelys	Amaz™nia
+Squamata	Tropiduridae	Tropidurus	Tropidurus catalanensis	"Mata Atl‰ntica, Pampa"
+Squamata	Tropiduridae	Tropidurus	Tropidurus chromatops	Amaz™nia
+Squamata	Tropiduridae	Tropidurus	Tropidurus cocorobensis	Caatinga
+Squamata	Tropiduridae	Tropidurus	Tropidurus erythrocephalus	Caatinga
+Squamata	Tropiduridae	Tropidurus	Tropidurus etheridgei	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Tropiduridae	Tropidurus	Tropidurus helenae	Caatinga
+Squamata	Tropiduridae	Tropidurus	Tropidurus hispidus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Tropiduridae	Tropidurus	Tropidurus hygomi	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
+Squamata	Tropiduridae	Tropidurus	Tropidurus imbituba	Sistema Costeiro-Marinho
+Squamata	Tropiduridae	Tropidurus	Tropidurus insulanus	"Amaz™nia, Cerrado"
+Squamata	Tropiduridae	Tropidurus	Tropidurus itambere	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Tropiduridae	Tropidurus	Tropidurus jaguaribanus	Caatinga
+Squamata	Tropiduridae	Tropidurus	Tropidurus lagunablanca	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Tropiduridae	Tropidurus	Tropidurus montanus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Tropiduridae	Tropidurus	Tropidurus mucujensis	Caatinga
+Squamata	Tropiduridae	Tropidurus	Tropidurus oreadicus	"Amaz™nia, Caatinga, Cerrado, Pantanal"
+Squamata	Tropiduridae	Tropidurus	Tropidurus pinima	Caatinga
+Squamata	Tropiduridae	Tropidurus	Tropidurus psammonastes	"Caatinga, Cerrado"
+Squamata	Tropiduridae	Tropidurus	Tropidurus semitaeniatus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Tropiduridae	Tropidurus	Tropidurus sertanejo	Caatinga
+Squamata	Tropiduridae	Tropidurus	Tropidurus torquatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal, Sistema Costeiro-Marinho"
+Squamata	Teiidae	Tupinambis	Tupinambis cryptus	Amaz™nia
+Squamata	Teiidae	Tupinambis	Tupinambis cuzcoensis	Amaz™nia
+Squamata	Teiidae	Tupinambis	Tupinambis longilineus	Amaz™nia
+Squamata	Teiidae	Tupinambis	Tupinambis matipu	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Teiidae	Tupinambis	Tupinambis palustris	Mata Atl‰ntica
+Squamata	Teiidae	Tupinambis	Tupinambis quadrilineatus	"Amaz™nia, Cerrado, Pantanal"
+Squamata	Teiidae	Tupinambis	Tupinambis teguixin	"Amaz™nia, Caatinga, Cerrado"
+Squamata	Anomalepididae	Typhlophis	Typhlophis squamosus	Amaz™nia
+Squamata	Tropiduridae	Uracentron	Uracentron azureum	Amaz™nia
+Squamata	Tropiduridae	Uracentron	Uracentron flaviceps	Amaz™nia
+Squamata	Tropiduridae	Uranoscodon	Uranoscodon superciliosus	"Amaz™nia, Cerrado"
+Squamata	Leiosauridae	Urostrophus	Urostrophus grilli	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Leiosauridae	Urostrophus	Urostrophus longicauda	Mata Atl‰ntica
+Squamata	Leiosauridae	Urostrophus	Urostrophus undulatus	Pampa
+Squamata	Leiosauridae	Anisolepis	Urostrophus vautieri	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Gymnophthalmidae	Vanzosaura	Vanzosaura multiscutata	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Gymnophthalmidae	Vanzosaura	Vanzosaura rubricauda	"Cerrado, Mata Atl‰ntica, Pantanal"
+Squamata	Gymnophthalmidae	Vanzosaura	Vanzosaura savanicola	Cerrado
+Squamata	Dipsadidae	Xenodon	Xenodon dorbignyi	"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
+Squamata	Dipsadidae	Xenodon	Xenodon guentheri	Mata Atl‰ntica
+Squamata	Dipsadidae	Xenodon	Xenodon histricus	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Xenodon	Xenodon matogrossensis	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Xenodon	Xenodon merremii	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
+Squamata	Dipsadidae	Xenodon	Xenodon nattereri	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Xenodon	Xenodon neuwiedii	"Cerrado, Mata Atl‰ntica, Pampa"
+Squamata	Dipsadidae	Xenodon	Xenodon pulcher	Pantanal
+Squamata	Dipsadidae	Xenodon	Xenodon rabdocephalus	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal, Sistema Costeiro-Marinho"
+Squamata	Dipsadidae	Xenodon	Xenodon severus	"Amaz™nia, Cerrado"
+Squamata	Dipsadidae	Xenodon	Xenodon werneri	Amaz™nia
+Squamata	Dipsadidae	Xenopholis	Xenopholis scalaris	"Amaz™nia, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Xenopholis	Xenopholis undulatus	"Caatinga, Cerrado, Mata Atl‰ntica"
+Squamata	Dipsadidae	Xenopholis	Xenopholis werdingorum	"Cerrado, Pantanal"
+Squamata	Dipsadidae	Xenoxybelis	Xenoxybelis argenteus	Amaz™nia
+Squamata	Dipsadidae	Xenoxybelis	Xenoxybelis boulengeri	Amaz™nia
+Squamata	Dipsadidae	Zonateres	Zonateres lanei	"Amaz™nia, Cerrado, Pantanal"

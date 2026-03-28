@@ -12,6 +12,7 @@ Anisolepis undulatus - updated to Urostrophus undulatus
 Corallus hortulanus - updated to Corallus hortulana
 Norops auratus - updated to Anolis auratus
 Taeniophallus occipitalis - updated to Adelphostigma occipitalis
+Leposternon microcephalum - updated to Leposternon microcephalus
 
 
 "merge" cases:

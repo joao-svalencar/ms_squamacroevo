@@ -1,6 +1,6 @@
 library(letsRept)
 
-review <- reptCompare(list_simple$species, filter = "review")
+review <- reptCompare(list_simple$RDB, filter = "review")
 matched <- reptCompare(list_simple$species, filter = "matched")
 
 # checking unmatched names ------------------------------------------------
@@ -28,3 +28,15 @@ write.table(list_review, here::here("data", "processed", "lists", "salve-squamat
             fileEncoding = "UTF8",
             sep= "\t",
             row.names = FALSE)
+
+
+# checking Brazilian list according to The Reptile Database ---------------
+br_link <- reptAdvancedSearch(location = "Brazil", higher = "Squamata")
+br_sp <- reptSpecies(br_link, taxonomicInfo = TRUE, cores = 9)
+
+# species in SALVE but not considered to occur in Brazil according to RDB
+list[!list$species %in% br_sp$species,]
+
+reptSearch("Apostolepis ambiniger", getRef = TRUE) #removed
+reptSearch("Neusticurus medemi", getRef = TRUE) #kept
+reptSearch("Plica plica", getRef = TRUE) #kept
