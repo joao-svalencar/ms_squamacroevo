@@ -1,794 +1,794 @@
-order	family	genus	species	biomes
-Squamata	Gymnophthalmidae	Acratosaura	Acratosaura mentalis	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Acratosaura	Acratosaura spinosa	Caatinga
-Squamata	Dipsadidae	Adelphostigma	Adelphostigma occipitalis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Adelphostigma	Adelphostigma quadriocellata	Amaz™nia
-Squamata	Gymnophthalmidae	Alexandresaurus	Alexandresaurus camacan	Mata Atl‰ntica
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus amazonius	Amaz™nia
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus angulatus	Amaz™nia
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus atriventris	Amaz™nia
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus avilapiresae	Amaz™nia
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus brevifrontalis	Amaz™nia
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus buckleyi	Amaz™nia
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus collii	Amaz™nia
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus meloi	Amaz™nia
-Squamata	Alopoglossidae	Alopoglossus	Alopoglossus theodorusi	Amaz™nia
-Squamata	Gymnophthalmidae	Amapasaurus	Amapasaurus tetradactylus	Amaz™nia
-Squamata	Teiidae	Ameiva	Ameiva ameiva	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Teiidae	Ameiva	Ameiva jacuba	Cerrado
-Squamata	Teiidae	Ameiva	Ameiva parecis	"Amaz™nia, Cerrado"
-Squamata	Teiidae	Ameivula	Ameivula cipoensis	Cerrado
-Squamata	Teiidae	Ameivula	Ameivula confusioniba	"Caatinga, Cerrado"
-Squamata	Teiidae	Ameivula	Ameivula jalapensis	Cerrado
-Squamata	Teiidae	Ameivula	Ameivula mumbuca	Cerrado
-Squamata	Teiidae	Ameivula	Ameivula nativo	Mata Atl‰ntica
-Squamata	Teiidae	Ameivula	Ameivula nigrigula	"Caatinga, Cerrado"
-Squamata	Teiidae	Ameivula	Ameivula ocellifera	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Teiidae	Ameivula	Ameivula pyrrhogularis	Caatinga
-Squamata	Teiidae	Ameivula	Ameivula xacriaba	Cerrado
-Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops amoipira	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops arenensis	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops brongersmianus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal, Sistema Costeiro-Marinho"
-Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops minuisquamus	Amaz™nia
-Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops paucisquamus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops reticulatus	"Amaz™nia, Caatinga, Cerrado, Sistema Costeiro-Marinho"
-Squamata	Typhlopidae	Amerotyphlops	Amerotyphlops yonenagae	Caatinga
-Squamata	Dipsadidae	Amnesteophis	Amnesteophis melanauchen	
-Squamata	Dipsadidae	Amnisiophis 	Amnisiophis amoenus	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena absaberi	Pantanal
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena acangaoba	Caatinga
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena acrobeles	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena alba	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena anaemariae	"Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena anomala	"Amaz™nia, Caatinga, Cerrado"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena arda	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena arenaria	Caatinga
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena arenicola	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena bahiana	"Caatinga, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena bedai	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena bilabialata	"Amaz™nia, Cerrado"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena brasiliana	"Amaz™nia, Cerrado"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena brevis	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena caetitensis	Caatinga
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena caiari	Amaz™nia
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena camura	"Cerrado, Pantanal"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena carli	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena carvalhoi	"Caatinga, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena crisae	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena cuiabana	"Amaz™nia, Cerrado"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena cunhai	Amaz™nia
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena darwinii	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena dubia	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena filiformis	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena frontalis	"Amaz™nia, Caatinga, Cerrado"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena fuliginosa	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena hastata	"Caatinga, Cerrado"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena heathi	"Caatinga, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena hiata	Pantanal
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena hogei	"Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena hoogmoedi	Amaz™nia
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena ignatiana	"Caatinga, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena kingii	"Mata Atl‰ntica, Pampa"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena kiriri	Caatinga
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena kraoh	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena leeseri	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena leucocephala	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena littoralis	"Caatinga, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena longinqua	Caatinga
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena maranhensis	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena mebengokre	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena mertensii	"Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena metallurga	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena miringoera	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena mitchelli	Amaz™nia
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena mongoyo	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena munoai	Pampa
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena nana	"Mata Atl‰ntica, Pampa"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena neglecta	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena nigricauda	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena persephone	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena pretrei	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena prunicolor	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena ridleyi	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena roberti	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena sanctaeritae	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena saxosa	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena silvestrii	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena slevini	Amaz™nia
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena steindachneri	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena supernumeraria	"Caatinga, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena talisiae	Cerrado
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena tiaraju	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena tragorrhectes	Amaz™nia
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena uroxena	Caatinga
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena vanzolinii	Amaz™nia
-Squamata	Amphisbaenidae	Amphisbaena	Amphisbaena vermicularis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Aniliidae	Anilius	Anilius scytale	"Amaz™nia, Caatinga, Cerrado"
-Squamata	Dactyloidae	Anolis	Anolis auratus	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis bombiceps	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis brasiliensis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dactyloidae	Anolis	Anolis chrysolepis	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis dissimilis	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis fuscoauratus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dactyloidae	Anolis	Anolis meridionalis	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dactyloidae	Anolis	Anolis nasofrontalis	Mata Atl‰ntica
-Squamata	Dactyloidae	Anolis	Anolis neglectus	Mata Atl‰ntica
-Squamata	Dactyloidae	Anolis	Anolis ortonii	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dactyloidae	Anolis	Anolis phyllorhinus	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis planiceps	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis pseudotigrinus	Mata Atl‰ntica
-Squamata	Dactyloidae	Anolis	Anolis punctatus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dactyloidae	Anolis	Anolis scypheus	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis sericeus	
-Squamata	Dactyloidae	Anolis	Anolis tandai	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis trachyderma	Amaz™nia
-Squamata	Dactyloidae	Anolis	Anolis transversalis	Amaz™nia
-Squamata	Gymnophthalmidae	Anotosaura	Anotosaura collaris	Caatinga
-Squamata	Gymnophthalmidae	Anotosaura	Anotosaura vanzolinia	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Apostolepis	Apostolepis adhara	Cerrado
-Squamata	Dipsadidae	Apostolepis	Apostolepis albicollaris	Cerrado
-Squamata	Dipsadidae	Apostolepis	Apostolepis ambiniger	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Apostolepis	Apostolepis arenaria	Caatinga
-Squamata	Dipsadidae	Apostolepis	Apostolepis assimilis	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Apostolepis	Apostolepis borellii	Pantanal
-Squamata	Dipsadidae	Apostolepis	Apostolepis cearensis	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Apostolepis	Apostolepis christineae	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Apostolepis	Apostolepis dimidiata	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Apostolepis	Apostolepis flavotorquata	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Apostolepis	Apostolepis gaboi	"Caatinga, Cerrado"
-Squamata	Dipsadidae	Apostolepis	Apostolepis goiasensis	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Apostolepis	Apostolepis intermedia	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Dipsadidae	Apostolepis	Apostolepis kikoi	Cerrado
-Squamata	Dipsadidae	Apostolepis	Apostolepis lineata	Cerrado
-Squamata	Dipsadidae	Apostolepis	Apostolepis longicaudata	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Apostolepis	Apostolepis nelsonjorgei	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Apostolepis	Apostolepis nigrolineata	Amaz™nia
-Squamata	Dipsadidae	Apostolepis	Apostolepis nigroterminata	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Dipsadidae	Apostolepis	Apostolepis phillipsae	Amaz™nia
-Squamata	Dipsadidae	Apostolepis	Apostolepis polylepis	Cerrado
-Squamata	Dipsadidae	Apostolepis	Apostolepis quinquelineata	Amaz™nia
-Squamata	Dipsadidae	Apostolepis	Apostolepis quirogai	Mata Atl‰ntica
-Squamata	Dipsadidae	Apostolepis	Apostolepis sanctaeritae	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Apostolepis	Apostolepis serrana	Cerrado
-Squamata	Dipsadidae	Apostolepis	Apostolepis striata	Amaz™nia
-Squamata	Dipsadidae	Apostolepis	Apostolepis thalesdelemai	Caatinga
-Squamata	Dipsadidae	Apostolepis	Apostolepis vittata	Cerrado
-Squamata	Gymnophthalmidae	Arthrosaura	Arthrosaura kockii	Amaz™nia
-Squamata	Gymnophthalmidae	Arthrosaura	Arthrosaura reticulata	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Arthrosaura	Arthrosaura versteegii	Amaz™nia
-Squamata	Mabuyidae	Aspronema	Aspronema dorsivittatum	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Atractus	Atractus aboiporu	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus akerios	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus albuquerquei	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Atractus	Atractus alphonsehogei	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus altagratiae	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus badius	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus boimirim	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus caete	Mata Atl‰ntica
-Squamata	Dipsadidae	Atractus	Atractus caxiuana	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus collaris	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus dapsilis	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus edioi	Cerrado
-Squamata	Dipsadidae	Atractus	Atractus elaps	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus emmeli	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus flammigerus	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus francoi	Mata Atl‰ntica
-Squamata	Dipsadidae	Atractus	Atractus guentheri	Mata Atl‰ntica
-Squamata	Dipsadidae	Atractus	Atractus hoogmoedi	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus insipidus	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus latifrons	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Dipsadidae	Atractus	Atractus maculatus	Mata Atl‰ntica
-Squamata	Dipsadidae	Atractus	Atractus major	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus natans	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus nawa	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus pantostictus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Atractus	Atractus paraguayensis	"Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Atractus	Atractus poeppigi	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus potschi	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Atractus	Atractus reticulatus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Atractus	Atractus riveroi	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus ronnie	Caatinga
-Squamata	Dipsadidae	Atractus	Atractus serranus	Mata Atl‰ntica
-Squamata	Dipsadidae	Atractus	Atractus snethlageae	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Atractus	Atractus spinalis	Cerrado
-Squamata	Dipsadidae	Atractus	Atractus stygius	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Atractus	Atractus surucucu	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus tartarus	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Atractus	Atractus thalesdelemai	Mata Atl‰ntica
-Squamata	Dipsadidae	Atractus	Atractus torquatus	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus trefauti	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus trihedrurus	Mata Atl‰ntica
-Squamata	Dipsadidae	Atractus	Atractus trilineatus	Amaz™nia
-Squamata	Dipsadidae	Atractus	Atractus zebrinus	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Atractus	Atractus zidoki	Amaz™nia
-Squamata	Gymnophthalmidae	Bachia	Bachia bresslaui	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Gymnophthalmidae	Bachia	Bachia cacerensis	Pantanal
-Squamata	Gymnophthalmidae	Bachia	Bachia didactyla	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Bachia	Bachia dorbignyi	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Bachia	Bachia flavescens	Amaz™nia
-Squamata	Gymnophthalmidae	Bachia	Bachia geralista	Cerrado
-Squamata	Gymnophthalmidae	Bachia	Bachia micromela	Cerrado
-Squamata	Gymnophthalmidae	Bachia	Bachia oxyrhina	Cerrado
-Squamata	Gymnophthalmidae	Bachia	Bachia panoplia	Amaz™nia
-Squamata	Gymnophthalmidae	Bachia	Bachia peruana	Amaz™nia
-Squamata	Gymnophthalmidae	Bachia	Bachia psamophila	Cerrado
-Squamata	Gymnophthalmidae	Bachia	Bachia pyburni	Amaz™nia
-Squamata	Gymnophthalmidae	Bachia	Bachia remota	Amaz™nia
-Squamata	Gymnophthalmidae	Bachia	Bachia scaea	Amaz™nia
-Squamata	Gymnophthalmidae	Bachia	Bachia scolecoides	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Bachia	Bachia trisanale	Amaz™nia
-Squamata	Boidae	Boa	Boa constrictor	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Boiruna	Boiruna maculata	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Boiruna	Boiruna sertaneja	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrocophias	Bothrocophias hyoprora	Amaz™nia
-Squamata	Viperidae	Bothrocophias	Bothrocophias microphthalmus	Amaz™nia
-Squamata	Viperidae	Bothrops	Bothrops alcatraz	
-Squamata	Viperidae	Bothrops	Bothrops alternatus	"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Viperidae	Bothrops	Bothrops atrox	"Amaz™nia, Cerrado"
-Squamata	Viperidae	Bothrops	Bothrops bilineatus	"Amaz™nia, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops brazili	Amaz™nia
-Squamata	Viperidae	Bothrops	Bothrops cotiara	"Cerrado, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops diporus	"Mata Atl‰ntica, Pampa"
-Squamata	Viperidae	Bothrops	Bothrops erythromelas	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops fonsecai	Mata Atl‰ntica
-Squamata	Viperidae	Bothrops	Bothrops germanoi	
-Squamata	Viperidae	Bothrops	Bothrops insularis	
-Squamata	Viperidae	Bothrops	Bothrops itapetiningae	"Cerrado, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops jabrensis	Caatinga
-Squamata	Viperidae	Bothrops	Bothrops jararaca	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Viperidae	Bothrops	Bothrops jararacussu	"Cerrado, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops leucurus	"Caatinga, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops lutzi	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops marajoensis	Amaz™nia
-Squamata	Viperidae	Bothrops	Bothrops marmoratus	"Cerrado, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops mattogrossensis	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Viperidae	Bothrops	Bothrops moojeni	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Viperidae	Bothrops	Bothrops muriciensis	Mata Atl‰ntica
-Squamata	Viperidae	Bothrops	Bothrops neuwiedi	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Viperidae	Bothrops	Bothrops oligobalius	Amaz™nia
-Squamata	Viperidae	Bothrops	Bothrops otavioi	
-Squamata	Viperidae	Bothrops	Bothrops pauloensis	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Viperidae	Bothrops	Bothrops pirajai	Mata Atl‰ntica
-Squamata	Viperidae	Bothrops	Bothrops pubescens	"Mata Atl‰ntica, Pampa"
-Squamata	Viperidae	Bothrops	Bothrops sazimai	Sistema Costeiro-Marinho
-Squamata	Viperidae	Bothrops	Bothrops taeniatus	Amaz™nia
-Squamata	Mabuyidae	Brasiliscincus	Brasiliscincus agilis	Mata Atl‰ntica
-Squamata	Mabuyidae	Brasiliscincus	Brasiliscincus caissara	Mata Atl‰ntica
-Squamata	Mabuyidae	Brasiliscincus	Brasiliscincus heathi	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Caaeteboia	Caaeteboia amarali	Mata Atl‰ntica
-Squamata	Dipsadidae	Caaeteboia	Caaeteboia gaeli	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Calamodontophis	Calamodontophis paucidens	Pampa
-Squamata	Dipsadidae	Calamodontophis	Calamodontophis ronaldoi	Mata Atl‰ntica
-Squamata	Gymnophthalmidae	Calyptommatus	Calyptommatus confusionibus	"Caatinga, Cerrado"
-Squamata	Gymnophthalmidae	Calyptommatus	Calyptommatus leiolepis	"Caatinga, Cerrado"
-Squamata	Gymnophthalmidae	Calyptommatus	Calyptommatus nicterus	Caatinga
-Squamata	Gymnophthalmidae	Calyptommatus	Calyptommatus sinebrachiatus	Caatinga
-Squamata	Gymnophthalmidae	Caparaonia	Caparaonia itaiquara	Mata Atl‰ntica
-Squamata	Dipsadidae	Cercophis	Cercophis auratus	
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura anordosquama	Amaz™nia
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura argulus	Amaz™nia
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura bassleri	Amaz™nia
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura eigenmanni	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura ocellata	Amaz™nia
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura olivacea	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura oshaughnessyi	Amaz™nia
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura parkeri	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura quadrilineata	"Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Cercosaura	Cercosaura schreibersii	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Sphaerodactylidae	Chatogekko	Chatogekko amazonicus	Amaz™nia
-Squamata	Colubridae	Chironius	Chironius bicarinatus	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Colubridae	Chironius	Chironius brazili	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Colubridae	Chironius	Chironius carinatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Colubridae	Chironius	Chironius diamantina	Caatinga
-Squamata	Colubridae	Chironius	Chironius dixoni	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Colubridae	Chironius	Chironius exoletus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Colubridae	Chironius	Chironius flavolineatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Colubridae	Chironius	Chironius foveatus	"Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Squamata	Colubridae	Chironius	Chironius fuscus	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Colubridae	Chironius	Chironius gouveai	"Mata Atl‰ntica, Pampa"
-Squamata	Colubridae	Chironius	Chironius laevicollis	"Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Squamata	Colubridae	Chironius	Chironius maculoventris	Pampa
-Squamata	Colubridae	Chironius	Chironius multiventris	Amaz™nia
-Squamata	Colubridae	Chironius	Chironius quadricarinatus	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Colubridae	Chironius	Chironius scurrula	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Chlorosoma	Chlorosoma dunupyana	Amaz™nia
-Squamata	Dipsadidae	Chlorosoma	Chlorosoma laticeps	Mata Atl‰ntica
-Squamata	Dipsadidae	Chlorosoma	Chlorosoma viridissimum	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Clelia	Clelia clelia	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Dipsadidae	Clelia	Clelia hussami	Mata Atl‰ntica
-Squamata	Dipsadidae	Clelia	Clelia plumbea	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Teiidae	Cnemidophorus	Cnemidophorus cryptus	"Amaz™nia, Cerrado"
-Squamata	Teiidae	Cnemidophorus	Cnemidophorus gramivagus	Amaz™nia
-Squamata	Teiidae	Cnemidophorus	Cnemidophorus lemniscatus	Amaz™nia
-Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus brachystoma	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus elizae	Mata Atl‰ntica
-Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus meridionalis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus natalensis	Mata Atl‰ntica
-Squamata	Sphaerodactylidae	Coleodactylus	Coleodactylus septentrionalis	Amaz™nia
-Squamata	Gymnophthalmidae	Colobodactylus	Colobodactylus dalcyanus	Mata Atl‰ntica
-Squamata	Gymnophthalmidae	Colobodactylus	Colobodactylus taunayi	Mata Atl‰ntica
-Squamata	Gymnophthalmidae	Colobosaura	Colobosaura modesta	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Colobosauroides	Colobosauroides carvalhoi	"Caatinga, Cerrado"
-Squamata	Gymnophthalmidae	Colobosauroides	Colobosauroides cearensis	Caatinga
-Squamata	Teiidae	Contomastix	Contomastix lacertoides	"Mata Atl‰ntica, Pampa"
-Squamata	Teiidae	Contomastix	Contomastix vacariensis	"Cerrado, Mata Atl‰ntica"
-Squamata	Mabuyidae	Copeoglossum	Copeoglossum arajara	Caatinga
-Squamata	Mabuyidae	Copeoglossum	Copeoglossum nigropunctatum	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Boidae	Corallus	Corallus batesii	"Amaz™nia, Cerrado"
-Squamata	Boidae	Corallus	Corallus caninus	Amaz™nia
-Squamata	Boidae	Corallus	Corallus cropanii	Mata Atl‰ntica
-Squamata	Boidae	Corallus	Corallus hortulana	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Coronelaps	Coronelaps lepidus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Teiidae	Crocodilurus	Crocodilurus amazonicus	Amaz™nia
-Squamata	Viperidae	Crotalus	Crotalus durissus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Colubridae	Dendrophidion	Dendrophidion atlantica	"Caatinga, Mata Atl‰ntica"
-Squamata	Colubridae	Dendrophidion	Dendrophidion dendrophis	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Dibernardia	Dibernardia affinis	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Dibernardia	Dibernardia bilineata	Mata Atl‰ntica
-Squamata	Dipsadidae	Dibernardia	Dibernardia persimilis	Mata Atl‰ntica
-Squamata	Dipsadidae	Dibernardia	Dibernardia poecilopogon	"Mata Atl‰ntica, Pampa"
-Squamata	Diploglossidae	Diploglossus	Diploglossus fasciatus	"Amaz™nia, Mata Atl‰ntica"
-Squamata	Diploglossidae	Diploglossus	Diploglossus lessonae	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Dipsas	Dipsas albifrons	Mata Atl‰ntica
-Squamata	Dipsadidae	Dipsas	Dipsas alternans	"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
-Squamata	Dipsadidae	Dipsas	Dipsas bothropoides	Mata Atl‰ntica
-Squamata	Dipsadidae	Dipsas	Dipsas bucephala	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Dipsas	Dipsas catesbyi	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Dipsas	Dipsas copei	Amaz™nia
-Squamata	Dipsadidae	Dipsas	Dipsas indica	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Dipsas	Dipsas lavillai	Pantanal
-Squamata	Dipsadidae	Dipsas	Dipsas mikanii	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Dipsas	Dipsas neuwiedi	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
-Squamata	Dipsadidae	Dipsas	Dipsas pavonina	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Dipsas	Dipsas sazimai	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Dipsas	Dipsas turgida	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Dipsas	Dipsas variegata	"Amaz™nia, Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Dipsas	Dipsas ventrimaculata	"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Ditaxodon	Ditaxodon taeniatus	"Cerrado, Mata Atl‰ntica"
-Squamata	Teiidae	Dracaena	Dracaena guianensis	Amaz™nia
-Squamata	Teiidae	Dracaena	Dracaena paraguayensis	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Drepanoides	Drepanoides anomalus	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Dryadosaura	Dryadosaura nordestina	"Caatinga, Mata Atl‰ntica"
-Squamata	Colubridae	Drymarchon	Drymarchon corais	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Colubridae	Drymobius	Drymobius rhombifer	Amaz™nia
-Squamata	Colubridae	Drymoluber	Drymoluber brazili	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Colubridae	Drymoluber	Drymoluber dichrous	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Dryophylax	Dryophylax almae	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Dryophylax	Dryophylax chaquensis	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Dryophylax	Dryophylax hypoconia	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Dryophylax	Dryophylax nattereri	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Dryophylax	Dryophylax phoenix	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Dryophylax	Dryophylax ramonriveroi	Amaz™nia
-Squamata	Dipsadidae	Echinanthera	Echinanthera cephalomaculata	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Echinanthera	Echinanthera cephalostriata	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Echinanthera	Echinanthera cyanopleura	"Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Echinanthera	Echinanthera melanostigma	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Echinanthera	Echinanthera undulata	"Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Ecpleopus	Ecpleopus gaudichaudii	Mata Atl‰ntica
-Squamata	Dipsadidae	Elapomorphus	Elapomorphus quinquelineatus	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Elapomorphus	Elapomorphus wuchereri	Mata Atl‰ntica
-Squamata	Hoplocercidae	Enyalioides	Enyalioides laticeps	Amaz™nia
-Squamata	Hoplocercidae	Enyalioides	Enyalioides palpebralis	Amaz™nia
-Squamata	Leiosauridae	Enyalius	Enyalius bibronii	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Leiosauridae	Enyalius	Enyalius bilineatus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Leiosauridae	Enyalius	Enyalius boulengeri	Mata Atl‰ntica
-Squamata	Leiosauridae	Enyalius	Enyalius brasiliensis	Mata Atl‰ntica
-Squamata	Leiosauridae	Enyalius	Enyalius capetinga	Cerrado
-Squamata	Leiosauridae	Enyalius	Enyalius catenatus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Leiosauridae	Enyalius	Enyalius erythroceneus	Caatinga
-Squamata	Leiosauridae	Enyalius	Enyalius iheringii	"Mata Atl‰ntica, Pampa"
-Squamata	Leiosauridae	Enyalius	Enyalius leechii	"Amaz™nia, Cerrado"
-Squamata	Leiosauridae	Enyalius	Enyalius perditus	Mata Atl‰ntica
-Squamata	Leiosauridae	Enyalius	Enyalius pictus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Boidae	Epicrates	Epicrates assisi	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Boidae	Epicrates	Epicrates cenchria	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Boidae	Epicrates	Epicrates crassus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Boidae	Epicrates	Epicrates maurus	Amaz™nia
-Squamata	Leptotyphlopidae	Epictia	Epictia albifrons	"Amaz™nia, Cerrado"
-Squamata	Leptotyphlopidae	Epictia	Epictia borapeliotes	"Caatinga, Mata Atl‰ntica"
-Squamata	Leptotyphlopidae	Epictia	Epictia clinorostris	Cerrado
-Squamata	Leptotyphlopidae	Epictia	Epictia munoai	"Mata Atl‰ntica, Pampa"
-Squamata	Leptotyphlopidae	Epictia	Epictia striatula	Amaz™nia
-Squamata	Leptotyphlopidae	Epictia	Epictia vellardi	Pantanal
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus aenigma	Amaz™nia
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus aesculapii	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus almadensis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus atraventer	Mata Atl‰ntica
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus breviceps	Amaz™nia
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus carajasensis	Amaz™nia
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus cobella	Amaz™nia
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus dorsocorallinus	Amaz™nia
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus frenatus	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus jaegeri	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus macrosomus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus maryellenae	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus miliaris	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus mossoroensis	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus oligolepis	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus poecilogyrus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus pygmaeus	Amaz™nia
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus reginae	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus rochai	Amaz™nia
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus semiaureus	"Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus taeniogaster	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus trebbaui	Amaz™nia
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus typhlus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Erythrolamprus	Erythrolamprus viridis	"Caatinga, Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Squamata	Boidae	Eunectes	Eunectes deschauenseei	Amaz™nia
-Squamata	Boidae	Eunectes	Eunectes murinus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Boidae	Eunectes	Eunectes notaeus	"Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Tropiduridae	Eurolophosaurus	Eurolophosaurus amathites	Caatinga
-Squamata	Tropiduridae	Eurolophosaurus	Eurolophosaurus divaricatus	"Caatinga, Cerrado"
-Squamata	Tropiduridae	Eurolophosaurus	Eurolophosaurus nanuzae	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Eutrachelophis	Eutrachelophis papilio	Amaz™nia
-Squamata	Mabuyidae	Exila	Exila nigropalmata	Amaz™nia
-Squamata	Teiidae	Glaucomastix	Glaucomastix abaetensis	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Squamata	Teiidae	Glaucomastix	Glaucomastix cyanura	Caatinga
-Squamata	Teiidae	Glaucomastix	Glaucomastix itabaianensis	Mata Atl‰ntica
-Squamata	Teiidae	Glaucomastix	Glaucomastix littoralis	Mata Atl‰ntica
-Squamata	Teiidae	Glaucomastix	Glaucomastix venetacauda	Caatinga
-Squamata	Dipsadidae	Gomesophis	Gomesophis brasiliensis	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Sphaerodactylidae	Gonatodes	Gonatodes annularis	Amaz™nia
-Squamata	Sphaerodactylidae	Gonatodes	Gonatodes eladioi	Amaz™nia
-Squamata	Sphaerodactylidae	Gonatodes	Gonatodes hasemani	Amaz™nia
-Squamata	Sphaerodactylidae	Gonatodes	Gonatodes humeralis	"Amaz™nia, Caatinga, Cerrado, Pantanal"
-Squamata	Sphaerodactylidae	Gonatodes	Gonatodes nascimentoi	Amaz™nia
-Squamata	Sphaerodactylidae	Gonatodes	Gonatodes tapajonicus	Amaz™nia
-Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus amarali	"Amaz™nia, Caatinga, Cerrado"
-Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus darwinii	"Caatinga, Mata Atl‰ntica"
-Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus geckoides	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus guttulatus	Cerrado
-Squamata	Phyllodactylidae	Gymnodactylus	Gymnodactylus vanzolinii	Caatinga
-Squamata	Gymnophthalmidae	Gymnophthalmus	Gymnophthalmus leucomystax	Amaz™nia
-Squamata	Gymnophthalmidae	Gymnophthalmus	Gymnophthalmus underwoodi	Amaz™nia
-Squamata	Gymnophthalmidae	Gymnophthalmus	Gymnophthalmus vanzoi	Amaz™nia
-Squamata	Leptotyphlopidae	Habrophallos	Habrophallos collaris	Amaz™nia
-Squamata	Dipsadidae	Helicops	Helicops acangussu	Amaz™nia
-Squamata	Dipsadidae	Helicops	Helicops angulatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Helicops	Helicops apiaka	Amaz™nia
-Squamata	Dipsadidae	Helicops	Helicops boitata	Pantanal
-Squamata	Dipsadidae	Helicops	Helicops carinicaudus	"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
-Squamata	Dipsadidae	Helicops	Helicops gomesi	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Helicops	Helicops hagmanni	Amaz™nia
-Squamata	Dipsadidae	Helicops	Helicops infrataeniatus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Helicops	Helicops leopardinus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Helicops	Helicops modestus	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Helicops	Helicops nentur	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Helicops	Helicops phantasma	Cerrado
-Squamata	Dipsadidae	Helicops	Helicops polylepis	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Dipsadidae	Helicops	Helicops tapajonicus	Amaz™nia
-Squamata	Dipsadidae	Helicops	Helicops trivittatus	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Helicops	Helicops yacu	Amaz™nia
-Squamata	Gekkonidae	Hemidactylus	Hemidactylus agrius	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Gekkonidae	Hemidactylus	Hemidactylus brasilianus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Gekkonidae	Hemidactylus	Hemidactylus palaichthus	Amaz™nia
-Squamata	Gymnophthalmidae	Heterodactylus	Heterodactylus imbricatus	Mata Atl‰ntica
-Squamata	Gymnophthalmidae	Heterodactylus	Heterodactylus lundii	"Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Heterodactylus	Heterodactylus septentrionalis	Caatinga
-Squamata	Phyllodactylidae	Homonota	Homonota uruguayensis	Pampa
-Squamata	Hoplocercidae	Hoplocercus	Hoplocercus spinosus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Hydrodynastes	Hydrodynastes bicinctus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Hydrodynastes	Hydrodynastes gigas	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Hydrops	Hydrops caesurus	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Hydrops	Hydrops martii	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Hydrops	Hydrops triangularis	"Amaz™nia, Cerrado"
-Squamata	Iguanidae	Iguana	Iguana iguana	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Imantodes	Imantodes cenchoa	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Imantodes	Imantodes lentiferus	Amaz™nia
-Squamata	Gymnophthalmidae	Iphisa	Iphisa elegans	Amaz™nia
-Squamata	Teiidae	Kentropyx	Kentropyx altamazonica	Amaz™nia
-Squamata	Teiidae	Kentropyx	Kentropyx calcarata	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Teiidae	Kentropyx	Kentropyx paulensis	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Teiidae	Kentropyx	Kentropyx pelviceps	Amaz™nia
-Squamata	Teiidae	Kentropyx	Kentropyx striata	Amaz™nia
-Squamata	Teiidae	Kentropyx	Kentropyx vanzoi	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Teiidae	Kentropyx	Kentropyx viridistriga	Pantanal
-Squamata	Viperidae	Lachesis	Lachesis muta	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Sphaerodactylidae	Lepidoblepharis	Lepidoblepharis heyerorum	Amaz™nia
-Squamata	Sphaerodactylidae	Lepidoblepharis	Lepidoblepharis hoogmoedi	Amaz™nia
-Squamata	Gymnophthalmidae	Leposoma	Leposoma annectans	Mata Atl‰ntica
-Squamata	Gymnophthalmidae	Leposoma	Leposoma baturitensis	"Caatinga, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Leposoma	Leposoma nanodactylus	Mata Atl‰ntica
-Squamata	Gymnophthalmidae	Leposoma	Leposoma puk	Mata Atl‰ntica
-Squamata	Gymnophthalmidae	Leposoma	Leposoma scincoides	"Caatinga, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Leposoma	Leposoma sinepollex	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Leposternon	Leposternon cerradensis	Cerrado
-Squamata	Amphisbaenidae	Leposternon	Leposternon infraorbitale	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Leposternon	Leposternon kisteumacheri	"Caatinga, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Leposternon	Leposternon maximus	Cerrado
-Squamata	Amphisbaenidae	Leposternon	Leposternon microcephalus	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Amphisbaenidae	Leposternon	Leposternon mineiro	Cerrado
-Squamata	Amphisbaenidae	Leposternon	Leposternon octostegum	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Leposternon	Leposternon polystegum	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Amphisbaenidae	Leposternon	Leposternon scutigerum	Mata Atl‰ntica
-Squamata	Amphisbaenidae	Leposternon	Leposternon wuchereri	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Leptodeira	Leptodeira annulata	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Leptodeira	Leptodeira ashmeadii	Amaz™nia
-Squamata	Dipsadidae	Leptodeira	Leptodeira pulchriceps	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Leptodeira	Leptodeira tarairiu	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Elapidae	Leptomicrurus	Leptomicrurus collaris	Amaz™nia
-Squamata	Elapidae	Leptomicrurus	Leptomicrurus narduccii	Amaz™nia
-Squamata	Elapidae	Leptomicrurus	Leptomicrurus scutiventris	Amaz™nia
-Squamata	Colubridae	Leptophis	Leptophis ahaetulla	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Colubridae	Leptophis	Leptophis dibernardoi	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Colubridae	Leptophis	Leptophis liocercus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Colubridae	Leptophis	Leptophis marginatus	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Colubridae	Leptophis	Leptophis nigromarginatus	Amaz™nia
-Squamata	Dipsadidae	Lioheterophis	Lioheterophis iheringi	Caatinga
-Squamata	Liolaemidae	Liolaemus	Liolaemus arambarensis	Pampa
-Squamata	Liolaemidae	Liolaemus	Liolaemus lutzae	Mata Atl‰ntica
-Squamata	Liolaemidae	Liolaemus	Liolaemus occipitalis	"Mata Atl‰ntica, Pampa"
-Squamata	Anomalepididae	Liotyphlops	Liotyphlops caissara	Mata Atl‰ntica
-Squamata	Anomalepididae	Liotyphlops	Liotyphlops schubarti	Mata Atl‰ntica
-Squamata	Anomalepididae	Liotyphlops	Liotyphlops taylori	Cerrado
-Squamata	Anomalepididae	Liotyphlops	Liotyphlops ternetzii	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Anomalepididae	Liotyphlops	Liotyphlops ternetzii	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Anomalepididae	Liotyphlops	Liotyphlops trefauti	"Caatinga, Mata Atl‰ntica"
-Squamata	Anomalepididae	Liotyphlops	Liotyphlops wilderi	"Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Loxopholis	Loxopholis ferreirai	Amaz™nia
-Squamata	Gymnophthalmidae	Loxopholis	Loxopholis guianense	Amaz™nia
-Squamata	Gymnophthalmidae	Loxopholis	Loxopholis osvaldoi	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Loxopholis	Loxopholis percarinatum	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Loxopholis	Loxopholis snethlageae	Amaz™nia
-Squamata	Gekkonidae	Lygodactylus	Lygodactylus klugei	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Gekkonidae	Lygodactylus	Lygodactylus wetzeli	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Lygophis	Lygophis anomalus	"Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Lygophis	Lygophis dilepis	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Lygophis	Lygophis flavifrenatus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Lygophis	Lygophis lineatus	Amaz™nia
-Squamata	Dipsadidae	Lygophis	Lygophis meridionalis	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Lygophis	Lygophis paucidens	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Mabuyidae	Mabuya	Mabuya altamazonica	Amaz™nia
-Squamata	Mabuyidae	Mabuya	Mabuya bistriata	Amaz™nia
-Squamata	Mabuyidae	Manciola	Manciola guaporicola	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Gymnophthalmidae	Marinussaurus	Marinussaurus curupira	Amaz™nia
-Squamata	Colubridae	Mastigodryas	Mastigodryas boddaerti	"Amaz™nia, Caatinga, Cerrado, Pantanal"
-Squamata	Colubridae	Mastigodryas	Mastigodryas moratoi	Amaz™nia
-Squamata	Colubridae	Mastigodryas	Mastigodryas pleei	Amaz™nia
-Squamata	Amphisbaenidae	Mesobaena	Mesobaena rhachicephala	Amaz™nia
-Squamata	Dipsadidae	Mesotes	Mesotes rutilus	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Mesotes	Mesotes strigatus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Gymnophthalmidae	Micrablepharus	Micrablepharus atticolus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Micrablepharus	Micrablepharus maximiliani	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Elapidae	Micrurus	Micrurus albicinctus	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus altirostris	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Elapidae	Micrurus	Micrurus annellatus	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus averyi	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus boicora	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus brasiliensis	"Caatinga, Cerrado"
-Squamata	Elapidae	Micrurus	Micrurus corallinus	"Cerrado, Mata Atl‰ntica"
-Squamata	Elapidae	Micrurus	Micrurus decoratus	"Cerrado, Mata Atl‰ntica"
-Squamata	Elapidae	Micrurus	Micrurus diana	"Amaz™nia, Cerrado"
-Squamata	Elapidae	Micrurus	Micrurus diutius	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus filiformis	"Amaz™nia, Cerrado"
-Squamata	Elapidae	Micrurus	Micrurus frontalis	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Elapidae	Micrurus	Micrurus hemprichii	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus ibiboboca	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Elapidae	Micrurus	Micrurus isozonus	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus langsdorffi	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus lemniscatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Elapidae	Micrurus	Micrurus mipartitus	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus nattereri	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus pacaraimae	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus paraensis	"Amaz™nia, Cerrado"
-Squamata	Elapidae	Micrurus	Micrurus potyguara	Mata Atl‰ntica
-Squamata	Elapidae	Micrurus	Micrurus psyches	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus putumayensis	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus pyrrhocryptus	Pantanal
-Squamata	Elapidae	Micrurus	Micrurus remotus	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus silviae	"Mata Atl‰ntica, Pampa"
-Squamata	Elapidae	Micrurus	Micrurus spixii	"Amaz™nia, Cerrado"
-Squamata	Elapidae	Micrurus	Micrurus surinamensis	"Amaz™nia, Cerrado"
-Squamata	Elapidae	Micrurus	Micrurus tikuna	Amaz™nia
-Squamata	Elapidae	Micrurus	Micrurus tricolor	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Mussurana	Mussurana bicolor	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Mussurana	Mussurana montana	Mata Atl‰ntica
-Squamata	Dipsadidae	Mussurana	Mussurana quimi	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Gymnophthalmidae	Neusticurus	Neusticurus arekuna	Amaz™nia
-Squamata	Gymnophthalmidae	Neusticurus	Neusticurus bicarinatus	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Neusticurus	Neusticurus medemi	Amaz™nia
-Squamata	Gymnophthalmidae	Neusticurus	Neusticurus racenisi	Amaz™nia
-Squamata	Gymnophthalmidae	Neusticurus	Neusticurus surinamensis	Amaz™nia
-Squamata	Dipsadidae	Ninia	Ninia hudsoni	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Nothobachia	Nothobachia ablephara	"Caatinga, Cerrado"
-Squamata	Mabuyidae	Notomabuya	Notomabuya frenata	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Diploglossidae	Ophiodes	Ophiodes enso	Pampa
-Squamata	Diploglossidae	Ophiodes	Ophiodes fragilis	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Diploglossidae	Ophiodes	Ophiodes striatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Colubridae	Oxybelis	Oxybelis aeneus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Colubridae	Oxybelis	Oxybelis fulgidus	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus clathratus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus formosus	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus guibei	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus melanogenys	"Amaz™nia, Caatinga, Cerrado"
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus occipitalis	
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus petolarius	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus rhombifer	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus trigeminus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Oxyrhopus	Oxyrhopus vanidicus	Amaz™nia
-Squamata	Colubridae	Palusophis	Palusophis bifossatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Mabuyidae	Panopa	Panopa carvalhoi	Amaz™nia
-Squamata	Dipsadidae	Paraphimophis	Paraphimophis rusticus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Phalotris	Phalotris concolor	Cerrado
-Squamata	Dipsadidae	Phalotris	Phalotris labiomaculatus	Cerrado
-Squamata	Dipsadidae	Phalotris	Phalotris lativittatus	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Phalotris	Phalotris lemniscatus	"Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Phalotris	Phalotris matogrossensis	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Phalotris	Phalotris mertensi	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Phalotris	Phalotris multipunctatus	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Phalotris	Phalotris nasutus	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Phalotris	Phalotris reticulatus	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Phalotris	Phalotris tricolor	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Philodryas	Philodryas aestiva	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Philodryas	Philodryas agassizii	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Philodryas	Philodryas arnaldoi	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Philodryas	Philodryas livida	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Philodryas	Philodryas mattogrossensis	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Philodryas	Philodryas nattereri	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Philodryas	Philodryas olfersii	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Philodryas	Philodryas patagoniensis	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Philodryas	Philodryas psammophidea	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Phimophis	Phimophis guerini	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Phimophis	Phimophis guianensis	Amaz™nia
-Squamata	Colubridae	Phrynonax	Phrynonax sexcarinatus	"Amaz™nia, Cerrado"
-Squamata	Phyllodactylidae	Phyllopezus	Phyllopezus lutzae	Mata Atl‰ntica
-Squamata	Phyllodactylidae	Phyllopezus	Phyllopezus periosus	"Caatinga, Mata Atl‰ntica"
-Squamata	Phyllodactylidae	Phyllopezus	Phyllopezus pollicaris	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Phyllodactylidae	Phyllopezus	Phyllopezus przewalskii	"Cerrado, Pantanal"
-Squamata	Gymnophthalmidae	Placosoma	Placosoma cipoense	"Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Placosoma	Placosoma cordylinum	Mata Atl‰ntica
-Squamata	Gymnophthalmidae	Placosoma	Placosoma glabellum	"Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Placosoma	Placosoma limaverdorum	Caatinga
-Squamata	Tropiduridae	Plica	Plica plica	"Amaz™nia, Pantanal"
-Squamata	Tropiduridae	Plica	Plica umbra	"Amaz™nia, Cerrado"
-Squamata	Polychrotidae	Polychrus	Polychrus acutirostris	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Polychrotidae	Polychrus	Polychrus liogaster	"Amaz™nia, Cerrado"
-Squamata	Polychrotidae	Polychrus	Polychrus marmoratus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Potamites	Potamites ecpleopus	Amaz™nia
-Squamata	Gymnophthalmidae	Potamites	Potamites juruazensis	Amaz™nia
-Squamata	Gymnophthalmidae	Procellosaurinus	Procellosaurinus erythrocercus	"Caatinga, Cerrado"
-Squamata	Gymnophthalmidae	Procellosaurinus	Procellosaurinus tetradactylus	Caatinga
-Squamata	Dipsadidae	Pseudoboa	Pseudoboa coronata	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Dipsadidae	Pseudoboa	Pseudoboa haasi	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Pseudoboa	Pseudoboa martinsi	Amaz™nia
-Squamata	Dipsadidae	Pseudoboa	Pseudoboa neuwiedii	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Pseudoboa	Pseudoboa nigra	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Pseudoboa	Pseudoboa serrana	Mata Atl‰ntica
-Squamata	Dipsadidae	Pseudoeryx	Pseudoeryx plicatilis	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Sphaerodactylidae	Pseudogonatodes	Pseudogonatodes gasconi	Amaz™nia
-Squamata	Sphaerodactylidae	Pseudogonatodes	Pseudogonatodes guianensis	Amaz™nia
-Squamata	Gymnophthalmidae	Psilops	Psilops mucugensis	Caatinga
-Squamata	Gymnophthalmidae	Psilops	Psilops paeminosus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Psilops	Psilops seductus	Cerrado
-Squamata	Dipsadidae	Psomophis	Psomophis genimaculatus	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Psomophis	Psomophis joberti	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Squamata	Dipsadidae	Psomophis	Psomophis obtusus	Pampa
-Squamata	Mabuyidae	Psychosaura	Psychosaura agmosticha	"Caatinga, Mata Atl‰ntica"
-Squamata	Mabuyidae	Psychosaura	Psychosaura macrorhyncha	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Ptychophis	Ptychophis flavovirgatus	"Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Rhachidelus	Rhachidelus brazili	"Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Rhachisaurus	Rhachisaurus brachylepis	"Cerrado, Mata Atl‰ntica"
-Squamata	Colubridae	Rhinobothryum	Rhinobothryum lentiginosum	Amaz™nia
-Squamata	Gymnophthalmidae	Riolama	Riolama grandis	Amaz™nia
-Squamata	Gymnophthalmidae	Riolama	Riolama stellata	Amaz™nia
-Squamata	Dipsadidae	Rodriguesophis	Rodriguesophis chui	Caatinga
-Squamata	Dipsadidae	Rodriguesophis	Rodriguesophis iglesiasi	"Caatinga, Cerrado"
-Squamata	Dipsadidae	Rodriguesophis	Rodriguesophis scriptorcibatus	"Caatinga, Cerrado"
-Squamata	Gymnophthalmidae	Rondonops	Rondonops biscutatus	"Amaz™nia, Cerrado"
-Squamata	Gymnophthalmidae	Rondonops	Rondonops xanthomystax	Amaz™nia
-Squamata	Teiidae	Salvator	Salvator duseni	"Cerrado, Mata Atl‰ntica"
-Squamata	Teiidae	Salvator	Salvator merianae	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Gymnophthalmidae	Scriptosaura	Scriptosaura catimbau	Caatinga
-Squamata	Leptotyphlopidae	Siagonodon	Siagonodon cupinensis	"Amaz™nia, Cerrado"
-Squamata	Leptotyphlopidae	Siagonodon	Siagonodon septemstriatus	Amaz™nia
-Squamata	Dipsadidae	Sibon	Sibon nebulatus	"Amaz™nia, Caatinga, Mata Atl‰ntica"
-Squamata	Colubridae	Simophis	Simophis rhinostoma	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Dipsadidae	Siphlophis	Siphlophis cervinus	Amaz™nia
-Squamata	Dipsadidae	Siphlophis	Siphlophis compressus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Siphlophis	Siphlophis leucocephalus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Siphlophis	Siphlophis longicaudatus	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Siphlophis	Siphlophis pulcher	Mata Atl‰ntica
-Squamata	Dipsadidae	Siphlophis	Siphlophis worontzowi	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Sordellina	Sordellina punctata	Mata Atl‰ntica
-Squamata	Colubridae	Spilotes	Spilotes pullatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Colubridae	Spilotes	Spilotes sulphureus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Tropiduridae	Stenocercus	Stenocercus albolineatus	"Amaz™nia, Cerrado"
-Squamata	Tropiduridae	Stenocercus	Stenocercus azureus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Tropiduridae	Stenocercus	Stenocercus caducus	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Tropiduridae	Stenocercus	Stenocercus canastra	Cerrado
-Squamata	Tropiduridae	Stenocercus	Stenocercus dumerilii	"Amaz™nia, Cerrado"
-Squamata	Tropiduridae	Stenocercus	Stenocercus fimbriatus	Amaz™nia
-Squamata	Tropiduridae	Stenocercus	Stenocercus quinarius	Cerrado
-Squamata	Tropiduridae	Stenocercus	Stenocercus roseiventris	Amaz™nia
-Squamata	Tropiduridae	Stenocercus	Stenocercus sinesaccus	Cerrado
-Squamata	Tropiduridae	Stenocercus	Stenocercus squarrosus	"Caatinga, Cerrado"
-Squamata	Tropiduridae	Stenocercus	Stenocercus tricristatus	Desconhecido
-Squamata	Gymnophthalmidae	Stenolepis	Stenolepis ridleyi	"Caatinga, Mata Atl‰ntica"
-Squamata	Tropiduridae	Strobilurus	Strobilurus torquatus	"Caatinga, Mata Atl‰ntica"
-Squamata	Dipsadidae	Tachymenis	Tachymenis ocellata	Pampa
-Squamata	Dipsadidae	Taeniophallus	Taeniophallus brevirostris	Amaz™nia
-Squamata	Dipsadidae	Taeniophallus	Taeniophallus nicagus	Amaz™nia
-Squamata	Colubridae	Tantilla	Tantilla boipiranga	"Cerrado, Mata Atl‰ntica"
-Squamata	Colubridae	Tantilla	Tantilla melanocephala	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Teiidae	Teius	Teius oculatus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Teiidae	Teius	Teius teyou	Pantanal
-Squamata	Dipsadidae	Thamnodynastes	Thamnodynastes longicaudus	Mata Atl‰ntica
-Squamata	Dipsadidae	Thamnodynastes	Thamnodynastes pallidus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Thamnodynastes	Thamnodynastes sertanejo	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Thamnodynastes	Thamnodynastes silvai	Amaz™nia
-Squamata	Phyllodactylidae	Thecadactylus	Thecadactylus rapicauda	"Amaz™nia, Cerrado"
-Squamata	Phyllodactylidae	Thecadactylus	Thecadactylus solimoensis	Amaz™nia
-Squamata	Dipsadidae	Tomodon	Tomodon dorsatus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Mabuyidae	Trachylepis	Trachylepis atlantica	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Squamata	Gymnophthalmidae	Tretioscincus	Tretioscincus agilis	Amaz™nia
-Squamata	Gymnophthalmidae	Tretioscincus	Tretioscincus oriximinensis	Amaz™nia
-Squamata	Leptotyphlopidae	Trilepida	Trilepida acutirostris	Cerrado
-Squamata	Leptotyphlopidae	Trilepida	Trilepida brasiliensis	"Caatinga, Cerrado, Pantanal"
-Squamata	Leptotyphlopidae	Trilepida	Trilepida dimidiata	Amaz™nia
-Squamata	Leptotyphlopidae	Trilepida	Trilepida fuliginosa	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Leptotyphlopidae	Trilepida	Trilepida jani	"Cerrado, Mata Atl‰ntica"
-Squamata	Leptotyphlopidae	Trilepida	Trilepida koppesi	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Leptotyphlopidae	Trilepida	Trilepida macrolepis	"Amaz™nia, Cerrado"
-Squamata	Leptotyphlopidae	Trilepida	Trilepida salgueiroi	"Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Tropidodryas	Tropidodryas serra	Mata Atl‰ntica
-Squamata	Dipsadidae	Tropidodryas	Tropidodryas striaticeps	"Caatinga, Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Tropidophiidae	Tropidophis	Tropidophis grapiuna	Mata Atl‰ntica
-Squamata	Tropidophiidae	Tropidophis	Tropidophis paucisquamis	Mata Atl‰ntica
-Squamata	Tropidophiidae	Tropidophis	Tropidophis preciosus	"Cerrado, Mata Atl‰ntica"
-Squamata	Tropiduridae	Tropidurus	Tropidurus callathelys	Amaz™nia
-Squamata	Tropiduridae	Tropidurus	Tropidurus catalanensis	"Mata Atl‰ntica, Pampa"
-Squamata	Tropiduridae	Tropidurus	Tropidurus chromatops	Amaz™nia
-Squamata	Tropiduridae	Tropidurus	Tropidurus cocorobensis	Caatinga
-Squamata	Tropiduridae	Tropidurus	Tropidurus erythrocephalus	Caatinga
-Squamata	Tropiduridae	Tropidurus	Tropidurus etheridgei	"Caatinga, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Tropiduridae	Tropidurus	Tropidurus helenae	Caatinga
-Squamata	Tropiduridae	Tropidurus	Tropidurus hispidus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Tropiduridae	Tropidurus	Tropidurus hygomi	"Mata Atl‰ntica, Sistema Costeiro-Marinho"
-Squamata	Tropiduridae	Tropidurus	Tropidurus imbituba	Sistema Costeiro-Marinho
-Squamata	Tropiduridae	Tropidurus	Tropidurus insulanus	"Amaz™nia, Cerrado"
-Squamata	Tropiduridae	Tropidurus	Tropidurus itambere	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Tropiduridae	Tropidurus	Tropidurus jaguaribanus	Caatinga
-Squamata	Tropiduridae	Tropidurus	Tropidurus lagunablanca	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Tropiduridae	Tropidurus	Tropidurus montanus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Tropiduridae	Tropidurus	Tropidurus mucujensis	Caatinga
-Squamata	Tropiduridae	Tropidurus	Tropidurus oreadicus	"Amaz™nia, Caatinga, Cerrado, Pantanal"
-Squamata	Tropiduridae	Tropidurus	Tropidurus pinima	Caatinga
-Squamata	Tropiduridae	Tropidurus	Tropidurus psammonastes	"Caatinga, Cerrado"
-Squamata	Tropiduridae	Tropidurus	Tropidurus semitaeniatus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Tropiduridae	Tropidurus	Tropidurus sertanejo	Caatinga
-Squamata	Tropiduridae	Tropidurus	Tropidurus torquatus	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pantanal, Sistema Costeiro-Marinho"
-Squamata	Teiidae	Tupinambis	Tupinambis cryptus	Amaz™nia
-Squamata	Teiidae	Tupinambis	Tupinambis cuzcoensis	Amaz™nia
-Squamata	Teiidae	Tupinambis	Tupinambis longilineus	Amaz™nia
-Squamata	Teiidae	Tupinambis	Tupinambis matipu	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Teiidae	Tupinambis	Tupinambis palustris	Mata Atl‰ntica
-Squamata	Teiidae	Tupinambis	Tupinambis quadrilineatus	"Amaz™nia, Cerrado, Pantanal"
-Squamata	Teiidae	Tupinambis	Tupinambis teguixin	"Amaz™nia, Caatinga, Cerrado"
-Squamata	Anomalepididae	Typhlophis	Typhlophis squamosus	Amaz™nia
-Squamata	Tropiduridae	Uracentron	Uracentron azureum	Amaz™nia
-Squamata	Tropiduridae	Uracentron	Uracentron flaviceps	Amaz™nia
-Squamata	Tropiduridae	Uranoscodon	Uranoscodon superciliosus	"Amaz™nia, Cerrado"
-Squamata	Leiosauridae	Urostrophus	Urostrophus grilli	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Leiosauridae	Urostrophus	Urostrophus longicauda	Mata Atl‰ntica
-Squamata	Leiosauridae	Urostrophus	Urostrophus undulatus	Pampa
-Squamata	Leiosauridae	Anisolepis	Urostrophus vautieri	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Gymnophthalmidae	Vanzosaura	Vanzosaura multiscutata	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Gymnophthalmidae	Vanzosaura	Vanzosaura rubricauda	"Cerrado, Mata Atl‰ntica, Pantanal"
-Squamata	Gymnophthalmidae	Vanzosaura	Vanzosaura savanicola	Cerrado
-Squamata	Dipsadidae	Xenodon	Xenodon dorbignyi	"Mata Atl‰ntica, Pampa, Sistema Costeiro-Marinho"
-Squamata	Dipsadidae	Xenodon	Xenodon guentheri	Mata Atl‰ntica
-Squamata	Dipsadidae	Xenodon	Xenodon histricus	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Xenodon	Xenodon matogrossensis	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Xenodon	Xenodon merremii	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica, Pampa, Pantanal"
-Squamata	Dipsadidae	Xenodon	Xenodon nattereri	"Amaz™nia, Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Xenodon	Xenodon neuwiedii	"Cerrado, Mata Atl‰ntica, Pampa"
-Squamata	Dipsadidae	Xenodon	Xenodon pulcher	Pantanal
-Squamata	Dipsadidae	Xenodon	Xenodon rabdocephalus	"Amaz™nia, Cerrado, Mata Atl‰ntica, Pantanal, Sistema Costeiro-Marinho"
-Squamata	Dipsadidae	Xenodon	Xenodon severus	"Amaz™nia, Cerrado"
-Squamata	Dipsadidae	Xenodon	Xenodon werneri	Amaz™nia
-Squamata	Dipsadidae	Xenopholis	Xenopholis scalaris	"Amaz™nia, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Xenopholis	Xenopholis undulatus	"Caatinga, Cerrado, Mata Atl‰ntica"
-Squamata	Dipsadidae	Xenopholis	Xenopholis werdingorum	"Cerrado, Pantanal"
-Squamata	Dipsadidae	Xenoxybelis	Xenoxybelis argenteus	Amaz™nia
-Squamata	Dipsadidae	Xenoxybelis	Xenoxybelis boulengeri	Amaz™nia
-Squamata	Dipsadidae	Zonateres	Zonateres lanei	"Amaz™nia, Cerrado, Pantanal"
+"order"	"family"	"genus"	"species"	"biomes"
+"Squamata"	"Gymnophthalmidae"	"Acratosaura"	"Acratosaura mentalis"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Acratosaura"	"Acratosaura spinosa"	"Caatinga"
+"Squamata"	"Dipsadidae"	"Adelphostigma"	"Adelphostigma occipitalis"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Adelphostigma"	"Adelphostigma quadriocellata"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Alexandresaurus"	"Alexandresaurus camacan"	"Atlantic Forest"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus amazonius"	"Amazon"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus angulatus"	"Amazon"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus atriventris"	"Amazon"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus avilapiresae"	"Amazon"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus brevifrontalis"	"Amazon"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus buckleyi"	"Amazon"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus collii"	"Amazon"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus meloi"	"Amazon"
+"Squamata"	"Alopoglossidae"	"Alopoglossus"	"Alopoglossus theodorusi"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Amapasaurus"	"Amapasaurus tetradactylus"	"Amazon"
+"Squamata"	"Teiidae"	"Ameiva"	"Ameiva ameiva"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Teiidae"	"Ameiva"	"Ameiva jacuba"	"Cerrado"
+"Squamata"	"Teiidae"	"Ameiva"	"Ameiva parecis"	"Amazon, Cerrado"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula cipoensis"	"Cerrado"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula confusioniba"	"Caatinga, Cerrado"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula jalapensis"	"Cerrado"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula mumbuca"	"Cerrado"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula nativo"	"Atlantic Forest"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula nigrigula"	"Caatinga, Cerrado"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula ocellifera"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula pyrrhogularis"	"Caatinga"
+"Squamata"	"Teiidae"	"Ameivula"	"Ameivula xacriaba"	"Cerrado"
+"Squamata"	"Typhlopidae"	"Amerotyphlops"	"Amerotyphlops amoipira"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Typhlopidae"	"Amerotyphlops"	"Amerotyphlops arenensis"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Typhlopidae"	"Amerotyphlops"	"Amerotyphlops brongersmianus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal, Coastal-Marine"
+"Squamata"	"Typhlopidae"	"Amerotyphlops"	"Amerotyphlops minuisquamus"	"Amazon"
+"Squamata"	"Typhlopidae"	"Amerotyphlops"	"Amerotyphlops paucisquamus"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Typhlopidae"	"Amerotyphlops"	"Amerotyphlops reticulatus"	"Amazon, Caatinga, Cerrado, Coastal-Marine"
+"Squamata"	"Typhlopidae"	"Amerotyphlops"	"Amerotyphlops yonenagae"	"Caatinga"
+"Squamata"	"Dipsadidae"	"Amnesteophis"	"Amnesteophis melanauchen"	""
+"Squamata"	"Dipsadidae"	"Amnisiophis "	"Amnisiophis amoenus"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena absaberi"	"Pantanal"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena acangaoba"	"Caatinga"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena acrobeles"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena alba"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena anaemariae"	"Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena anomala"	"Amazon, Caatinga, Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena arda"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena arenaria"	"Caatinga"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena arenicola"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena bahiana"	"Caatinga, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena bedai"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena bilabialata"	"Amazon, Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena brasiliana"	"Amazon, Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena brevis"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena caetitensis"	"Caatinga"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena caiari"	"Amazon"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena camura"	"Cerrado, Pantanal"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena carli"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena carvalhoi"	"Caatinga, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena crisae"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena cuiabana"	"Amazon, Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena cunhai"	"Amazon"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena darwinii"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena dubia"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena filiformis"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena frontalis"	"Amazon, Caatinga, Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena fuliginosa"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena hastata"	"Caatinga, Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena heathi"	"Caatinga, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena hiata"	"Pantanal"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena hogei"	"Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena hoogmoedi"	"Amazon"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena ignatiana"	"Caatinga, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena kingii"	"Atlantic Forest, Pampa"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena kiriri"	"Caatinga"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena kraoh"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena leeseri"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena leucocephala"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena littoralis"	"Caatinga, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena longinqua"	"Caatinga"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena maranhensis"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena mebengokre"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena mertensii"	"Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena metallurga"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena miringoera"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena mitchelli"	"Amazon"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena mongoyo"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena munoai"	"Pampa"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena nana"	"Atlantic Forest, Pampa"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena neglecta"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena nigricauda"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena persephone"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena pretrei"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena prunicolor"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena ridleyi"	"Atlantic Forest, Coastal-Marine"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena roberti"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena sanctaeritae"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena saxosa"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena silvestrii"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena slevini"	"Amazon"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena steindachneri"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena supernumeraria"	"Caatinga, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena talisiae"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena tiaraju"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena tragorrhectes"	"Amazon"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena uroxena"	"Caatinga"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena vanzolinii"	"Amazon"
+"Squamata"	"Amphisbaenidae"	"Amphisbaena"	"Amphisbaena vermicularis"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Aniliidae"	"Anilius"	"Anilius scytale"	"Amazon, Caatinga, Cerrado"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis auratus"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis bombiceps"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis brasiliensis"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis chrysolepis"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis dissimilis"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis fuscoauratus"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis meridionalis"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis nasofrontalis"	"Atlantic Forest"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis neglectus"	"Atlantic Forest"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis ortonii"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis phyllorhinus"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis planiceps"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis pseudotigrinus"	"Atlantic Forest"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis punctatus"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis scypheus"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis sericeus"	""
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis tandai"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis trachyderma"	"Amazon"
+"Squamata"	"Dactyloidae"	"Anolis"	"Anolis transversalis"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Anotosaura"	"Anotosaura collaris"	"Caatinga"
+"Squamata"	"Gymnophthalmidae"	"Anotosaura"	"Anotosaura vanzolinia"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis adhara"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis albicollaris"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis ambiniger"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis arenaria"	"Caatinga"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis assimilis"	"Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis borellii"	"Pantanal"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis cearensis"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis christineae"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis dimidiata"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis flavotorquata"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis gaboi"	"Caatinga, Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis goiasensis"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis intermedia"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis kikoi"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis lineata"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis longicaudata"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis nelsonjorgei"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis nigrolineata"	"Amazon"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis nigroterminata"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis phillipsae"	"Amazon"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis polylepis"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis quinquelineata"	"Amazon"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis quirogai"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis sanctaeritae"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis serrana"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis striata"	"Amazon"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis thalesdelemai"	"Caatinga"
+"Squamata"	"Dipsadidae"	"Apostolepis"	"Apostolepis vittata"	"Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Arthrosaura"	"Arthrosaura kockii"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Arthrosaura"	"Arthrosaura reticulata"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Arthrosaura"	"Arthrosaura versteegii"	"Amazon"
+"Squamata"	"Mabuyidae"	"Aspronema"	"Aspronema dorsivittatum"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus aboiporu"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus akerios"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus albuquerquei"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus alphonsehogei"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus altagratiae"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus badius"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus boimirim"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus caete"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus caxiuana"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus collaris"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus dapsilis"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus edioi"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus elaps"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus emmeli"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus flammigerus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus francoi"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus guentheri"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus hoogmoedi"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus insipidus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus latifrons"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus maculatus"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus major"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus natans"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus nawa"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus pantostictus"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus paraguayensis"	"Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus poeppigi"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus potschi"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus reticulatus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus riveroi"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus ronnie"	"Caatinga"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus serranus"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus snethlageae"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus spinalis"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus stygius"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus surucucu"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus tartarus"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus thalesdelemai"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus torquatus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus trefauti"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus trihedrurus"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus trilineatus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus zebrinus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Atractus"	"Atractus zidoki"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia bresslaui"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia cacerensis"	"Pantanal"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia didactyla"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia dorbignyi"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia flavescens"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia geralista"	"Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia micromela"	"Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia oxyrhina"	"Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia panoplia"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia peruana"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia psamophila"	"Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia pyburni"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia remota"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia scaea"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia scolecoides"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Bachia"	"Bachia trisanale"	"Amazon"
+"Squamata"	"Boidae"	"Boa"	"Boa constrictor"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Boiruna"	"Boiruna maculata"	"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Boiruna"	"Boiruna sertaneja"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrocophias"	"Bothrocophias hyoprora"	"Amazon"
+"Squamata"	"Viperidae"	"Bothrocophias"	"Bothrocophias microphthalmus"	"Amazon"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops alcatraz"	""
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops alternatus"	"Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops atrox"	"Amazon, Cerrado"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops bilineatus"	"Amazon, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops brazili"	"Amazon"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops cotiara"	"Cerrado, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops diporus"	"Atlantic Forest, Pampa"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops erythromelas"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops fonsecai"	"Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops germanoi"	""
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops insularis"	""
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops itapetiningae"	"Cerrado, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops jabrensis"	"Caatinga"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops jararaca"	"Caatinga, Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops jararacussu"	"Cerrado, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops leucurus"	"Caatinga, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops lutzi"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops marajoensis"	"Amazon"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops marmoratus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops mattogrossensis"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops moojeni"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops muriciensis"	"Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops neuwiedi"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops oligobalius"	"Amazon"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops otavioi"	""
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops pauloensis"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops pirajai"	"Atlantic Forest"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops pubescens"	"Atlantic Forest, Pampa"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops sazimai"	"Coastal-Marine"
+"Squamata"	"Viperidae"	"Bothrops"	"Bothrops taeniatus"	"Amazon"
+"Squamata"	"Mabuyidae"	"Brasiliscincus"	"Brasiliscincus agilis"	"Atlantic Forest"
+"Squamata"	"Mabuyidae"	"Brasiliscincus"	"Brasiliscincus caissara"	"Atlantic Forest"
+"Squamata"	"Mabuyidae"	"Brasiliscincus"	"Brasiliscincus heathi"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Caaeteboia"	"Caaeteboia amarali"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Caaeteboia"	"Caaeteboia gaeli"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Calamodontophis"	"Calamodontophis paucidens"	"Pampa"
+"Squamata"	"Dipsadidae"	"Calamodontophis"	"Calamodontophis ronaldoi"	"Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Calyptommatus"	"Calyptommatus confusionibus"	"Caatinga, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Calyptommatus"	"Calyptommatus leiolepis"	"Caatinga, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Calyptommatus"	"Calyptommatus nicterus"	"Caatinga"
+"Squamata"	"Gymnophthalmidae"	"Calyptommatus"	"Calyptommatus sinebrachiatus"	"Caatinga"
+"Squamata"	"Gymnophthalmidae"	"Caparaonia"	"Caparaonia itaiquara"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Cercophis"	"Cercophis auratus"	""
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura anordosquama"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura argulus"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura bassleri"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura eigenmanni"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura ocellata"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura olivacea"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura oshaughnessyi"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura parkeri"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura quadrilineata"	"Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Cercosaura"	"Cercosaura schreibersii"	"Amazon, Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Sphaerodactylidae"	"Chatogekko"	"Chatogekko amazonicus"	"Amazon"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius bicarinatus"	"Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius brazili"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius carinatus"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius diamantina"	"Caatinga"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius dixoni"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius exoletus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius flavolineatus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius foveatus"	"Cerrado, Atlantic Forest, Coastal-Marine"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius fuscus"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius gouveai"	"Atlantic Forest, Pampa"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius laevicollis"	"Cerrado, Atlantic Forest, Coastal-Marine"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius maculoventris"	"Pampa"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius multiventris"	"Amazon"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius quadricarinatus"	"Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Colubridae"	"Chironius"	"Chironius scurrula"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Chlorosoma"	"Chlorosoma dunupyana"	"Amazon"
+"Squamata"	"Dipsadidae"	"Chlorosoma"	"Chlorosoma laticeps"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Chlorosoma"	"Chlorosoma viridissimum"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Clelia"	"Clelia clelia"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Clelia"	"Clelia hussami"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Clelia"	"Clelia plumbea"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Teiidae"	"Cnemidophorus"	"Cnemidophorus cryptus"	"Amazon, Cerrado"
+"Squamata"	"Teiidae"	"Cnemidophorus"	"Cnemidophorus gramivagus"	"Amazon"
+"Squamata"	"Teiidae"	"Cnemidophorus"	"Cnemidophorus lemniscatus"	"Amazon"
+"Squamata"	"Sphaerodactylidae"	"Coleodactylus"	"Coleodactylus brachystoma"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Sphaerodactylidae"	"Coleodactylus"	"Coleodactylus elizae"	"Atlantic Forest"
+"Squamata"	"Sphaerodactylidae"	"Coleodactylus"	"Coleodactylus meridionalis"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Sphaerodactylidae"	"Coleodactylus"	"Coleodactylus natalensis"	"Atlantic Forest"
+"Squamata"	"Sphaerodactylidae"	"Coleodactylus"	"Coleodactylus septentrionalis"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Colobodactylus"	"Colobodactylus dalcyanus"	"Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Colobodactylus"	"Colobodactylus taunayi"	"Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Colobosaura"	"Colobosaura modesta"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Colobosauroides"	"Colobosauroides carvalhoi"	"Caatinga, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Colobosauroides"	"Colobosauroides cearensis"	"Caatinga"
+"Squamata"	"Teiidae"	"Contomastix"	"Contomastix lacertoides"	"Atlantic Forest, Pampa"
+"Squamata"	"Teiidae"	"Contomastix"	"Contomastix vacariensis"	"Cerrado, Atlantic Forest"
+"Squamata"	"Mabuyidae"	"Copeoglossum"	"Copeoglossum arajara"	"Caatinga"
+"Squamata"	"Mabuyidae"	"Copeoglossum"	"Copeoglossum nigropunctatum"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Boidae"	"Corallus"	"Corallus batesii"	"Amazon, Cerrado"
+"Squamata"	"Boidae"	"Corallus"	"Corallus caninus"	"Amazon"
+"Squamata"	"Boidae"	"Corallus"	"Corallus cropanii"	"Atlantic Forest"
+"Squamata"	"Boidae"	"Corallus"	"Corallus hortulana"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Coronelaps"	"Coronelaps lepidus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Teiidae"	"Crocodilurus"	"Crocodilurus amazonicus"	"Amazon"
+"Squamata"	"Viperidae"	"Crotalus"	"Crotalus durissus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Colubridae"	"Dendrophidion"	"Dendrophidion atlantica"	"Caatinga, Atlantic Forest"
+"Squamata"	"Colubridae"	"Dendrophidion"	"Dendrophidion dendrophis"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Dibernardia"	"Dibernardia affinis"	"Caatinga, Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Dibernardia"	"Dibernardia bilineata"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dibernardia"	"Dibernardia persimilis"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dibernardia"	"Dibernardia poecilopogon"	"Atlantic Forest, Pampa"
+"Squamata"	"Diploglossidae"	"Diploglossus"	"Diploglossus fasciatus"	"Amazon, Atlantic Forest"
+"Squamata"	"Diploglossidae"	"Diploglossus"	"Diploglossus lessonae"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas albifrons"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas alternans"	"Atlantic Forest, Pampa, Coastal-Marine"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas bothropoides"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas bucephala"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas catesbyi"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas copei"	"Amazon"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas indica"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas lavillai"	"Pantanal"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas mikanii"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas neuwiedi"	"Caatinga, Cerrado, Atlantic Forest, Pampa, Coastal-Marine"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas pavonina"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas sazimai"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas turgida"	"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas variegata"	"Amazon, Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dipsas"	"Dipsas ventrimaculata"	"Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Ditaxodon"	"Ditaxodon taeniatus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Teiidae"	"Dracaena"	"Dracaena guianensis"	"Amazon"
+"Squamata"	"Teiidae"	"Dracaena"	"Dracaena paraguayensis"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Drepanoides"	"Drepanoides anomalus"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Dryadosaura"	"Dryadosaura nordestina"	"Caatinga, Atlantic Forest"
+"Squamata"	"Colubridae"	"Drymarchon"	"Drymarchon corais"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Colubridae"	"Drymobius"	"Drymobius rhombifer"	"Amazon"
+"Squamata"	"Colubridae"	"Drymoluber"	"Drymoluber brazili"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Colubridae"	"Drymoluber"	"Drymoluber dichrous"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dryophylax"	"Dryophylax almae"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dryophylax"	"Dryophylax chaquensis"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Dryophylax"	"Dryophylax hypoconia"	"Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Dryophylax"	"Dryophylax nattereri"	"Caatinga, Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Dryophylax"	"Dryophylax phoenix"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Dryophylax"	"Dryophylax ramonriveroi"	"Amazon"
+"Squamata"	"Dipsadidae"	"Echinanthera"	"Echinanthera cephalomaculata"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Echinanthera"	"Echinanthera cephalostriata"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Echinanthera"	"Echinanthera cyanopleura"	"Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Echinanthera"	"Echinanthera melanostigma"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Echinanthera"	"Echinanthera undulata"	"Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Ecpleopus"	"Ecpleopus gaudichaudii"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Elapomorphus"	"Elapomorphus quinquelineatus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Elapomorphus"	"Elapomorphus wuchereri"	"Atlantic Forest"
+"Squamata"	"Hoplocercidae"	"Enyalioides"	"Enyalioides laticeps"	"Amazon"
+"Squamata"	"Hoplocercidae"	"Enyalioides"	"Enyalioides palpebralis"	"Amazon"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius bibronii"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius bilineatus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius boulengeri"	"Atlantic Forest"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius brasiliensis"	"Atlantic Forest"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius capetinga"	"Cerrado"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius catenatus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius erythroceneus"	"Caatinga"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius iheringii"	"Atlantic Forest, Pampa"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius leechii"	"Amazon, Cerrado"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius perditus"	"Atlantic Forest"
+"Squamata"	"Leiosauridae"	"Enyalius"	"Enyalius pictus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Boidae"	"Epicrates"	"Epicrates assisi"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Boidae"	"Epicrates"	"Epicrates cenchria"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Boidae"	"Epicrates"	"Epicrates crassus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Boidae"	"Epicrates"	"Epicrates maurus"	"Amazon"
+"Squamata"	"Leptotyphlopidae"	"Epictia"	"Epictia albifrons"	"Amazon, Cerrado"
+"Squamata"	"Leptotyphlopidae"	"Epictia"	"Epictia borapeliotes"	"Caatinga, Atlantic Forest"
+"Squamata"	"Leptotyphlopidae"	"Epictia"	"Epictia clinorostris"	"Cerrado"
+"Squamata"	"Leptotyphlopidae"	"Epictia"	"Epictia munoai"	"Atlantic Forest, Pampa"
+"Squamata"	"Leptotyphlopidae"	"Epictia"	"Epictia striatula"	"Amazon"
+"Squamata"	"Leptotyphlopidae"	"Epictia"	"Epictia vellardi"	"Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus aenigma"	"Amazon"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus aesculapii"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus almadensis"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus atraventer"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus breviceps"	"Amazon"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus carajasensis"	"Amazon"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus cobella"	"Amazon"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus dorsocorallinus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus frenatus"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus jaegeri"	"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus macrosomus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus maryellenae"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus miliaris"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus mossoroensis"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus oligolepis"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus poecilogyrus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus pygmaeus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus reginae"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus rochai"	"Amazon"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus semiaureus"	"Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus taeniogaster"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus trebbaui"	"Amazon"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus typhlus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Erythrolamprus"	"Erythrolamprus viridis"	"Caatinga, Cerrado, Atlantic Forest, Coastal-Marine"
+"Squamata"	"Boidae"	"Eunectes"	"Eunectes deschauenseei"	"Amazon"
+"Squamata"	"Boidae"	"Eunectes"	"Eunectes murinus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Boidae"	"Eunectes"	"Eunectes notaeus"	"Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Tropiduridae"	"Eurolophosaurus"	"Eurolophosaurus amathites"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Eurolophosaurus"	"Eurolophosaurus divaricatus"	"Caatinga, Cerrado"
+"Squamata"	"Tropiduridae"	"Eurolophosaurus"	"Eurolophosaurus nanuzae"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Eutrachelophis"	"Eutrachelophis papilio"	"Amazon"
+"Squamata"	"Mabuyidae"	"Exila"	"Exila nigropalmata"	"Amazon"
+"Squamata"	"Teiidae"	"Glaucomastix"	"Glaucomastix abaetensis"	"Atlantic Forest, Coastal-Marine"
+"Squamata"	"Teiidae"	"Glaucomastix"	"Glaucomastix cyanura"	"Caatinga"
+"Squamata"	"Teiidae"	"Glaucomastix"	"Glaucomastix itabaianensis"	"Atlantic Forest"
+"Squamata"	"Teiidae"	"Glaucomastix"	"Glaucomastix littoralis"	"Atlantic Forest"
+"Squamata"	"Teiidae"	"Glaucomastix"	"Glaucomastix venetacauda"	"Caatinga"
+"Squamata"	"Dipsadidae"	"Gomesophis"	"Gomesophis brasiliensis"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Sphaerodactylidae"	"Gonatodes"	"Gonatodes annularis"	"Amazon"
+"Squamata"	"Sphaerodactylidae"	"Gonatodes"	"Gonatodes eladioi"	"Amazon"
+"Squamata"	"Sphaerodactylidae"	"Gonatodes"	"Gonatodes hasemani"	"Amazon"
+"Squamata"	"Sphaerodactylidae"	"Gonatodes"	"Gonatodes humeralis"	"Amazon, Caatinga, Cerrado, Pantanal"
+"Squamata"	"Sphaerodactylidae"	"Gonatodes"	"Gonatodes nascimentoi"	"Amazon"
+"Squamata"	"Sphaerodactylidae"	"Gonatodes"	"Gonatodes tapajonicus"	"Amazon"
+"Squamata"	"Phyllodactylidae"	"Gymnodactylus"	"Gymnodactylus amarali"	"Amazon, Caatinga, Cerrado"
+"Squamata"	"Phyllodactylidae"	"Gymnodactylus"	"Gymnodactylus darwinii"	"Caatinga, Atlantic Forest"
+"Squamata"	"Phyllodactylidae"	"Gymnodactylus"	"Gymnodactylus geckoides"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Phyllodactylidae"	"Gymnodactylus"	"Gymnodactylus guttulatus"	"Cerrado"
+"Squamata"	"Phyllodactylidae"	"Gymnodactylus"	"Gymnodactylus vanzolinii"	"Caatinga"
+"Squamata"	"Gymnophthalmidae"	"Gymnophthalmus"	"Gymnophthalmus leucomystax"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Gymnophthalmus"	"Gymnophthalmus underwoodi"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Gymnophthalmus"	"Gymnophthalmus vanzoi"	"Amazon"
+"Squamata"	"Leptotyphlopidae"	"Habrophallos"	"Habrophallos collaris"	"Amazon"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops acangussu"	"Amazon"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops angulatus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops apiaka"	"Amazon"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops boitata"	"Pantanal"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops carinicaudus"	"Atlantic Forest, Pampa, Coastal-Marine"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops gomesi"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops hagmanni"	"Amazon"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops infrataeniatus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops leopardinus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops modestus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops nentur"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops phantasma"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops polylepis"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops tapajonicus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops trivittatus"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Helicops"	"Helicops yacu"	"Amazon"
+"Squamata"	"Gekkonidae"	"Hemidactylus"	"Hemidactylus agrius"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Gekkonidae"	"Hemidactylus"	"Hemidactylus brasilianus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Gekkonidae"	"Hemidactylus"	"Hemidactylus palaichthus"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Heterodactylus"	"Heterodactylus imbricatus"	"Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Heterodactylus"	"Heterodactylus lundii"	"Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Heterodactylus"	"Heterodactylus septentrionalis"	"Caatinga"
+"Squamata"	"Phyllodactylidae"	"Homonota"	"Homonota uruguayensis"	"Pampa"
+"Squamata"	"Hoplocercidae"	"Hoplocercus"	"Hoplocercus spinosus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Hydrodynastes"	"Hydrodynastes bicinctus"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Hydrodynastes"	"Hydrodynastes gigas"	"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Hydrops"	"Hydrops caesurus"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Hydrops"	"Hydrops martii"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Hydrops"	"Hydrops triangularis"	"Amazon, Cerrado"
+"Squamata"	"Iguanidae"	"Iguana"	"Iguana iguana"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Imantodes"	"Imantodes cenchoa"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Imantodes"	"Imantodes lentiferus"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Iphisa"	"Iphisa elegans"	"Amazon"
+"Squamata"	"Teiidae"	"Kentropyx"	"Kentropyx altamazonica"	"Amazon"
+"Squamata"	"Teiidae"	"Kentropyx"	"Kentropyx calcarata"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Teiidae"	"Kentropyx"	"Kentropyx paulensis"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Teiidae"	"Kentropyx"	"Kentropyx pelviceps"	"Amazon"
+"Squamata"	"Teiidae"	"Kentropyx"	"Kentropyx striata"	"Amazon"
+"Squamata"	"Teiidae"	"Kentropyx"	"Kentropyx vanzoi"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Teiidae"	"Kentropyx"	"Kentropyx viridistriga"	"Pantanal"
+"Squamata"	"Viperidae"	"Lachesis"	"Lachesis muta"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Sphaerodactylidae"	"Lepidoblepharis"	"Lepidoblepharis heyerorum"	"Amazon"
+"Squamata"	"Sphaerodactylidae"	"Lepidoblepharis"	"Lepidoblepharis hoogmoedi"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Leposoma"	"Leposoma annectans"	"Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Leposoma"	"Leposoma baturitensis"	"Caatinga, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Leposoma"	"Leposoma nanodactylus"	"Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Leposoma"	"Leposoma puk"	"Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Leposoma"	"Leposoma scincoides"	"Caatinga, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Leposoma"	"Leposoma sinepollex"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon cerradensis"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon infraorbitale"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon kisteumacheri"	"Caatinga, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon maximus"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon microcephalus"	"Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon mineiro"	"Cerrado"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon octostegum"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon polystegum"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon scutigerum"	"Atlantic Forest"
+"Squamata"	"Amphisbaenidae"	"Leposternon"	"Leposternon wuchereri"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Leptodeira"	"Leptodeira annulata"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Leptodeira"	"Leptodeira ashmeadii"	"Amazon"
+"Squamata"	"Dipsadidae"	"Leptodeira"	"Leptodeira pulchriceps"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Leptodeira"	"Leptodeira tarairiu"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Elapidae"	"Leptomicrurus"	"Leptomicrurus collaris"	"Amazon"
+"Squamata"	"Elapidae"	"Leptomicrurus"	"Leptomicrurus narduccii"	"Amazon"
+"Squamata"	"Elapidae"	"Leptomicrurus"	"Leptomicrurus scutiventris"	"Amazon"
+"Squamata"	"Colubridae"	"Leptophis"	"Leptophis ahaetulla"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Colubridae"	"Leptophis"	"Leptophis dibernardoi"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Colubridae"	"Leptophis"	"Leptophis liocercus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Colubridae"	"Leptophis"	"Leptophis marginatus"	"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Colubridae"	"Leptophis"	"Leptophis nigromarginatus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Lioheterophis"	"Lioheterophis iheringi"	"Caatinga"
+"Squamata"	"Liolaemidae"	"Liolaemus"	"Liolaemus arambarensis"	"Pampa"
+"Squamata"	"Liolaemidae"	"Liolaemus"	"Liolaemus lutzae"	"Atlantic Forest"
+"Squamata"	"Liolaemidae"	"Liolaemus"	"Liolaemus occipitalis"	"Atlantic Forest, Pampa"
+"Squamata"	"Anomalepididae"	"Liotyphlops"	"Liotyphlops caissara"	"Atlantic Forest"
+"Squamata"	"Anomalepididae"	"Liotyphlops"	"Liotyphlops schubarti"	"Atlantic Forest"
+"Squamata"	"Anomalepididae"	"Liotyphlops"	"Liotyphlops taylori"	"Cerrado"
+"Squamata"	"Anomalepididae"	"Liotyphlops"	"Liotyphlops ternetzii"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Anomalepididae"	"Liotyphlops"	"Liotyphlops ternetzii"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Anomalepididae"	"Liotyphlops"	"Liotyphlops trefauti"	"Caatinga, Atlantic Forest"
+"Squamata"	"Anomalepididae"	"Liotyphlops"	"Liotyphlops wilderi"	"Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Loxopholis"	"Loxopholis ferreirai"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Loxopholis"	"Loxopholis guianense"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Loxopholis"	"Loxopholis osvaldoi"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Loxopholis"	"Loxopholis percarinatum"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Loxopholis"	"Loxopholis snethlageae"	"Amazon"
+"Squamata"	"Gekkonidae"	"Lygodactylus"	"Lygodactylus klugei"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Gekkonidae"	"Lygodactylus"	"Lygodactylus wetzeli"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Lygophis"	"Lygophis anomalus"	"Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Lygophis"	"Lygophis dilepis"	"Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Lygophis"	"Lygophis flavifrenatus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Lygophis"	"Lygophis lineatus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Lygophis"	"Lygophis meridionalis"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Lygophis"	"Lygophis paucidens"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Mabuyidae"	"Mabuya"	"Mabuya altamazonica"	"Amazon"
+"Squamata"	"Mabuyidae"	"Mabuya"	"Mabuya bistriata"	"Amazon"
+"Squamata"	"Mabuyidae"	"Manciola"	"Manciola guaporicola"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Gymnophthalmidae"	"Marinussaurus"	"Marinussaurus curupira"	"Amazon"
+"Squamata"	"Colubridae"	"Mastigodryas"	"Mastigodryas boddaerti"	"Amazon, Caatinga, Cerrado, Pantanal"
+"Squamata"	"Colubridae"	"Mastigodryas"	"Mastigodryas moratoi"	"Amazon"
+"Squamata"	"Colubridae"	"Mastigodryas"	"Mastigodryas pleei"	"Amazon"
+"Squamata"	"Amphisbaenidae"	"Mesobaena"	"Mesobaena rhachicephala"	"Amazon"
+"Squamata"	"Dipsadidae"	"Mesotes"	"Mesotes rutilus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Mesotes"	"Mesotes strigatus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Gymnophthalmidae"	"Micrablepharus"	"Micrablepharus atticolus"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Micrablepharus"	"Micrablepharus maximiliani"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus albicinctus"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus altirostris"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus annellatus"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus averyi"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus boicora"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus brasiliensis"	"Caatinga, Cerrado"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus corallinus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus decoratus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus diana"	"Amazon, Cerrado"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus diutius"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus filiformis"	"Amazon, Cerrado"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus frontalis"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus hemprichii"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus ibiboboca"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus isozonus"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus langsdorffi"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus lemniscatus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus mipartitus"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus nattereri"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus pacaraimae"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus paraensis"	"Amazon, Cerrado"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus potyguara"	"Atlantic Forest"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus psyches"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus putumayensis"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus pyrrhocryptus"	"Pantanal"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus remotus"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus silviae"	"Atlantic Forest, Pampa"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus spixii"	"Amazon, Cerrado"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus surinamensis"	"Amazon, Cerrado"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus tikuna"	"Amazon"
+"Squamata"	"Elapidae"	"Micrurus"	"Micrurus tricolor"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Mussurana"	"Mussurana bicolor"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Mussurana"	"Mussurana montana"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Mussurana"	"Mussurana quimi"	"Caatinga, Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Gymnophthalmidae"	"Neusticurus"	"Neusticurus arekuna"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Neusticurus"	"Neusticurus bicarinatus"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Neusticurus"	"Neusticurus medemi"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Neusticurus"	"Neusticurus racenisi"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Neusticurus"	"Neusticurus surinamensis"	"Amazon"
+"Squamata"	"Dipsadidae"	"Ninia"	"Ninia hudsoni"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Nothobachia"	"Nothobachia ablephara"	"Caatinga, Cerrado"
+"Squamata"	"Mabuyidae"	"Notomabuya"	"Notomabuya frenata"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Diploglossidae"	"Ophiodes"	"Ophiodes enso"	"Pampa"
+"Squamata"	"Diploglossidae"	"Ophiodes"	"Ophiodes fragilis"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Diploglossidae"	"Ophiodes"	"Ophiodes striatus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Colubridae"	"Oxybelis"	"Oxybelis aeneus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Colubridae"	"Oxybelis"	"Oxybelis fulgidus"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus clathratus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus formosus"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus guibei"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus melanogenys"	"Amazon, Caatinga, Cerrado"
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus occipitalis"	""
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus petolarius"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus rhombifer"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus trigeminus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Oxyrhopus"	"Oxyrhopus vanidicus"	"Amazon"
+"Squamata"	"Colubridae"	"Palusophis"	"Palusophis bifossatus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Mabuyidae"	"Panopa"	"Panopa carvalhoi"	"Amazon"
+"Squamata"	"Dipsadidae"	"Paraphimophis"	"Paraphimophis rusticus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris concolor"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris labiomaculatus"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris lativittatus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris lemniscatus"	"Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris matogrossensis"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris mertensi"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris multipunctatus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris nasutus"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris reticulatus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Phalotris"	"Phalotris tricolor"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas aestiva"	"Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas agassizii"	"Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas arnaldoi"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas livida"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas mattogrossensis"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas nattereri"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas olfersii"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas patagoniensis"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Philodryas"	"Philodryas psammophidea"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Phimophis"	"Phimophis guerini"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Phimophis"	"Phimophis guianensis"	"Amazon"
+"Squamata"	"Colubridae"	"Phrynonax"	"Phrynonax sexcarinatus"	"Amazon, Cerrado"
+"Squamata"	"Phyllodactylidae"	"Phyllopezus"	"Phyllopezus lutzae"	"Atlantic Forest"
+"Squamata"	"Phyllodactylidae"	"Phyllopezus"	"Phyllopezus periosus"	"Caatinga, Atlantic Forest"
+"Squamata"	"Phyllodactylidae"	"Phyllopezus"	"Phyllopezus pollicaris"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Phyllodactylidae"	"Phyllopezus"	"Phyllopezus przewalskii"	"Cerrado, Pantanal"
+"Squamata"	"Gymnophthalmidae"	"Placosoma"	"Placosoma cipoense"	"Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Placosoma"	"Placosoma cordylinum"	"Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Placosoma"	"Placosoma glabellum"	"Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Placosoma"	"Placosoma limaverdorum"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Plica"	"Plica plica"	"Amazon, Pantanal"
+"Squamata"	"Tropiduridae"	"Plica"	"Plica umbra"	"Amazon, Cerrado"
+"Squamata"	"Polychrotidae"	"Polychrus"	"Polychrus acutirostris"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Polychrotidae"	"Polychrus"	"Polychrus liogaster"	"Amazon, Cerrado"
+"Squamata"	"Polychrotidae"	"Polychrus"	"Polychrus marmoratus"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Potamites"	"Potamites ecpleopus"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Potamites"	"Potamites juruazensis"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Procellosaurinus"	"Procellosaurinus erythrocercus"	"Caatinga, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Procellosaurinus"	"Procellosaurinus tetradactylus"	"Caatinga"
+"Squamata"	"Dipsadidae"	"Pseudoboa"	"Pseudoboa coronata"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Pseudoboa"	"Pseudoboa haasi"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Pseudoboa"	"Pseudoboa martinsi"	"Amazon"
+"Squamata"	"Dipsadidae"	"Pseudoboa"	"Pseudoboa neuwiedii"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Pseudoboa"	"Pseudoboa nigra"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Pseudoboa"	"Pseudoboa serrana"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Pseudoeryx"	"Pseudoeryx plicatilis"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Sphaerodactylidae"	"Pseudogonatodes"	"Pseudogonatodes gasconi"	"Amazon"
+"Squamata"	"Sphaerodactylidae"	"Pseudogonatodes"	"Pseudogonatodes guianensis"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Psilops"	"Psilops mucugensis"	"Caatinga"
+"Squamata"	"Gymnophthalmidae"	"Psilops"	"Psilops paeminosus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Psilops"	"Psilops seductus"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Psomophis"	"Psomophis genimaculatus"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Psomophis"	"Psomophis joberti"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Coastal-Marine"
+"Squamata"	"Dipsadidae"	"Psomophis"	"Psomophis obtusus"	"Pampa"
+"Squamata"	"Mabuyidae"	"Psychosaura"	"Psychosaura agmosticha"	"Caatinga, Atlantic Forest"
+"Squamata"	"Mabuyidae"	"Psychosaura"	"Psychosaura macrorhyncha"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Ptychophis"	"Ptychophis flavovirgatus"	"Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Rhachidelus"	"Rhachidelus brazili"	"Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Rhachisaurus"	"Rhachisaurus brachylepis"	"Cerrado, Atlantic Forest"
+"Squamata"	"Colubridae"	"Rhinobothryum"	"Rhinobothryum lentiginosum"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Riolama"	"Riolama grandis"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Riolama"	"Riolama stellata"	"Amazon"
+"Squamata"	"Dipsadidae"	"Rodriguesophis"	"Rodriguesophis chui"	"Caatinga"
+"Squamata"	"Dipsadidae"	"Rodriguesophis"	"Rodriguesophis iglesiasi"	"Caatinga, Cerrado"
+"Squamata"	"Dipsadidae"	"Rodriguesophis"	"Rodriguesophis scriptorcibatus"	"Caatinga, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Rondonops"	"Rondonops biscutatus"	"Amazon, Cerrado"
+"Squamata"	"Gymnophthalmidae"	"Rondonops"	"Rondonops xanthomystax"	"Amazon"
+"Squamata"	"Teiidae"	"Salvator"	"Salvator duseni"	"Cerrado, Atlantic Forest"
+"Squamata"	"Teiidae"	"Salvator"	"Salvator merianae"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Gymnophthalmidae"	"Scriptosaura"	"Scriptosaura catimbau"	"Caatinga"
+"Squamata"	"Leptotyphlopidae"	"Siagonodon"	"Siagonodon cupinensis"	"Amazon, Cerrado"
+"Squamata"	"Leptotyphlopidae"	"Siagonodon"	"Siagonodon septemstriatus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Sibon"	"Sibon nebulatus"	"Amazon, Caatinga, Atlantic Forest"
+"Squamata"	"Colubridae"	"Simophis"	"Simophis rhinostoma"	"Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Dipsadidae"	"Siphlophis"	"Siphlophis cervinus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Siphlophis"	"Siphlophis compressus"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Siphlophis"	"Siphlophis leucocephalus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Siphlophis"	"Siphlophis longicaudatus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Siphlophis"	"Siphlophis pulcher"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Siphlophis"	"Siphlophis worontzowi"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Sordellina"	"Sordellina punctata"	"Atlantic Forest"
+"Squamata"	"Colubridae"	"Spilotes"	"Spilotes pullatus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Colubridae"	"Spilotes"	"Spilotes sulphureus"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus albolineatus"	"Amazon, Cerrado"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus azureus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus caducus"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus canastra"	"Cerrado"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus dumerilii"	"Amazon, Cerrado"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus fimbriatus"	"Amazon"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus quinarius"	"Cerrado"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus roseiventris"	"Amazon"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus sinesaccus"	"Cerrado"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus squarrosus"	"Caatinga, Cerrado"
+"Squamata"	"Tropiduridae"	"Stenocercus"	"Stenocercus tricristatus"	"Desconhecido"
+"Squamata"	"Gymnophthalmidae"	"Stenolepis"	"Stenolepis ridleyi"	"Caatinga, Atlantic Forest"
+"Squamata"	"Tropiduridae"	"Strobilurus"	"Strobilurus torquatus"	"Caatinga, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Tachymenis"	"Tachymenis ocellata"	"Pampa"
+"Squamata"	"Dipsadidae"	"Taeniophallus"	"Taeniophallus brevirostris"	"Amazon"
+"Squamata"	"Dipsadidae"	"Taeniophallus"	"Taeniophallus nicagus"	"Amazon"
+"Squamata"	"Colubridae"	"Tantilla"	"Tantilla boipiranga"	"Cerrado, Atlantic Forest"
+"Squamata"	"Colubridae"	"Tantilla"	"Tantilla melanocephala"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Teiidae"	"Teius"	"Teius oculatus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Teiidae"	"Teius"	"Teius teyou"	"Pantanal"
+"Squamata"	"Dipsadidae"	"Thamnodynastes"	"Thamnodynastes longicaudus"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Thamnodynastes"	"Thamnodynastes pallidus"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Thamnodynastes"	"Thamnodynastes sertanejo"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Thamnodynastes"	"Thamnodynastes silvai"	"Amazon"
+"Squamata"	"Phyllodactylidae"	"Thecadactylus"	"Thecadactylus rapicauda"	"Amazon, Cerrado"
+"Squamata"	"Phyllodactylidae"	"Thecadactylus"	"Thecadactylus solimoensis"	"Amazon"
+"Squamata"	"Dipsadidae"	"Tomodon"	"Tomodon dorsatus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Mabuyidae"	"Trachylepis"	"Trachylepis atlantica"	"Atlantic Forest, Coastal-Marine"
+"Squamata"	"Gymnophthalmidae"	"Tretioscincus"	"Tretioscincus agilis"	"Amazon"
+"Squamata"	"Gymnophthalmidae"	"Tretioscincus"	"Tretioscincus oriximinensis"	"Amazon"
+"Squamata"	"Leptotyphlopidae"	"Trilepida"	"Trilepida acutirostris"	"Cerrado"
+"Squamata"	"Leptotyphlopidae"	"Trilepida"	"Trilepida brasiliensis"	"Caatinga, Cerrado, Pantanal"
+"Squamata"	"Leptotyphlopidae"	"Trilepida"	"Trilepida dimidiata"	"Amazon"
+"Squamata"	"Leptotyphlopidae"	"Trilepida"	"Trilepida fuliginosa"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Leptotyphlopidae"	"Trilepida"	"Trilepida jani"	"Cerrado, Atlantic Forest"
+"Squamata"	"Leptotyphlopidae"	"Trilepida"	"Trilepida koppesi"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Leptotyphlopidae"	"Trilepida"	"Trilepida macrolepis"	"Amazon, Cerrado"
+"Squamata"	"Leptotyphlopidae"	"Trilepida"	"Trilepida salgueiroi"	"Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Tropidodryas"	"Tropidodryas serra"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Tropidodryas"	"Tropidodryas striaticeps"	"Caatinga, Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Tropidophiidae"	"Tropidophis"	"Tropidophis grapiuna"	"Atlantic Forest"
+"Squamata"	"Tropidophiidae"	"Tropidophis"	"Tropidophis paucisquamis"	"Atlantic Forest"
+"Squamata"	"Tropidophiidae"	"Tropidophis"	"Tropidophis preciosus"	"Cerrado, Atlantic Forest"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus callathelys"	"Amazon"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus catalanensis"	"Atlantic Forest, Pampa"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus chromatops"	"Amazon"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus cocorobensis"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus erythrocephalus"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus etheridgei"	"Caatinga, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus helenae"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus hispidus"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus hygomi"	"Atlantic Forest, Coastal-Marine"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus imbituba"	"Coastal-Marine"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus insulanus"	"Amazon, Cerrado"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus itambere"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus jaguaribanus"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus lagunablanca"	"Amazon, Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus montanus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus mucujensis"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus oreadicus"	"Amazon, Caatinga, Cerrado, Pantanal"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus pinima"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus psammonastes"	"Caatinga, Cerrado"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus semitaeniatus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus sertanejo"	"Caatinga"
+"Squamata"	"Tropiduridae"	"Tropidurus"	"Tropidurus torquatus"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal, Coastal-Marine"
+"Squamata"	"Teiidae"	"Tupinambis"	"Tupinambis cryptus"	"Amazon"
+"Squamata"	"Teiidae"	"Tupinambis"	"Tupinambis cuzcoensis"	"Amazon"
+"Squamata"	"Teiidae"	"Tupinambis"	"Tupinambis longilineus"	"Amazon"
+"Squamata"	"Teiidae"	"Tupinambis"	"Tupinambis matipu"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Teiidae"	"Tupinambis"	"Tupinambis palustris"	"Atlantic Forest"
+"Squamata"	"Teiidae"	"Tupinambis"	"Tupinambis quadrilineatus"	"Amazon, Cerrado, Pantanal"
+"Squamata"	"Teiidae"	"Tupinambis"	"Tupinambis teguixin"	"Amazon, Caatinga, Cerrado"
+"Squamata"	"Anomalepididae"	"Typhlophis"	"Typhlophis squamosus"	"Amazon"
+"Squamata"	"Tropiduridae"	"Uracentron"	"Uracentron azureum"	"Amazon"
+"Squamata"	"Tropiduridae"	"Uracentron"	"Uracentron flaviceps"	"Amazon"
+"Squamata"	"Tropiduridae"	"Uranoscodon"	"Uranoscodon superciliosus"	"Amazon, Cerrado"
+"Squamata"	"Leiosauridae"	"Urostrophus"	"Urostrophus grilli"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Leiosauridae"	"Urostrophus"	"Urostrophus longicauda"	"Atlantic Forest"
+"Squamata"	"Leiosauridae"	"Urostrophus"	"Urostrophus undulatus"	"Pampa"
+"Squamata"	"Leiosauridae"	"Anisolepis"	"Urostrophus vautieri"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Gymnophthalmidae"	"Vanzosaura"	"Vanzosaura multiscutata"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Gymnophthalmidae"	"Vanzosaura"	"Vanzosaura rubricauda"	"Cerrado, Atlantic Forest, Pantanal"
+"Squamata"	"Gymnophthalmidae"	"Vanzosaura"	"Vanzosaura savanicola"	"Cerrado"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon dorbignyi"	"Atlantic Forest, Pampa, Coastal-Marine"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon guentheri"	"Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon histricus"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon matogrossensis"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon merremii"	"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon nattereri"	"Amazon, Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon neuwiedii"	"Cerrado, Atlantic Forest, Pampa"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon pulcher"	"Pantanal"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon rabdocephalus"	"Amazon, Cerrado, Atlantic Forest, Pantanal, Coastal-Marine"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon severus"	"Amazon, Cerrado"
+"Squamata"	"Dipsadidae"	"Xenodon"	"Xenodon werneri"	"Amazon"
+"Squamata"	"Dipsadidae"	"Xenopholis"	"Xenopholis scalaris"	"Amazon, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Xenopholis"	"Xenopholis undulatus"	"Caatinga, Cerrado, Atlantic Forest"
+"Squamata"	"Dipsadidae"	"Xenopholis"	"Xenopholis werdingorum"	"Cerrado, Pantanal"
+"Squamata"	"Dipsadidae"	"Xenoxybelis"	"Xenoxybelis argenteus"	"Amazon"
+"Squamata"	"Dipsadidae"	"Xenoxybelis"	"Xenoxybelis boulengeri"	"Amazon"
+"Squamata"	"Dipsadidae"	"Zonateres"	"Zonateres lanei"	"Amazon, Cerrado, Pantanal"

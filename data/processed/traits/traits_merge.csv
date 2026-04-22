@@ -1,0 +1,797 @@
+species,family,genus,activity,limbs,reproduction,habitat,biomes_salve,major_biome_gard,Seasonality.Precipitation..coefficient.of.variation...100.
+Acratosaura mentalis,Gymnophthalmidae,Acratosaura,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,34.24
+Acratosaura spinosa,Gymnophthalmidae,Acratosaura,NA,4 well developed limbs,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,26.2
+Adelphostigma occipitalis,Dipsadidae,Adelphostigma,Nocturnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Adelphostigma quadriocellata,Dipsadidae,Adelphostigma,NA,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.6
+Alexandresaurus camacan,Gymnophthalmidae,Alexandresaurus,NA,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,20.77
+Alopoglossus amazonius,Alopoglossidae,Alopoglossus,NA,4 well developed limbs,NA,NA,Amazon,NA,NA
+Alopoglossus angulatus,Alopoglossidae,Alopoglossus,Diurnal,4 well developed limbs,oviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.47
+Alopoglossus atriventris,Alopoglossidae,Alopoglossus,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.09
+Alopoglossus avilapiresae,Alopoglossidae,Alopoglossus,NA,4 well developed limbs,NA,NA,Amazon,NA,NA
+Alopoglossus brevifrontalis,Alopoglossidae,Alopoglossus,Diurnal,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,14.09
+Alopoglossus buckleyi,Alopoglossidae,Alopoglossus,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,13.05
+Alopoglossus collii,Alopoglossidae,Alopoglossus,NA,4 well developed limbs,NA,NA,Amazon,NA,NA
+Alopoglossus meloi,Alopoglossidae,Alopoglossus,NA,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,13.15
+Alopoglossus theodorusi,Alopoglossidae,Alopoglossus,NA,4 well developed limbs,NA,NA,Amazon,NA,NA
+Amapasaurus tetradactylus,Gymnophthalmidae,Amapasaurus,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,19.83
+Ameiva ameiva,Teiidae,Ameiva,Diurnal,4 well developed limbs,oviparous,Forest/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,17.14
+Ameiva jacuba,Teiidae,Ameiva,NA,4 well developed limbs,oviparous,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",12.98
+Ameiva parecis,Teiidae,Ameiva,Diurnal,4 well developed limbs,oviparous,Grassland,"Amazon, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",11.75
+Ameivula cipoensis,Teiidae,Ameivula,Diurnal,4 well developed limbs,oviparous,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",22.85
+Ameivula confusioniba,Teiidae,Ameivula,Diurnal,4 well developed limbs,oviparous,Grassland/Savanna,"Caatinga, Cerrado",Deserts & Xeric Shrublands,28.08
+Ameivula jalapensis,Teiidae,Ameivula,Diurnal,4 well developed limbs,oviparous,Savanna/Shrubland,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",19.12
+Ameivula mumbuca,Teiidae,Ameivula,Diurnal,4 well developed limbs,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",18.6
+Ameivula nativo,Teiidae,Ameivula,NA,4 well developed limbs,oviparous,Shrubland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,21.34
+Ameivula nigrigula,Teiidae,Ameivula,Diurnal,4 well developed limbs,oviparous,Grassland,"Caatinga, Cerrado",Deserts & Xeric Shrublands,35.78
+Ameivula ocellifera,Teiidae,Ameivula,Diurnal,4 well developed limbs,oviparous,Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,18.76
+Ameivula pyrrhogularis,Teiidae,Ameivula,Diurnal,4 well developed limbs,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,38.92
+Ameivula xacriaba,Teiidae,Ameivula,NA,4 well developed limbs,oviparous,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",25.79
+Amerotyphlops amoipira,Typhlopidae,Amerotyphlops,Nocturnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amerotyphlops arenensis,Typhlopidae,Amerotyphlops,Nocturnal,limbless,oviparous,Desert/Rocky,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amerotyphlops brongersmianus,Typhlopidae,Amerotyphlops,Nocturnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,NA
+Amerotyphlops minuisquamus,Typhlopidae,Amerotyphlops,Nocturnal,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Amerotyphlops paucisquamus,Typhlopidae,Amerotyphlops,NA,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Amerotyphlops reticulatus,Typhlopidae,Amerotyphlops,NA,limbless,oviparous,Forest/Grassland/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,NA
+Amerotyphlops yonenagae,Typhlopidae,Amerotyphlops,NA,limbless,oviparous,Forest,Caatinga,Deserts & Xeric Shrublands,NA
+Amnesteophis melanauchen,Dipsadidae,Amnesteophis,NA,limbless,viviparous,NA,,Tropical & Subtropical Moist Broadleaf Forests,NA
+Amnisiophis amoenus,Dipsadidae,Amnisiophis ,NA,limbless,oviparous,NA,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Amphisbaena absaberi,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena acangaoba,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Caatinga,NA,NA
+Amphisbaena acrobeles,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena alba,Amphisbaenidae,Amphisbaena,Cathemeral,limbless,oviparous,Forest/Grassland/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,17.37
+Amphisbaena anaemariae,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",17.27
+Amphisbaena anomala,Amphisbaenidae,Amphisbaena,Diurnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,38.92
+Amphisbaena arda,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest,Cerrado,Tropical & Subtropical Dry Broadleaf Forests,NA
+Amphisbaena arenaria,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Shrubland,Caatinga,Deserts & Xeric Shrublands,NA
+Amphisbaena arenicola,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Atlantic Forest,NA,NA
+Amphisbaena bahiana,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amphisbaena bedai,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena bilabialata,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena brasiliana,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,12.55
+Amphisbaena brevis,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena caetitensis,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Caatinga,Tropical & Subtropical Dry Broadleaf Forests,NA
+Amphisbaena caiari,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,9.8
+Amphisbaena camura,Amphisbaenidae,Amphisbaena,Nocturnal,limbless,oviparous,Forest/Savanna,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",20.34
+Amphisbaena carli,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena carvalhoi,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Shrubland,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amphisbaena carvalhoi,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amphisbaena carvalhoi,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Shrubland,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amphisbaena carvalhoi,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amphisbaena crisae,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Cerrado,Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena cuiabana,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Savanna,"Amazon, Cerrado",Tropical & Subtropical Dry Broadleaf Forests,14.11
+Amphisbaena cunhai,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Forest/Grassland,Amazon,Tropical & Subtropical Moist Broadleaf Forests,9.95
+Amphisbaena darwinii,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,NA,"Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",21.7
+Amphisbaena dubia,Amphisbaenidae,Amphisbaena,Nocturnal,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,17.88
+Amphisbaena filiformis,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena frontalis,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest/Shrubland,"Amazon, Caatinga, Cerrado",Deserts & Xeric Shrublands,NA
+Amphisbaena fuliginosa,Amphisbaenidae,Amphisbaena,Nocturnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,15.9
+Amphisbaena hastata,Amphisbaenidae,Amphisbaena,Diurnal,limbless,oviparous,Savanna,"Caatinga, Cerrado",Deserts & Xeric Shrublands,41.61
+Amphisbaena heathi,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Savanna/Shrubland,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,42.97
+Amphisbaena hiata,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest/Savanna,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena hogei,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena hoogmoedi,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena ignatiana,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Forest,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,43.96
+Amphisbaena kingii,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Grassland/Savanna,"Atlantic Forest, Pampa","Temperate Grasslands, Savannas & Shrublands",23.6
+Amphisbaena kiriri,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Caatinga,Deserts & Xeric Shrublands,NA
+Amphisbaena kraoh,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",17.46
+Amphisbaena leeseri,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",18.2
+Amphisbaena leucocephala,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena littoralis,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Shrubland,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amphisbaena longinqua,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Caatinga,NA,NA
+Amphisbaena maranhensis,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena mebengokre,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena mertensii,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",19.36
+Amphisbaena metallurga,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena miringoera,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,"Amazon, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena mitchelli,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena mongoyo,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Atlantic Forest,NA,NA
+Amphisbaena munoai,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Grassland,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",21.69
+Amphisbaena nana,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,"Atlantic Forest, Pampa",NA,NA
+Amphisbaena neglecta,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena nigricauda,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Shrubland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,24.39
+Amphisbaena persephone,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena pretrei,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna/Shrubland,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amphisbaena prunicolor,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Forest/Grassland/Savanna,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena ridleyi,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,"Atlantic Forest, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena roberti,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",18.48
+Amphisbaena sanctaeritae,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena saxosa,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",16.26
+Amphisbaena silvestrii,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Forest/Savanna,"Amazon, Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",14.98
+Amphisbaena slevini,Amphisbaenidae,Amphisbaena,Nocturnal,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,13.91
+Amphisbaena steindachneri,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Dry Broadleaf Forests,NA
+Amphisbaena supernumeraria,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Shrubland,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Amphisbaena talisiae,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Amphisbaena tiaraju,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Atlantic Forest,NA,NA
+Amphisbaena tragorrhectes,Amphisbaenidae,Amphisbaena,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Amphisbaena uroxena,Amphisbaenidae,Amphisbaena,NA,limbless,NA,Savanna,Caatinga,Deserts & Xeric Shrublands,NA
+Amphisbaena vanzolinii,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,21.43
+Amphisbaena vermicularis,Amphisbaenidae,Amphisbaena,NA,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",25.88
+Anilius scytale,Aniliidae,Anilius,Nocturnal,limbless,ovoviviparous,Forest/Savanna/Wetlands,"Amazon, Caatinga, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Anolis auratus,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Grassland/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,16.26
+Anolis bombiceps,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.65
+Anolis brasiliensis,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",16.23
+Anolis chrysolepis,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,14.2
+Anolis dissimilis,Dactyloidae,Anolis,NA,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.43
+Anolis fuscoauratus,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,15.63
+Anolis meridionalis,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",16.35
+Anolis nasofrontalis,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,23.85
+Anolis neglectus,Dactyloidae,Anolis,NA,4 well developed limbs,NA,NA,Atlantic Forest,NA,NA
+Anolis ortonii,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,13.11
+Anolis phyllorhinus,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,9.95
+Anolis planiceps,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,15.48
+Anolis pseudotigrinus,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,28.25
+Anolis punctatus,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,13.92
+Anolis scypheus,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.38
+Anolis sericeus,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,,Tropical & Subtropical Moist Broadleaf Forests,19
+Anolis tandai,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.53
+Anolis trachyderma,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.63
+Anolis transversalis,Dactyloidae,Anolis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.16
+Anotosaura collaris,Gymnophthalmidae,Anotosaura,Diurnal,4 well developed limbs,oviparous,Forest,Caatinga,Deserts & Xeric Shrublands,33.9
+Anotosaura vanzolinia,Gymnophthalmidae,Anotosaura,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,45.32
+Apostolepis adhara,Dipsadidae,Apostolepis,Diurnal,limbless,NA,Grassland/Savanna/Shrubland,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Apostolepis albicollaris,Dipsadidae,Apostolepis,NA,limbless,oviparous,Forest,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Apostolepis ambiniger,Dipsadidae,Apostolepis,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis arenaria,Dipsadidae,Apostolepis,NA,limbless,oviparous,Shrubland,Caatinga,Tropical & Subtropical Moist Broadleaf Forests,0.4
+Apostolepis assimilis,Dipsadidae,Apostolepis,NA,limbless,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis borellii,Dipsadidae,Apostolepis,NA,limbless,NA,Forest,Pantanal,Flooded Grassleands & Savannas,NA
+Apostolepis cearensis,Dipsadidae,Apostolepis,NA,limbless,oviparous,Forest/Shrubland,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,0.4
+Apostolepis christineae,Dipsadidae,Apostolepis,NA,limbless,oviparous,Savanna,"Amazon, Cerrado",Tropical & Subtropical Dry Broadleaf Forests,0.3
+Apostolepis dimidiata,Dipsadidae,Apostolepis,Diurnal,limbless,oviparous,Savanna,"Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Apostolepis flavotorquata,Dipsadidae,Apostolepis,Nocturnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis gaboi,Dipsadidae,Apostolepis,NA,limbless,oviparous,Shrubland,"Caatinga, Cerrado",Tropical & Subtropical Dry Broadleaf Forests,0.3
+Apostolepis goiasensis,Dipsadidae,Apostolepis,Nocturnal,limbless,oviparous,Forest/Savanna/Shrubland,"Amazon, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis intermedia,Dipsadidae,Apostolepis,Nocturnal,limbless,oviparous,Savanna,"Amazon, Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis kikoi,Dipsadidae,Apostolepis,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Apostolepis lineata,Dipsadidae,Apostolepis,Diurnal,limbless,oviparous,Forest/Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Apostolepis longicaudata,Dipsadidae,Apostolepis,Diurnal,limbless,oviparous,Savanna,"Amazon, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis nelsonjorgei,Dipsadidae,Apostolepis,Diurnal,limbless,oviparous,Savanna,"Amazon, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis nigrolineata,Dipsadidae,Apostolepis,Diurnal,limbless,oviparous,Grassland/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Apostolepis nigroterminata,Dipsadidae,Apostolepis,Diurnal,limbless,oviparous,Forest,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Apostolepis phillipsae,Dipsadidae,Apostolepis,Diurnal,limbless,oviparous,Forest,Amazon,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Apostolepis polylepis,Dipsadidae,Apostolepis,Diurnal,limbless,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis quinquelineata,Dipsadidae,Apostolepis,NA,NA,NA,NA,Amazon,NA,NA
+Apostolepis quirogai,Dipsadidae,Apostolepis,NA,limbless,oviparous,Forest/Savanna,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Apostolepis sanctaeritae,Dipsadidae,Apostolepis,NA,limbless,oviparous,Forest/Shrubland,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis serrana,Dipsadidae,Apostolepis,NA,limbless,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis striata,Dipsadidae,Apostolepis,Nocturnal,limbless,oviparous,Savanna,Amazon,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Apostolepis thalesdelemai,Dipsadidae,Apostolepis,NA,limbless,NA,Forest,Caatinga,Tropical & Subtropical Moist Broadleaf Forests,NA
+Apostolepis vittata,Dipsadidae,Apostolepis,Nocturnal,limbless,oviparous,Savanna,Cerrado,Tropical & Subtropical Dry Broadleaf Forests,0.3
+Arthrosaura kockii,Gymnophthalmidae,Arthrosaura,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,17.91
+Arthrosaura reticulata,Gymnophthalmidae,Arthrosaura,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,12.94
+Arthrosaura versteegii,Gymnophthalmidae,Arthrosaura,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,18.61
+Aspronema dorsivittatum,Mabuyidae,Aspronema,Diurnal,4 well developed limbs,viviparous,Forest/Grassland/Savanna/Shrubland,"Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",20.2
+Atractus aboiporu,Dipsadidae,Atractus,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Atractus akerios,Dipsadidae,Atractus,NA,limbless,NA,NA,Amazon,NA,NA
+Atractus albuquerquei,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Savanna,"Amazon, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Atractus alphonsehogei,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Atractus altagratiae,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus badius,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Atractus boimirim,Dipsadidae,Atractus,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Atractus caete,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Atractus caxiuana,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Atractus collaris,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Atractus dapsilis,Dipsadidae,Atractus,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Atractus edioi,Dipsadidae,Atractus,NA,limbless,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Atractus elaps,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus emmeli,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus flammigerus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus francoi,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus guentheri,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Atractus hoogmoedi,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.7
+Atractus insipidus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus latifrons,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus maculatus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Atlantic Forest,Deserts & Xeric Shrublands,0.2
+Atractus major,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Grassland/Shrubland,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus natans,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus nawa,Dipsadidae,Atractus,NA,limbless,NA,NA,Amazon,NA,NA
+Atractus pantostictus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Savanna,"Amazon, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Atractus paraguayensis,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Savanna,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Atractus poeppigi,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus potschi,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Shrubland,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,0.2
+Atractus reticulatus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Grassland/Savanna,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus riveroi,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.7
+Atractus ronnie,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Caatinga,Deserts & Xeric Shrublands,0.9
+Atractus serranus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus snethlageae,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Atractus spinalis,Dipsadidae,Atractus,NA,limbless,oviparous,Rocky/Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Atractus stygius,Dipsadidae,Atractus,NA,limbless,NA,NA,"Amazon, Cerrado",NA,NA
+Atractus surucucu,Dipsadidae,Atractus,NA,limbless,oviparous,Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Atractus tartarus,Dipsadidae,Atractus,NA,limbless,NA,NA,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,NA
+Atractus thalesdelemai,Dipsadidae,Atractus,NA,limbless,oviparous,Grassland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Atractus torquatus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus trefauti,Dipsadidae,Atractus,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Atractus trihedrurus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus trilineatus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Atractus zebrinus,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Atractus zidoki,Dipsadidae,Atractus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.4
+Bachia bresslaui,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",17.74
+Bachia cacerensis,Gymnophthalmidae,Bachia,NA,reduced,oviparous,Savanna,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",14.52
+Bachia didactyla,Gymnophthalmidae,Bachia,NA,reduced,oviparous,Savanna,"Amazon, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",12.39
+Bachia dorbignyi,Gymnophthalmidae,Bachia,NA,reduced,oviparous,Forest/Savanna,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,12.78
+Bachia flavescens,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,14.24
+Bachia geralista,Gymnophthalmidae,Bachia,Cathemeral,reduced,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",25.89
+Bachia micromela,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,Forest/Savanna,Cerrado,Tropical & Subtropical Moist Broadleaf Forests,15.25
+Bachia oxyrhina,Gymnophthalmidae,Bachia,NA,limbless,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",18.38
+Bachia panoplia,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.29
+Bachia peruana,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.34
+Bachia psamophila,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,Shrubland,Cerrado,Tropical & Subtropical Moist Broadleaf Forests,14.95
+Bachia pyburni,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.32
+Bachia remota,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,19.38
+Bachia scaea,Gymnophthalmidae,Bachia,Diurnal,reduced,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,9.71
+Bachia scolecoides,Gymnophthalmidae,Bachia,NA,reduced,oviparous,Savanna,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,12.76
+Bachia trisanale,Gymnophthalmidae,Bachia,Diurnal,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.37
+Boa constrictor,Boidae,Boa,Nocturnal,limbless,viviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Boiruna maculata,Dipsadidae,Boiruna,NA,limbless,oviparous,Desert/Forest/Savanna/Shrubland,"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Boiruna sertaneja,Dipsadidae,Boiruna,NA,limbless,oviparous,Savanna/Shrubland,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,0.4
+Bothrocophias hyoprora,Viperidae,Bothrocophias,NA,limbless,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Bothrocophias microphthalmus,Viperidae,Bothrocophias,NA,limbless,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Bothrops alcatraz,Viperidae,Bothrops,Nocturnal,limbless,viviparous,Forest,,NA,NA
+Bothrops alternatus,Viperidae,Bothrops,Cathemeral,limbless,viviparous,Forest/Savanna/Wetlands,"Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Bothrops atrox,Viperidae,Bothrops,Nocturnal,limbless,viviparous,Forest/Wetlands,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Bothrops bilineatus,Viperidae,Bothrops,NA,limbless,viviparous,Forest/Wetlands,"Amazon, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Bothrops brazili,Viperidae,Bothrops,NA,limbless,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Bothrops cotiara,Viperidae,Bothrops,NA,limbless,viviparous,Forest/Savanna,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.1
+Bothrops diporus,Viperidae,Bothrops,NA,limbless,viviparous,Forest/Grassland/Savanna,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Bothrops erythromelas,Viperidae,Bothrops,NA,limbless,viviparous,Forest/Grassland/Rocky,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,0.4
+Bothrops fonsecai,Viperidae,Bothrops,NA,limbless,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Bothrops germanoi,Viperidae,Bothrops,NA,limbless,NA,NA,,NA,NA
+Bothrops insularis,Viperidae,Bothrops,NA,limbless,viviparous,Forest/Grassland,,NA,NA
+Bothrops itapetiningae,Viperidae,Bothrops,NA,limbless,viviparous,Grassland,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Bothrops jabrensis,Viperidae,Bothrops,NA,limbless,NA,NA,Caatinga,NA,NA
+Bothrops jararaca,Viperidae,Bothrops,Nocturnal,limbless,viviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Bothrops jararacussu,Viperidae,Bothrops,NA,limbless,viviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Bothrops leucurus,Viperidae,Bothrops,NA,limbless,viviparous,Forest/Shrubland,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Bothrops lutzi,Viperidae,Bothrops,NA,limbless,viviparous,Grassland/Shrubland,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Bothrops marajoensis,Viperidae,Bothrops,NA,limbless,viviparous,Forest/Grassland,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.8
+Bothrops marmoratus,Viperidae,Bothrops,NA,limbless,viviparous,Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Bothrops mattogrossensis,Viperidae,Bothrops,NA,limbless,viviparous,Forest/Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Bothrops moojeni,Viperidae,Bothrops,NA,limbless,viviparous,Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Bothrops muriciensis,Viperidae,Bothrops,NA,limbless,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Bothrops neuwiedi,Viperidae,Bothrops,Cathemeral,limbless,viviparous,Forest/Grassland/Savanna/Shrubland,"Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Bothrops oligobalius,Viperidae,Bothrops,NA,limbless,NA,NA,Amazon,NA,NA
+Bothrops otavioi,Viperidae,Bothrops,Nocturnal,limbless,viviparous,Forest,,NA,NA
+Bothrops pauloensis,Viperidae,Bothrops,NA,limbless,viviparous,Savanna,"Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Bothrops pirajai,Viperidae,Bothrops,NA,limbless,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Bothrops pubescens,Viperidae,Bothrops,NA,limbless,viviparous,Forest,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Bothrops sazimai,Viperidae,Bothrops,NA,limbless,NA,NA,Coastal-Marine,Tropical & Subtropical Moist Broadleaf Forests,NA
+Bothrops taeniatus,Viperidae,Bothrops,NA,limbless,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Brasiliscincus agilis,Mabuyidae,Brasiliscincus,Diurnal,4 well developed limbs,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,25.15
+Brasiliscincus caissara,Mabuyidae,Brasiliscincus,NA,4 well developed limbs,viviparous,Shrubland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,14.15
+Brasiliscincus heathi,Mabuyidae,Brasiliscincus,Diurnal,4 well developed limbs,viviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,30.16
+Caaeteboia amarali,Dipsadidae,Caaeteboia,Diurnal,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Caaeteboia gaeli,Dipsadidae,Caaeteboia,NA,limbless,NA,NA,"Caatinga, Atlantic Forest",NA,NA
+Calamodontophis paucidens,Dipsadidae,Calamodontophis,NA,limbless,viviparous,Grassland,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Calamodontophis ronaldoi,Dipsadidae,Calamodontophis,NA,limbless,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Calyptommatus confusionibus,Gymnophthalmidae,Calyptommatus,Nocturnal,limbless,oviparous,Shrubland,"Caatinga, Cerrado",Deserts & Xeric Shrublands,27.24
+Calyptommatus leiolepis,Gymnophthalmidae,Calyptommatus,Nocturnal,hindlimbs only,oviparous,Forest,"Caatinga, Cerrado",Deserts & Xeric Shrublands,39.37
+Calyptommatus nicterus,Gymnophthalmidae,Calyptommatus,Nocturnal,hindlimbs only,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,38.53
+Calyptommatus sinebrachiatus,Gymnophthalmidae,Calyptommatus,Nocturnal,hindlimbs only,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,41.59
+Caparaonia itaiquara,Gymnophthalmidae,Caparaonia,Diurnal,4 well developed limbs,oviparous,Forest,Atlantic Forest,"Tropical & Subtropical Grasslands, Savannas & Shrublands",20.99
+Cercophis auratus,Dipsadidae,Cercophis,NA,limbless,oviparous,Forest,,Tropical & Subtropical Moist Broadleaf Forests,NA
+Cercosaura anordosquama,Gymnophthalmidae,Cercosaura,NA,4 well developed limbs,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.98
+Cercosaura argulus,Gymnophthalmidae,Cercosaura,Cathemeral,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.8
+Cercosaura bassleri,Gymnophthalmidae,Cercosaura,Cathemeral,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.74
+Cercosaura eigenmanni,Gymnophthalmidae,Cercosaura,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,11.74
+Cercosaura ocellata,Gymnophthalmidae,Cercosaura,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,16.17
+Cercosaura olivacea,Gymnophthalmidae,Cercosaura,NA,4 well developed limbs,oviparous,NA,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",21.88
+Cercosaura oshaughnessyi,Gymnophthalmidae,Cercosaura,Diurnal,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.07
+Cercosaura parkeri,Gymnophthalmidae,Cercosaura,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,13.75
+Cercosaura quadrilineata,Gymnophthalmidae,Cercosaura,NA,4 well developed limbs,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,19.89
+Cercosaura schreibersii,Gymnophthalmidae,Cercosaura,Diurnal,4 well developed limbs,oviparous,Forest/Grassland/Savanna/Shrubland,"Amazon, Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",18.46
+Chatogekko amazonicus,Sphaerodactylidae,Chatogekko,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,13.05
+Chironius bicarinatus,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Chironius brazili,Colubridae,Chironius,NA,limbless,NA,NA,"Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Chironius carinatus,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Chironius diamantina,Colubridae,Chironius,Diurnal,limbless,oviparous,NA,Caatinga,Deserts & Xeric Shrublands,NA
+Chironius dixoni,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest/Grassland,"Amazon, Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Chironius exoletus,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Chironius flavolineatus,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Chironius foveatus,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Chironius fuscus,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest/Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Chironius gouveai,Colubridae,Chironius,NA,limbless,oviparous,NA,"Atlantic Forest, Pampa",NA,NA
+Chironius laevicollis,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Chironius maculoventris,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest/Savanna/Shrubland,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Chironius multiventris,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Chironius quadricarinatus,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Chironius scurrula,Colubridae,Chironius,Diurnal,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Chlorosoma dunupyana,Dipsadidae,Chlorosoma,NA,limbless,NA,NA,Amazon,NA,NA
+Chlorosoma laticeps,Dipsadidae,Chlorosoma,Diurnal,limbless,oviparous,NA,Atlantic Forest,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Chlorosoma viridissimum,Dipsadidae,Chlorosoma,Diurnal,limbless,oviparous,Desert/Shrubland,"Amazon, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Clelia clelia,Dipsadidae,Clelia,Nocturnal,limbless,oviparous,Forest,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Clelia hussami,Dipsadidae,Clelia,NA,limbless,oviparous,Forest/Savanna,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Clelia plumbea,Dipsadidae,Clelia,NA,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Cnemidophorus cryptus,Teiidae,Cnemidophorus,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,17.17
+Cnemidophorus gramivagus,Teiidae,Cnemidophorus,Diurnal,4 well developed limbs,oviparous,Savanna,Amazon,"Tropical & Subtropical Grasslands, Savannas & Shrublands",14.41
+Cnemidophorus lemniscatus,Teiidae,Cnemidophorus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna/Shrubland,Amazon,Tropical & Subtropical Moist Broadleaf Forests,16.57
+Coleodactylus brachystoma,Sphaerodactylidae,Coleodactylus,Diurnal,4 well developed limbs,oviparous,Savanna,"Amazon, Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",17.37
+Coleodactylus elizae,Sphaerodactylidae,Coleodactylus,Diurnal,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,18.74
+Coleodactylus meridionalis,Sphaerodactylidae,Coleodactylus,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,31.73
+Coleodactylus natalensis,Sphaerodactylidae,Coleodactylus,Diurnal,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,32.1
+Coleodactylus septentrionalis,Sphaerodactylidae,Coleodactylus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,18.37
+Colobodactylus dalcyanus,Gymnophthalmidae,Colobodactylus,NA,4 well developed limbs,oviparous,Forest/Rocky,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,17.53
+Colobodactylus taunayi,Gymnophthalmidae,Colobodactylus,NA,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,15.14
+Colobosaura modesta,Gymnophthalmidae,Colobosaura,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",20.36
+Colobosauroides carvalhoi,Gymnophthalmidae,Colobosauroides,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado",Deserts & Xeric Shrublands,32.59
+Colobosauroides cearensis,Gymnophthalmidae,Colobosauroides,Diurnal,4 well developed limbs,oviparous,Savanna/Shrubland,Caatinga,Deserts & Xeric Shrublands,40.03
+Contomastix lacertoides,Teiidae,Contomastix,Diurnal,4 well developed limbs,oviparous,Savanna/Shrubland,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",22.52
+Contomastix vacariensis,Teiidae,Contomastix,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,18.7
+Copeoglossum arajara,Mabuyidae,Copeoglossum,Diurnal,4 well developed limbs,viviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,36.01
+Copeoglossum nigropunctatum,Mabuyidae,Copeoglossum,Diurnal,4 well developed limbs,viviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,16.43
+Corallus batesii,Boidae,Corallus,Nocturnal,limbless,viviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Corallus caninus,Boidae,Corallus,Nocturnal,limbless,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.4
+Corallus cropanii,Boidae,Corallus,Nocturnal,limbless,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Corallus hortulana,Boidae,Corallus,Nocturnal,limbless,viviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Coronelaps lepidus,Dipsadidae,Coronelaps,NA,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,0.3
+Crocodilurus amazonicus,Teiidae,Crocodilurus,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.53
+Crotalus durissus,Viperidae,Crotalus,Nocturnal,limbless,viviparous,Forest/Grassland/Rocky/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dendrophidion atlantica,Colubridae,Dendrophidion,NA,limbless,oviparous,Forest,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Dendrophidion dendrophis,Colubridae,Dendrophidion,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dibernardia affinis,Dipsadidae,Dibernardia,NA,limbless,oviparous,NA,"Caatinga, Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,NA
+Dibernardia bilineata,Dipsadidae,Dibernardia,NA,limbless,oviparous,NA,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Dibernardia persimilis,Dipsadidae,Dibernardia,NA,limbless,oviparous,NA,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Dibernardia poecilopogon,Dipsadidae,Dibernardia,NA,limbless,oviparous,NA,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Diploglossus fasciatus,Diploglossidae,Diploglossus,Diurnal,4 well developed limbs,NA,Forest,"Amazon, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Diploglossus lessonae,Diploglossidae,Diploglossus,Diurnal,4 well developed limbs,oviparous,Forest,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,36.84
+Dipsas albifrons,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Dipsas alternans,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,"Atlantic Forest, Pampa, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Dipsas bothropoides,Dipsadidae,Dipsas,NA,limbless,NA,NA,Atlantic Forest,NA,NA
+Dipsas bucephala,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest/Savanna,"Amazon, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Dipsas catesbyi,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,"Amazon, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dipsas copei,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Dipsas indica,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,"Amazon, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dipsas lavillai,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Dipsas mikanii,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Dipsas neuwiedi,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest, Pampa, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dipsas pavonina,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Dipsas sazimai,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dipsas turgida,Dipsadidae,Dipsas,NA,limbless,oviparous,Grassland/Savanna,"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Dipsas variegata,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest,"Amazon, Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dipsas ventrimaculata,Dipsadidae,Dipsas,Nocturnal,limbless,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Ditaxodon taeniatus,Dipsadidae,Ditaxodon,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Dracaena guianensis,Teiidae,Dracaena,Diurnal,4 well developed limbs,oviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.3
+Dracaena paraguayensis,Teiidae,Dracaena,Diurnal,4 well developed limbs,oviparous,Savanna,"Cerrado, Pantanal",Flooded Grassleands & Savannas,15.94
+Drepanoides anomalus,Dipsadidae,Drepanoides,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dryadosaura nordestina,Gymnophthalmidae,Dryadosaura,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,35.88
+Drymarchon corais,Colubridae,Drymarchon,Diurnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Drymobius rhombifer,Colubridae,Drymobius,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Drymoluber brazili,Colubridae,Drymoluber,NA,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Drymoluber dichrous,Colubridae,Drymoluber,NA,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Dryophylax almae,Dipsadidae,Dryophylax,NA,limbless,viviparous,NA,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,0.6
+Dryophylax chaquensis,Dipsadidae,Dryophylax,Nocturnal,limbless,viviparous,NA,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Dryophylax hypoconia,Dipsadidae,Dryophylax,NA,limbless,viviparous,NA,"Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Dryophylax nattereri,Dipsadidae,Dryophylax,NA,limbless,NA,NA,"Caatinga, Cerrado, Atlantic Forest, Pampa",NA,NA
+Dryophylax phoenix,Dipsadidae,Dryophylax,NA,limbless,NA,NA,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Dryophylax ramonriveroi,Dipsadidae,Dryophylax,NA,limbless,viviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.4
+Echinanthera cephalomaculata,Dipsadidae,Echinanthera,NA,limbless,oviparous,Forest,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Echinanthera cephalostriata,Dipsadidae,Echinanthera,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Echinanthera cyanopleura,Dipsadidae,Echinanthera,NA,limbless,oviparous,Forest,"Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Echinanthera melanostigma,Dipsadidae,Echinanthera,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Echinanthera undulata,Dipsadidae,Echinanthera,NA,limbless,oviparous,Forest/Shrubland,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Ecpleopus gaudichaudii,Gymnophthalmidae,Ecpleopus,NA,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,18.95
+Elapomorphus quinquelineatus,Dipsadidae,Elapomorphus,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Elapomorphus wuchereri,Dipsadidae,Elapomorphus,NA,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Enyalioides laticeps,Hoplocercidae,Enyalioides,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.88
+Enyalioides palpebralis,Hoplocercidae,Enyalioides,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.62
+Enyalius bibronii,Leiosauridae,Enyalius,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,32.83
+Enyalius bilineatus,Leiosauridae,Enyalius,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",19.77
+Enyalius boulengeri,Leiosauridae,Enyalius,NA,4 well developed limbs,oviparous,NA,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,24.76
+Enyalius brasiliensis,Leiosauridae,Enyalius,Cathemeral,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,19.97
+Enyalius capetinga,Leiosauridae,Enyalius,NA,4 well developed limbs,oviparous,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",17.28
+Enyalius catenatus,Leiosauridae,Enyalius,Diurnal,4 well developed limbs,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,30.88
+Enyalius erythroceneus,Leiosauridae,Enyalius,Diurnal,4 well developed limbs,oviparous,Forest/Grassland,Caatinga,Deserts & Xeric Shrublands,26.2
+Enyalius iheringii,Leiosauridae,Enyalius,Diurnal,4 well developed limbs,oviparous,Forest,"Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,18.59
+Enyalius leechii,Leiosauridae,Enyalius,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,12.28
+Enyalius perditus,Leiosauridae,Enyalius,Diurnal,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,18.81
+Enyalius pictus,Leiosauridae,Enyalius,NA,4 well developed limbs,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,30
+Epicrates assisi,Boidae,Epicrates,Nocturnal,limbless,viviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,0.4
+Epicrates cenchria,Boidae,Epicrates,Nocturnal,limbless,viviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Epicrates crassus,Boidae,Epicrates,Nocturnal,limbless,viviparous,Forest/Grassland/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Epicrates maurus,Boidae,Epicrates,Nocturnal,limbless,viviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.5
+Epictia albifrons,Leptotyphlopidae,Epictia,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,NA
+Epictia borapeliotes,Leptotyphlopidae,Epictia,NA,limbless,oviparous,Shrubland,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Epictia clinorostris,Leptotyphlopidae,Epictia,NA,limbless,oviparous,Forest,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Epictia munoai,Leptotyphlopidae,Epictia,NA,limbless,oviparous,Forest/Grassland,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Epictia striatula,Leptotyphlopidae,Epictia,NA,limbless,oviparous,Forest,Amazon,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Epictia vellardi,Leptotyphlopidae,Epictia,NA,limbless,oviparous,Savanna,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Erythrolamprus aenigma,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,NA,Amazon,NA,NA
+Erythrolamprus aesculapii,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest,"Amazon, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Erythrolamprus almadensis,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Grassland/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Erythrolamprus atraventer,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Erythrolamprus breviceps,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Erythrolamprus carajasensis,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Erythrolamprus cobella,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Savanna/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.5
+Erythrolamprus dorsocorallinus,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Erythrolamprus frenatus,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Grassland/Savanna,"Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Erythrolamprus jaegeri,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Grassland/Shrubland/Wetlands,"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Erythrolamprus macrosomus,Dipsadidae,Erythrolamprus,NA,limbless,NA,NA,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",NA,NA
+Erythrolamprus maryellenae,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Grassland/Savanna,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Erythrolamprus miliaris,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Wetlands,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Erythrolamprus mossoroensis,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Shrubland,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,0.4
+Erythrolamprus oligolepis,Dipsadidae,Erythrolamprus,NA,limbless,NA,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,NA
+Erythrolamprus poecilogyrus,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Erythrolamprus pygmaeus,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Erythrolamprus reginae,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Savanna/Wetlands,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Erythrolamprus rochai,Dipsadidae,Erythrolamprus,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Erythrolamprus semiaureus,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Grassland/Savanna/Shrubland,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Erythrolamprus taeniogaster,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Savanna/Wetlands,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Erythrolamprus trebbaui,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Shrubland,Amazon,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.4
+Erythrolamprus typhlus,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Erythrolamprus viridis,Dipsadidae,Erythrolamprus,NA,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest, Coastal-Marine",Deserts & Xeric Shrublands,0.4
+Eunectes deschauenseei,Boidae,Eunectes,Nocturnal,limbless,viviparous,Savanna/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.6
+Eunectes murinus,Boidae,Eunectes,Cathemeral,limbless,viviparous,Forest/Savanna/Wetlands,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Eunectes notaeus,Boidae,Eunectes,Diurnal,limbless,viviparous,Grassland/Savanna/Wetlands,"Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Eurolophosaurus amathites,Tropiduridae,Eurolophosaurus,Diurnal,4 well developed limbs,oviparous,Shrubland,Caatinga,Deserts & Xeric Shrublands,41.28
+Eurolophosaurus divaricatus,Tropiduridae,Eurolophosaurus,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado",Deserts & Xeric Shrublands,41.46
+Eurolophosaurus nanuzae,Tropiduridae,Eurolophosaurus,Diurnal,4 well developed limbs,oviparous,Shrubland,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",25.63
+Eutrachelophis papilio,Dipsadidae,Eutrachelophis,NA,limbless,NA,Forest,Amazon,NA,0.3
+Exila nigropalmata,Mabuyidae,Exila,Diurnal,4 well developed limbs,NA,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.51
+Glaucomastix abaetensis,Teiidae,Glaucomastix,Diurnal,4 well developed limbs,oviparous,NA,"Atlantic Forest, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,17.36
+Glaucomastix cyanura,Teiidae,Glaucomastix,NA,4 well developed limbs,oviparous,NA,Caatinga,Deserts & Xeric Shrublands,36.66
+Glaucomastix itabaianensis,Teiidae,Glaucomastix,NA,4 well developed limbs,oviparous,NA,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,17.95
+Glaucomastix littoralis,Teiidae,Glaucomastix,Diurnal,4 well developed limbs,oviparous,NA,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,16.53
+Glaucomastix venetacauda,Teiidae,Glaucomastix,Diurnal,4 well developed limbs,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,30.05
+Gomesophis brasiliensis,Dipsadidae,Gomesophis,NA,limbless,viviparous,Savanna/Wetlands,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Gonatodes annularis,Sphaerodactylidae,Gonatodes,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,15.88
+Gonatodes eladioi,Sphaerodactylidae,Gonatodes,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.46
+Gonatodes hasemani,Sphaerodactylidae,Gonatodes,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.91
+Gonatodes humeralis,Sphaerodactylidae,Gonatodes,NA,4 well developed limbs,oviparous,Forest,"Amazon, Caatinga, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,13.59
+Gonatodes nascimentoi,Sphaerodactylidae,Gonatodes,NA,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,16.79
+Gonatodes tapajonicus,Sphaerodactylidae,Gonatodes,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.8
+Gymnodactylus amarali,Phyllodactylidae,Gymnodactylus,Nocturnal,4 well developed limbs,oviparous,Savanna,"Amazon, Caatinga, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",24.67
+Gymnodactylus darwinii,Phyllodactylidae,Gymnodactylus,Nocturnal,4 well developed limbs,oviparous,Forest/Shrubland,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,19.15
+Gymnodactylus geckoides,Phyllodactylidae,Gymnodactylus,Cathemeral,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,37.7
+Gymnodactylus guttulatus,Phyllodactylidae,Gymnodactylus,NA,4 well developed limbs,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",23.52
+Gymnodactylus vanzolinii,Phyllodactylidae,Gymnodactylus,Nocturnal,4 well developed limbs,oviparous,Rocky/Savanna,Caatinga,Deserts & Xeric Shrublands,26.2
+Gymnophthalmus leucomystax,Gymnophthalmidae,Gymnophthalmus,Diurnal,4 well developed limbs,oviparous,Savanna,Amazon,"Tropical & Subtropical Grasslands, Savannas & Shrublands",18.8
+Gymnophthalmus underwoodi,Gymnophthalmidae,Gymnophthalmus,Diurnal,4 well developed limbs,oviparous,Grassland,Amazon,Tropical & Subtropical Moist Broadleaf Forests,16.37
+Gymnophthalmus vanzoi,Gymnophthalmidae,Gymnophthalmus,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,"Tropical & Subtropical Grasslands, Savannas & Shrublands",21.45
+Habrophallos collaris,Leptotyphlopidae,Habrophallos,NA,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Helicops acangussu,Dipsadidae,Helicops,NA,limbless,oviparous,NA,Amazon,NA,NA
+Helicops angulatus,Dipsadidae,Helicops,NA,limbless,ovoviviparous,Forest/Wetlands,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,NA
+Helicops apiaka,Dipsadidae,Helicops,NA,limbless,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Helicops boitata,Dipsadidae,Helicops,NA,limbless,NA,NA,Pantanal,NA,NA
+Helicops carinicaudus,Dipsadidae,Helicops,NA,limbless,viviparous,Wetlands,"Atlantic Forest, Pampa, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Helicops gomesi,Dipsadidae,Helicops,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Helicops hagmanni,Dipsadidae,Helicops,NA,limbless,viviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Helicops infrataeniatus,Dipsadidae,Helicops,NA,limbless,viviparous,Forest/Grassland/Savanna,"Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Helicops leopardinus,Dipsadidae,Helicops,NA,limbless,viviparous,Forest/Savanna/Wetlands,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Helicops modestus,Dipsadidae,Helicops,NA,limbless,viviparous,Savanna/Wetlands,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Helicops nentur,Dipsadidae,Helicops,NA,limbless,viviparous,NA,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Helicops phantasma,Dipsadidae,Helicops,NA,limbless,viviparous,NA,Cerrado,NA,NA
+Helicops polylepis,Dipsadidae,Helicops,NA,limbless,viviparous,Forest/Wetlands,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Helicops tapajonicus,Dipsadidae,Helicops,NA,limbless,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.5
+Helicops trivittatus,Dipsadidae,Helicops,NA,limbless,viviparous,Forest/Wetlands,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Helicops yacu,Dipsadidae,Helicops,NA,limbless,viviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Hemidactylus agrius,Gekkonidae,Hemidactylus,Nocturnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,39.79
+Hemidactylus brasilianus,Gekkonidae,Hemidactylus,Nocturnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,31.81
+Hemidactylus palaichthus,Gekkonidae,Hemidactylus,Nocturnal,4 well developed limbs,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,14.32
+Heterodactylus imbricatus,Gymnophthalmidae,Heterodactylus,NA,4 well developed limbs,oviparous,Forest/Savanna,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,18.85
+Heterodactylus lundii,Gymnophthalmidae,Heterodactylus,NA,4 well developed limbs,oviparous,Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",21.4
+Heterodactylus septentrionalis,Gymnophthalmidae,Heterodactylus,NA,4 well developed limbs,oviparous,Rocky/Savanna,Caatinga,Deserts & Xeric Shrublands,26.2
+Homonota uruguayensis,Phyllodactylidae,Homonota,Cathemeral,4 well developed limbs,oviparous,Grassland/Rocky,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",20.7
+Hoplocercus spinosus,Hoplocercidae,Hoplocercus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",14.74
+Hydrodynastes bicinctus,Dipsadidae,Hydrodynastes,NA,limbless,oviparous,Forest/Wetlands,"Amazon, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Hydrodynastes gigas,Dipsadidae,Hydrodynastes,Diurnal,limbless,oviparous,Forest/Grassland/Savanna/Shrubland/Wetlands,"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Hydrops caesurus,Dipsadidae,Hydrops,NA,limbless,oviparous,Wetlands,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Hydrops martii,Dipsadidae,Hydrops,NA,limbless,NA,Forest/Wetlands,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Hydrops triangularis,Dipsadidae,Hydrops,NA,limbless,oviparous,Forest/Savanna/Wetlands,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Iguana iguana,Iguanidae,Iguana,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,17.13
+Imantodes cenchoa,Dipsadidae,Imantodes,Nocturnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Imantodes lentiferus,Dipsadidae,Imantodes,Nocturnal,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Iphisa elegans,Gymnophthalmidae,Iphisa,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,14.96
+Kentropyx altamazonica,Teiidae,Kentropyx,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.65
+Kentropyx calcarata,Teiidae,Kentropyx,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,15.84
+Kentropyx paulensis,Teiidae,Kentropyx,Diurnal,4 well developed limbs,oviparous,Savanna,"Amazon, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",17.52
+Kentropyx pelviceps,Teiidae,Kentropyx,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.27
+Kentropyx striata,Teiidae,Kentropyx,Diurnal,4 well developed limbs,oviparous,Savanna/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,16.16
+Kentropyx vanzoi,Teiidae,Kentropyx,Diurnal,4 well developed limbs,oviparous,Savanna,"Amazon, Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",13.81
+Kentropyx viridistriga,Teiidae,Kentropyx,Diurnal,4 well developed limbs,oviparous,Forest/Savanna/Shrubland,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",17.23
+Lachesis muta,Viperidae,Lachesis,Nocturnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Lepidoblepharis heyerorum,Sphaerodactylidae,Lepidoblepharis,Cathemeral,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.6
+Lepidoblepharis hoogmoedi,Sphaerodactylidae,Lepidoblepharis,NA,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,9.24
+Leposoma annectans,Gymnophthalmidae,Leposoma,NA,4 well developed limbs,NA,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,18.37
+Leposoma baturitensis,Gymnophthalmidae,Leposoma,NA,4 well developed limbs,oviparous,Forest,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,39.44
+Leposoma nanodactylus,Gymnophthalmidae,Leposoma,NA,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,19.21
+Leposoma puk,Gymnophthalmidae,Leposoma,Diurnal,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,19.35
+Leposoma scincoides,Gymnophthalmidae,Leposoma,NA,4 well developed limbs,oviparous,Forest,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,23.25
+Leposoma sinepollex,Gymnophthalmidae,Leposoma,NA,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,21.19
+Leposternon cerradensis,Amphisbaenidae,Leposternon,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Leposternon infraorbitale,Amphisbaenidae,Leposternon,NA,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Leposternon kisteumacheri,Amphisbaenidae,Leposternon,NA,limbless,NA,Forest,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Leposternon maximus,Amphisbaenidae,Leposternon,NA,limbless,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Leposternon microcephalus,Amphisbaenidae,Leposternon,NA,limbless,oviparous,Forest/Grassland/Savanna,"Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Leposternon mineiro,Amphisbaenidae,Leposternon,NA,limbless,NA,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Leposternon octostegum,Amphisbaenidae,Leposternon,NA,limbless,NA,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,NA
+Leposternon polystegum,Amphisbaenidae,Leposternon,Diurnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Leposternon scutigerum,Amphisbaenidae,Leposternon,NA,limbless,NA,NA,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,NA
+Leposternon wuchereri,Amphisbaenidae,Leposternon,NA,limbless,NA,Forest,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Leptodeira annulata,Dipsadidae,Leptodeira,Nocturnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Leptodeira ashmeadii,Dipsadidae,Leptodeira,NA,limbless,NA,NA,Amazon,NA,NA
+Leptodeira pulchriceps,Dipsadidae,Leptodeira,NA,limbless,NA,NA,"Cerrado, Atlantic Forest, Pantanal",NA,NA
+Leptodeira tarairiu,Dipsadidae,Leptodeira,NA,limbless,NA,NA,"Caatinga, Cerrado, Atlantic Forest",NA,NA
+Leptomicrurus collaris,Elapidae,Leptomicrurus,NA,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Leptomicrurus narduccii,Elapidae,Leptomicrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Leptomicrurus scutiventris,Elapidae,Leptomicrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Leptophis ahaetulla,Colubridae,Leptophis,Diurnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Leptophis dibernardoi,Colubridae,Leptophis,NA,limbless,oviparous,NA,"Caatinga, Cerrado, Atlantic Forest",NA,NA
+Leptophis liocercus,Colubridae,Leptophis,NA,limbless,oviparous,NA,"Caatinga, Cerrado, Atlantic Forest",NA,NA
+Leptophis marginatus,Colubridae,Leptophis,NA,limbless,oviparous,NA,"Amazon, Cerrado, Atlantic Forest, Pampa, Pantanal",NA,NA
+Leptophis nigromarginatus,Colubridae,Leptophis,NA,limbless,NA,NA,Amazon,NA,NA
+Lioheterophis iheringi,Dipsadidae,Lioheterophis,NA,limbless,oviparous,Shrubland,Caatinga,Deserts & Xeric Shrublands,0.7
+Liolaemus arambarensis,Liolaemidae,Liolaemus,Diurnal,4 well developed limbs,oviparous,Shrubland,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",19.26
+Liolaemus lutzae,Liolaemidae,Liolaemus,Diurnal,4 well developed limbs,oviparous,Shrubland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,17.24
+Liolaemus occipitalis,Liolaemidae,Liolaemus,Diurnal,4 well developed limbs,oviparous,Shrubland,"Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,20.09
+Liotyphlops caissara,Anomalepididae,Liotyphlops,NA,limbless,NA,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,NA
+Liotyphlops schubarti,Anomalepididae,Liotyphlops,NA,limbless,oviparous,NA,Atlantic Forest,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Liotyphlops taylori,Anomalepididae,Liotyphlops,NA,limbless,oviparous,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Liotyphlops ternetzii,Anomalepididae,Liotyphlops,NA,limbless,oviparous,Forest/Savanna/Shrubland,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Liotyphlops ternetzii,Anomalepididae,Liotyphlops,NA,limbless,oviparous,Forest/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Liotyphlops trefauti,Anomalepididae,Liotyphlops,NA,limbless,oviparous,Forest,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,NA
+Liotyphlops wilderi,Anomalepididae,Liotyphlops,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Loxopholis ferreirai,Gymnophthalmidae,Loxopholis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.19
+Loxopholis guianense,Gymnophthalmidae,Loxopholis,Cathemeral,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,16.88
+Loxopholis osvaldoi,Gymnophthalmidae,Loxopholis,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,11.44
+Loxopholis percarinatum,Gymnophthalmidae,Loxopholis,Cathemeral,4 well developed limbs,oviparous,Forest/Wetlands,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,13.3
+Loxopholis snethlageae,Gymnophthalmidae,Loxopholis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.07
+Lygodactylus klugei,Gekkonidae,Lygodactylus,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,40.92
+Lygodactylus wetzeli,Gekkonidae,Lygodactylus,NA,4 well developed limbs,oviparous,Savanna,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",19.37
+Lygophis anomalus,Dipsadidae,Lygophis,Diurnal,limbless,oviparous,Savanna,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Lygophis dilepis,Dipsadidae,Lygophis,NA,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Lygophis flavifrenatus,Dipsadidae,Lygophis,NA,limbless,oviparous,Savanna,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.1
+Lygophis lineatus,Dipsadidae,Lygophis,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.5
+Lygophis meridionalis,Dipsadidae,Lygophis,NA,limbless,oviparous,Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Lygophis paucidens,Dipsadidae,Lygophis,NA,limbless,oviparous,Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Mabuya altamazonica,Mabuyidae,Mabuya,Diurnal,4 well developed limbs,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.5
+Mabuya bistriata,Mabuyidae,Mabuya,Diurnal,4 well developed limbs,viviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,13.38
+Manciola guaporicola,Mabuyidae,Manciola,Diurnal,4 well developed limbs,viviparous,Savanna,"Amazon, Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",16.79
+Marinussaurus curupira,Gymnophthalmidae,Marinussaurus,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.14
+Mastigodryas boddaerti,Colubridae,Mastigodryas,Diurnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Mastigodryas moratoi,Colubridae,Mastigodryas,Diurnal,limbless,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Mastigodryas pleei,Colubridae,Mastigodryas,Diurnal,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Mesobaena rhachicephala,Amphisbaenidae,Mesobaena,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,13.67
+Mesotes rutilus,Dipsadidae,Mesotes,NA,limbless,viviparous,NA,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Mesotes strigatus,Dipsadidae,Mesotes,NA,limbless,viviparous,NA,"Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Micrablepharus atticolus,Gymnophthalmidae,Micrablepharus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",15.72
+Micrablepharus maximiliani,Gymnophthalmidae,Micrablepharus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",20.56
+Micrurus albicinctus,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Micrurus altirostris,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.1
+Micrurus annellatus,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Micrurus averyi,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Micrurus boicora,Elapidae,Micrurus,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Micrurus brasiliensis,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Caatinga, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Micrurus corallinus,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Micrurus decoratus,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Micrurus diana,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Amazon, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Micrurus diutius,Elapidae,Micrurus,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Micrurus filiformis,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Micrurus frontalis,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Micrurus hemprichii,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Micrurus ibiboboca,Elapidae,Micrurus,NA,limbless,oviparous,Forest/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,0.4
+Micrurus isozonus,Elapidae,Micrurus,NA,limbless,oviparous,Forest/Savanna/Shrubland,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.5
+Micrurus langsdorffi,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Micrurus lemniscatus,Elapidae,Micrurus,NA,limbless,oviparous,Forest/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Micrurus mipartitus,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.5
+Micrurus nattereri,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Micrurus pacaraimae,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.4
+Micrurus paraensis,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Micrurus potyguara,Elapidae,Micrurus,NA,limbless,NA,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,NA
+Micrurus psyches,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.4
+Micrurus putumayensis,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Micrurus pyrrhocryptus,Elapidae,Micrurus,NA,limbless,oviparous,Forest/Savanna/Shrubland,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Micrurus remotus,Elapidae,Micrurus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Micrurus silviae,Elapidae,Micrurus,NA,limbless,oviparous,Savanna,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Micrurus spixii,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Micrurus surinamensis,Elapidae,Micrurus,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Micrurus tikuna,Elapidae,Micrurus,NA,limbless,NA,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Micrurus tricolor,Elapidae,Micrurus,NA,limbless,oviparous,Savanna,"Cerrado, Pantanal",NA,NA
+Mussurana bicolor,Dipsadidae,Mussurana,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Mussurana montana,Dipsadidae,Mussurana,NA,limbless,oviparous,Grassland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Mussurana quimi,Dipsadidae,Mussurana,NA,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Neusticurus arekuna,Gymnophthalmidae,Neusticurus,NA,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,15.76
+Neusticurus bicarinatus,Gymnophthalmidae,Neusticurus,Diurnal,4 well developed limbs,oviparous,Forest/Wetlands,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,13.44
+Neusticurus medemi,Gymnophthalmidae,Neusticurus,Diurnal,4 well developed limbs,oviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.07
+Neusticurus racenisi,Gymnophthalmidae,Neusticurus,Diurnal,4 well developed limbs,oviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,14.88
+Neusticurus surinamensis,Gymnophthalmidae,Neusticurus,NA,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,17.02
+Ninia hudsoni,Dipsadidae,Ninia,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Nothobachia ablephara,Gymnophthalmidae,Nothobachia,Cathemeral,reduced,oviparous,Forest/Savanna,"Caatinga, Cerrado",Deserts & Xeric Shrublands,40.15
+Notomabuya frenata,Mabuyidae,Notomabuya,Diurnal,4 well developed limbs,viviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",17.79
+Ophiodes enso,Diploglossidae,Ophiodes,NA,limbless,NA,NA,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Ophiodes fragilis,Diploglossidae,Ophiodes,NA,hindlimbs only,viviparous,Forest,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,19.54
+Ophiodes striatus,Diploglossidae,Ophiodes,Diurnal,hindlimbs only,viviparous,Forest/Grassland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",18.53
+Oxybelis aeneus,Colubridae,Oxybelis,Diurnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Oxybelis fulgidus,Colubridae,Oxybelis,Diurnal,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Oxyrhopus clathratus,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Oxyrhopus formosus,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Forest,"Amazon, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Oxyrhopus guibei,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Oxyrhopus melanogenys,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Oxyrhopus occipitalis,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Forest,,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Oxyrhopus petolarius,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Oxyrhopus rhombifer,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Grassland/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Oxyrhopus trigeminus,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Grassland/Savanna/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Oxyrhopus vanidicus,Dipsadidae,Oxyrhopus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Palusophis bifossatus,Colubridae,Palusophis,NA,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Panopa carvalhoi,Mabuyidae,Panopa,Diurnal,4 well developed limbs,viviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,15.05
+Paraphimophis rusticus,Dipsadidae,Paraphimophis,NA,limbless,oviparous,NA,"Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Phalotris concolor,Dipsadidae,Phalotris,NA,limbless,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Phalotris labiomaculatus,Dipsadidae,Phalotris,NA,limbless,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Phalotris lativittatus,Dipsadidae,Phalotris,NA,limbless,oviparous,Grassland/Savanna,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Phalotris lemniscatus,Dipsadidae,Phalotris,NA,limbless,oviparous,Forest/Grassland,"Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Phalotris matogrossensis,Dipsadidae,Phalotris,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Phalotris mertensi,Dipsadidae,Phalotris,NA,limbless,oviparous,Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Phalotris multipunctatus,Dipsadidae,Phalotris,NA,limbless,oviparous,Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Phalotris nasutus,Dipsadidae,Phalotris,NA,limbless,oviparous,Grassland/Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Phalotris reticulatus,Dipsadidae,Phalotris,NA,limbless,NA,Grassland,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Phalotris tricolor,Dipsadidae,Phalotris,NA,limbless,oviparous,Forest/Shrubland,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Philodryas aestiva,Dipsadidae,Philodryas,NA,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Philodryas agassizii,Dipsadidae,Philodryas,Diurnal,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Philodryas arnaldoi,Dipsadidae,Philodryas,Diurnal,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Philodryas livida,Dipsadidae,Philodryas,Diurnal,limbless,oviparous,Shrubland,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Philodryas mattogrossensis,Dipsadidae,Philodryas,Diurnal,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Philodryas nattereri,Dipsadidae,Philodryas,Diurnal,limbless,oviparous,Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Philodryas olfersii,Dipsadidae,Philodryas,Diurnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Philodryas patagoniensis,Dipsadidae,Philodryas,Diurnal,limbless,oviparous,Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Philodryas psammophidea,Dipsadidae,Philodryas,NA,limbless,oviparous,Savanna,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Phimophis guerini,Dipsadidae,Phimophis,NA,limbless,oviparous,Grassland/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Phimophis guianensis,Dipsadidae,Phimophis,NA,limbless,oviparous,Savanna/Shrubland,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.5
+Phrynonax sexcarinatus,Colubridae,Phrynonax,Diurnal,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,NA
+Phyllopezus lutzae,Phyllodactylidae,Phyllopezus,Nocturnal,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,33.18
+Phyllopezus periosus,Phyllodactylidae,Phyllopezus,Nocturnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,42.42
+Phyllopezus pollicaris,Phyllodactylidae,Phyllopezus,Cathemeral,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",28.96
+Phyllopezus przewalskii,Phyllodactylidae,Phyllopezus,NA,4 well developed limbs,oviparous,NA,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",18.82
+Placosoma cipoense,Gymnophthalmidae,Placosoma,NA,4 well developed limbs,oviparous,Savanna,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,22.97
+Placosoma cordylinum,Gymnophthalmidae,Placosoma,NA,4 well developed limbs,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,17.53
+Placosoma glabellum,Gymnophthalmidae,Placosoma,NA,4 well developed limbs,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,16.83
+Placosoma limaverdorum,Gymnophthalmidae,Placosoma,Diurnal,4 well developed limbs,oviparous,Forest,Caatinga,Deserts & Xeric Shrublands,39.2
+Plica plica,Tropiduridae,Plica,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,13.07
+Plica umbra,Tropiduridae,Plica,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,12.83
+Polychrus acutirostris,Polychrotidae,Polychrus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,19.28
+Polychrus liogaster,Polychrotidae,Polychrus,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,11.98
+Polychrus marmoratus,Polychrotidae,Polychrus,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,14.3
+Potamites ecpleopus,Gymnophthalmidae,Potamites,Diurnal,4 well developed limbs,oviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.02
+Potamites juruazensis,Gymnophthalmidae,Potamites,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.55
+Procellosaurinus erythrocercus,Gymnophthalmidae,Procellosaurinus,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado",Deserts & Xeric Shrublands,34.61
+Procellosaurinus tetradactylus,Gymnophthalmidae,Procellosaurinus,Diurnal,4 well developed limbs,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,38.36
+Pseudoboa coronata,Dipsadidae,Pseudoboa,NA,limbless,oviparous,Forest,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Pseudoboa haasi,Dipsadidae,Pseudoboa,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.1
+Pseudoboa martinsi,Dipsadidae,Pseudoboa,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Pseudoboa neuwiedii,Dipsadidae,Pseudoboa,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Pseudoboa nigra,Dipsadidae,Pseudoboa,NA,limbless,oviparous,Forest/Grassland/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Pseudoboa serrana,Dipsadidae,Pseudoboa,NA,limbless,oviparous,Forest/Grassland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Pseudoeryx plicatilis,Dipsadidae,Pseudoeryx,NA,limbless,viviparous,Forest/Savanna/Wetlands,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Pseudogonatodes gasconi,Sphaerodactylidae,Pseudogonatodes,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.53
+Pseudogonatodes guianensis,Sphaerodactylidae,Pseudogonatodes,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,13.39
+Psilops mucugensis,Gymnophthalmidae,Psilops,Diurnal,4 well developed limbs,oviparous,NA,Caatinga,Deserts & Xeric Shrublands,33.78
+Psilops paeminosus,Gymnophthalmidae,Psilops,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,39.31
+Psilops seductus,Gymnophthalmidae,Psilops,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",21.79
+Psomophis genimaculatus,Dipsadidae,Psomophis,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Psomophis joberti,Dipsadidae,Psomophis,NA,limbless,oviparous,Grassland/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Coastal-Marine","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Psomophis obtusus,Dipsadidae,Psomophis,NA,limbless,oviparous,Forest/Savanna,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Psychosaura agmosticha,Mabuyidae,Psychosaura,Diurnal,4 well developed limbs,viviparous,Savanna,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,32.5
+Psychosaura macrorhyncha,Mabuyidae,Psychosaura,Diurnal,4 well developed limbs,viviparous,Forest,"Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,21.32
+Ptychophis flavovirgatus,Dipsadidae,Ptychophis,NA,limbless,viviparous,Forest/Wetlands,"Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Rhachidelus brazili,Dipsadidae,Rhachidelus,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Rhachisaurus brachylepis,Gymnophthalmidae,Rhachisaurus,NA,4 well developed limbs,oviparous,Forest,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",25.4
+Rhinobothryum lentiginosum,Colubridae,Rhinobothryum,Nocturnal,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Riolama grandis,Gymnophthalmidae,Riolama,NA,4 well developed limbs,NA,NA,Amazon,NA,NA
+Riolama stellata,Gymnophthalmidae,Riolama,NA,4 well developed limbs,NA,NA,Amazon,NA,NA
+Rodriguesophis chui,Dipsadidae,Rodriguesophis,NA,limbless,NA,Shrubland,Caatinga,Deserts & Xeric Shrublands,0.3
+Rodriguesophis iglesiasi,Dipsadidae,Rodriguesophis,NA,limbless,oviparous,Grassland/Savanna/Shrubland,"Caatinga, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Rodriguesophis scriptorcibatus,Dipsadidae,Rodriguesophis,NA,limbless,NA,Shrubland,"Caatinga, Cerrado",Deserts & Xeric Shrublands,0.3
+Rondonops biscutatus,Gymnophthalmidae,Rondonops,Diurnal,4 well developed limbs,oviparous,NA,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,10.57
+Rondonops xanthomystax,Gymnophthalmidae,Rondonops,Diurnal,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,10.42
+Salvator duseni,Teiidae,Salvator,Diurnal,4 well developed limbs,NA,Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",18.08
+Salvator merianae,Teiidae,Salvator,Diurnal,4 well developed limbs,oviparous,Forest/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,20.04
+Scriptosaura catimbau,Gymnophthalmidae,Scriptosaura,Diurnal,limbless,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,46.49
+Siagonodon cupinensis,Leptotyphlopidae,Siagonodon,NA,limbless,oviparous,Shrubland,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,NA
+Siagonodon septemstriatus,Leptotyphlopidae,Siagonodon,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Sibon nebulatus,Dipsadidae,Sibon,Nocturnal,limbless,oviparous,Forest,"Amazon, Caatinga, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Simophis rhinostoma,Colubridae,Simophis,NA,limbless,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Siphlophis cervinus,Dipsadidae,Siphlophis,Nocturnal,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Siphlophis compressus,Dipsadidae,Siphlophis,Nocturnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Siphlophis leucocephalus,Dipsadidae,Siphlophis,Nocturnal,limbless,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Siphlophis longicaudatus,Dipsadidae,Siphlophis,Nocturnal,limbless,oviparous,Forest,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Siphlophis pulcher,Dipsadidae,Siphlophis,Nocturnal,limbless,oviparous,Forest/Savanna/Shrubland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Siphlophis worontzowi,Dipsadidae,Siphlophis,Nocturnal,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Sordellina punctata,Dipsadidae,Sordellina,NA,limbless,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Spilotes pullatus,Colubridae,Spilotes,Diurnal,limbless,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Spilotes sulphureus,Colubridae,Spilotes,Diurnal,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Stenocercus albolineatus,Tropiduridae,Stenocercus,Diurnal,4 well developed limbs,oviparous,NA,"Amazon, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",12.28
+Stenocercus azureus,Tropiduridae,Stenocercus,Diurnal,4 well developed limbs,oviparous,Grassland,"Cerrado, Atlantic Forest, Pampa","Tropical & Subtropical Grasslands, Savannas & Shrublands",22.06
+Stenocercus caducus,Tropiduridae,Stenocercus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",16.93
+Stenocercus canastra,Tropiduridae,Stenocercus,NA,4 well developed limbs,oviparous,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",14.24
+Stenocercus dumerilii,Tropiduridae,Stenocercus,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,19.7
+Stenocercus fimbriatus,Tropiduridae,Stenocercus,NA,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.01
+Stenocercus quinarius,Tropiduridae,Stenocercus,NA,4 well developed limbs,NA,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",20.63
+Stenocercus roseiventris,Tropiduridae,Stenocercus,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,13.42
+Stenocercus sinesaccus,Tropiduridae,Stenocercus,NA,4 well developed limbs,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",14.5
+Stenocercus squarrosus,Tropiduridae,Stenocercus,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado",Deserts & Xeric Shrublands,29.79
+Stenocercus tricristatus,Tropiduridae,Stenocercus,NA,4 well developed limbs,NA,NA,Desconhecido,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Stenolepis ridleyi,Gymnophthalmidae,Stenolepis,NA,4 well developed limbs,oviparous,Forest/Savanna,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,48.62
+Strobilurus torquatus,Tropiduridae,Strobilurus,Diurnal,4 well developed limbs,oviparous,Forest,"Caatinga, Atlantic Forest",Deserts & Xeric Shrublands,39.23
+Tachymenis ocellata,Dipsadidae,Tachymenis,NA,limbless,viviparous,NA,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Taeniophallus brevirostris,Dipsadidae,Taeniophallus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Taeniophallus nicagus,Dipsadidae,Taeniophallus,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.4
+Tantilla boipiranga,Colubridae,Tantilla,NA,limbless,oviparous,Forest/Savanna/Rocky,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Tantilla melanocephala,Colubridae,Tantilla,NA,limbless,oviparous,Forest,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Teius oculatus,Teiidae,Teius,Diurnal,4 well developed limbs,oviparous,Forest/Grassland/Shrubland,"Cerrado, Atlantic Forest, Pampa","Temperate Grasslands, Savannas & Shrublands",22.35
+Teius teyou,Teiidae,Teius,Diurnal,4 well developed limbs,oviparous,Forest/Savanna/Shrubland,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",22.93
+Thamnodynastes longicaudus,Dipsadidae,Thamnodynastes,Nocturnal,limbless,viviparous,Forest/Grassland,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Thamnodynastes pallidus,Dipsadidae,Thamnodynastes,NA,limbless,viviparous,Forest/Shrubland,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Thamnodynastes sertanejo,Dipsadidae,Thamnodynastes,NA,limbless,viviparous,Shrubland,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,0.3
+Thamnodynastes silvai,Dipsadidae,Thamnodynastes,Nocturnal,limbless,viviparous,Grassland,Amazon,NA,NA
+Thecadactylus rapicauda,Phyllodactylidae,Thecadactylus,Nocturnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,14.39
+Thecadactylus solimoensis,Phyllodactylidae,Thecadactylus,Nocturnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.08
+Tomodon dorsatus,Dipsadidae,Tomodon,NA,limbless,viviparous,Forest,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Trachylepis atlantica,Mabuyidae,Trachylepis,Diurnal,4 well developed limbs,oviparous,Savanna,"Atlantic Forest, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,25.42
+Tretioscincus agilis,Gymnophthalmidae,Tretioscincus,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,19.8
+Tretioscincus oriximinensis,Gymnophthalmidae,Tretioscincus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.67
+Trilepida acutirostris,Leptotyphlopidae,Trilepida,NA,limbless,NA,NA,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Trilepida brasiliensis,Leptotyphlopidae,Trilepida,NA,limbless,oviparous,Savanna/Shrubland,"Caatinga, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,NA
+Trilepida dimidiata,Leptotyphlopidae,Trilepida,NA,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Trilepida fuliginosa,Leptotyphlopidae,Trilepida,NA,limbless,oviparous,Savanna,"Amazon, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Trilepida jani,Leptotyphlopidae,Trilepida,NA,limbless,oviparous,Grassland,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Trilepida koppesi,Leptotyphlopidae,Trilepida,NA,limbless,oviparous,Grassland/Savanna,"Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",NA
+Trilepida macrolepis,Leptotyphlopidae,Trilepida,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,NA
+Trilepida salgueiroi,Leptotyphlopidae,Trilepida,Nocturnal,limbless,oviparous,Forest/Shrubland,"Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,NA
+Tropidodryas serra,Dipsadidae,Tropidodryas,Diurnal,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Tropidodryas striaticeps,Dipsadidae,Tropidodryas,Diurnal,limbless,oviparous,Forest,"Caatinga, Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Tropidophis grapiuna,Tropidophiidae,Tropidophis,Nocturnal,limbless,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Tropidophis paucisquamis,Tropidophiidae,Tropidophis,Nocturnal,limbless,viviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Tropidophis preciosus,Tropidophiidae,Tropidophis,Nocturnal,limbless,viviparous,Grassland/Savanna,"Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Tropidurus callathelys,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna/Rocky,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.21
+Tropidurus catalanensis,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Rocky,"Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,20.36
+Tropidurus chromatops,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Rocky/Savanna/Shrubland,Amazon,Tropical & Subtropical Dry Broadleaf Forests,12
+Tropidurus cocorobensis,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,39.68
+Tropidurus erythrocephalus,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Rocky/Shrubland,Caatinga,Deserts & Xeric Shrublands,35.2
+Tropidurus etheridgei,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Caatinga, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",17.33
+Tropidurus helenae,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,30.39
+Tropidurus hispidus,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Rocky/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,23.02
+Tropidurus hygomi,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Shrubland,"Atlantic Forest, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,18.82
+Tropidurus imbituba,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Grassland,Coastal-Marine,Tropical & Subtropical Moist Broadleaf Forests,20.71
+Tropidurus insulanus,Tropiduridae,Tropidurus,NA,4 well developed limbs,oviparous,Savanna,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,10.85
+Tropidurus itambere,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Savanna,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",18.72
+Tropidurus jaguaribanus,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Rocky/Shrubland,Caatinga,Deserts & Xeric Shrublands,36.93
+Tropidurus lagunablanca,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,NA,"Amazon, Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",17.74
+Tropidurus montanus,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",28.93
+Tropidurus mucujensis,Tropiduridae,Tropidurus,NA,4 well developed limbs,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,26.2
+Tropidurus oreadicus,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,16.5
+Tropidurus pinima,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Savanna,Caatinga,Deserts & Xeric Shrublands,34.89
+Tropidurus psammonastes,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado","Tropical & Subtropical Grasslands, Savannas & Shrublands",40.45
+Tropidurus semitaeniatus,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Rocky/Shrubland,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,34.3
+Tropidurus sertanejo,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,NA,Caatinga,Deserts & Xeric Shrublands,32.87
+Tropidurus torquatus,Tropiduridae,Tropidurus,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pantanal, Coastal-Marine","Tropical & Subtropical Grasslands, Savannas & Shrublands",21.25
+Tupinambis cryptus,Teiidae,Tupinambis,Diurnal,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,17.31
+Tupinambis cuzcoensis,Teiidae,Tupinambis,Diurnal,4 well developed limbs,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.77
+Tupinambis longilineus,Teiidae,Tupinambis,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.18
+Tupinambis matipu,Teiidae,Tupinambis,Diurnal,4 well developed limbs,oviparous,NA,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,13.82
+Tupinambis palustris,Teiidae,Tupinambis,NA,4 well developed limbs,oviparous,Savanna,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,18.44
+Tupinambis quadrilineatus,Teiidae,Tupinambis,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",18.31
+Tupinambis teguixin,Teiidae,Tupinambis,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Amazon, Caatinga, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,13.25
+Typhlophis squamosus,Anomalepididae,Typhlophis,NA,limbless,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,NA
+Uracentron azureum,Tropiduridae,Uracentron,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,Amazon,Tropical & Subtropical Moist Broadleaf Forests,12.78
+Uracentron flaviceps,Tropiduridae,Uracentron,Diurnal,4 well developed limbs,oviparous,Forest,Amazon,Tropical & Subtropical Moist Broadleaf Forests,11.65
+Uranoscodon superciliosus,Tropiduridae,Uranoscodon,Diurnal,4 well developed limbs,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,12.7
+Urostrophus grilli,Leiosauridae,Urostrophus,NA,4 well developed limbs,oviparous,Forest/Grassland,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,18.94
+Urostrophus longicauda,Leiosauridae,Urostrophus,Diurnal,4 well developed limbs,oviparous,Grassland,Atlantic Forest,"Tropical & Subtropical Grasslands, Savannas & Shrublands",22.74
+Urostrophus undulatus,Leiosauridae,Urostrophus,NA,4 well developed limbs,oviparous,Grassland/Savanna,Pampa,"Tropical & Subtropical Grasslands, Savannas & Shrublands",21.22
+Urostrophus vautieri,Leiosauridae,Anisolepis,Diurnal,4 well developed limbs,oviparous,Forest/Savanna,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,18.4
+Vanzosaura multiscutata,Gymnophthalmidae,Vanzosaura,Diurnal,4 well developed limbs,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest",Deserts & Xeric Shrublands,35.67
+Vanzosaura rubricauda,Gymnophthalmidae,Vanzosaura,Diurnal,4 well developed limbs,oviparous,Savanna,"Cerrado, Atlantic Forest, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",21.15
+Vanzosaura savanicola,Gymnophthalmidae,Vanzosaura,Diurnal,4 well developed limbs,oviparous,Savanna,Cerrado,"Tropical & Subtropical Grasslands, Savannas & Shrublands",22.19
+Xenodon dorbignyi,Dipsadidae,Xenodon,NA,limbless,oviparous,Forest/Grassland,"Atlantic Forest, Pampa, Coastal-Marine","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.1
+Xenodon guentheri,Dipsadidae,Xenodon,NA,limbless,oviparous,Forest,Atlantic Forest,Tropical & Subtropical Moist Broadleaf Forests,0.1
+Xenodon histricus,Dipsadidae,Xenodon,NA,limbless,oviparous,Grassland/Savanna,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Xenodon matogrossensis,Dipsadidae,Xenodon,NA,limbless,oviparous,Savanna/Wetlands,"Cerrado, Pantanal",Flooded Grassleands & Savannas,0.2
+Xenodon merremii,Dipsadidae,Xenodon,NA,limbless,oviparous,NA,"Amazon, Caatinga, Cerrado, Atlantic Forest, Pampa, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Xenodon nattereri,Dipsadidae,Xenodon,NA,limbless,oviparous,Grassland/Savanna,"Amazon, Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Xenodon neuwiedii,Dipsadidae,Xenodon,NA,limbless,oviparous,Forest,"Cerrado, Atlantic Forest, Pampa",Tropical & Subtropical Moist Broadleaf Forests,0.2
+Xenodon pulcher,Dipsadidae,Xenodon,NA,limbless,oviparous,Forest/Savanna/Shrubland,Pantanal,"Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Xenodon rabdocephalus,Dipsadidae,Xenodon,NA,limbless,oviparous,Forest,"Amazon, Cerrado, Atlantic Forest, Pantanal, Coastal-Marine",Tropical & Subtropical Moist Broadleaf Forests,0.4
+Xenodon severus,Dipsadidae,Xenodon,NA,limbless,oviparous,Forest,"Amazon, Cerrado",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Xenodon werneri,Dipsadidae,Xenodon,NA,limbless,oviparous,Forest/Wetlands,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.4
+Xenopholis scalaris,Dipsadidae,Xenopholis,NA,limbless,oviparous,Forest,"Amazon, Cerrado, Atlantic Forest",Tropical & Subtropical Moist Broadleaf Forests,0.3
+Xenopholis undulatus,Dipsadidae,Xenopholis,NA,limbless,oviparous,Savanna,"Caatinga, Cerrado, Atlantic Forest","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.2
+Xenopholis werdingorum,Dipsadidae,Xenopholis,NA,limbless,oviparous,Forest/Savanna,"Cerrado, Pantanal","Tropical & Subtropical Grasslands, Savannas & Shrublands",0.3
+Xenoxybelis argenteus,Dipsadidae,Xenoxybelis,Diurnal,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.3
+Xenoxybelis boulengeri,Dipsadidae,Xenoxybelis,Diurnal,limbless,oviparous,NA,Amazon,Tropical & Subtropical Moist Broadleaf Forests,0.2
+Zonateres lanei,Dipsadidae,Zonateres,NA,limbless,viviparous,Forest,"Amazon, Cerrado, Pantanal",Tropical & Subtropical Moist Broadleaf Forests,0.3

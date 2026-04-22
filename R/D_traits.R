@@ -58,3 +58,12 @@ write.table(squambase_br, here::here("data", "processed", "traits", "squambase-b
             fileEncoding = "UTF8",
             sep= "\t",
             row.names = FALSE)
+
+
+
+# phylo -------------------------------------------------------------------
+tree_pruned$tip.label <- gsub("_", " ", tree_pruned$tip.label) #substitution of _ to "space" for matching
+
+length(squambase_br$species[which(squambase_br$species %in% tree_pruned$tip.label)]) #507 species
+
+
